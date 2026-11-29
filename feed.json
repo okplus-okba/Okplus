@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "27.11.2026 11:14"
+    "last_updated": "29.11.2026 09:52"
   },
   "gold": {
-    "k24": 107.91,
-    "k21": 94.42,
-    "k18": 80.93,
-    "updatedAt": "27.11.2026 11:14"
+    "k24": 107.38,
+    "k21": 93.96,
+    "k18": 80.54,
+    "updatedAt": "29.11.2026 09:52"
   },
   "news": [
+    {
+      "ar": "من 9.12.2026 تشمل مسؤولية المنتج البرامج والذكاء الاصطناعي، فالشركة المصنّعة تتحمّل أضرار البرنامج المعيب.",
+      "de": "Ab dem 9.12.2026 umfasst die Produkthaftung auch Software und künstliche Intelligenz. Der Hersteller haftet für Schäden durch fehlerhafte Software.",
+      "en": "From December 9, 2026, product liability will extend to software and artificial intelligence, with the manufacturer bearing responsibility for damages caused by defective software.",
+      "uk": "Від 9.12.2026 р. відповідальність за продукцію поширюється на програмне забезпечення та штучний інтелект, а виробник несе відповідальність за шкоду, заподіяну дефектним програмним забезпеченням.",
+      "tr": "9.12.2026 tarihinden itibaren ürün sorumluluğu yazılımı ve yapay zekâyı da kapsayacaktır. Üretici, kusurlu yazılımın neden olduğu zararlardan sorumlu olacaktır.",
+      "fa": "از تاریخ 9 دسامبر 2026، مسئولیت محصول شامل نرم‌افزارها و هوش مصنوعی می‌شود. تولیدکننده مسئول خسارات ناشی از نرم‌افزار معیوب است.",
+      "ru": "С 9.12.2026 г. ответственность за вред, причинённый продукцией, распространяется на программное обеспечение и искусственный интеллект: производитель отвечает за ущерб, причинённый дефектным программным обеспечением.",
+      "date": "29.11.2026",
+      "visible": true
+    },
+    {
+      "ar": "إذا كانت فترة حساب Nebenkostenabrechnung عندك سنة 2025، فيجب أن يصلك الحساب حتى 31.12.2026، وإن تأخّر بسبب المؤجّر فلا يطالبك بدفع إضافي.",
+      "de": "Wenn Ihr Abrechnungszeitraum für die Nebenkostenabrechnung das Jahr 2025 ist, muss die Abrechnung bis zum 31.12.2026 bei Ihnen eingehen. Verspätet sie sich durch Verschulden des Vermieters, darf er keine Nachzahlung von Ihnen verlangen.",
+      "en": "If your Nebenkostenabrechnung period is the year 2025, you must receive the statement by 31.12.2026. If it is late through the landlord's fault, the landlord cannot demand any additional payment from you.",
+      "uk": "Якщо період розрахунку Nebenkostenabrechnung у вас припадає на 2025 рік, то ви маєте отримати розрахунок до 31.12.2026 р. Якщо він затримається з вини орендодавця, то він не може вимагати від вас додаткової оплати.",
+      "tr": "Nebenkostenabrechnung (yan gider hesabı) döneminiz 2025 yılı ise, hesap en geç 31.12.2026 tarihine kadar size ulaşmalıdır. Ev sahibinin kusuru nedeniyle gecikirse, sizden ek ödeme talep edemez.",
+      "fa": "اگر دوره محاسبه Nebenkostenabrechnung شما سال 2025 باشد، صورت‌حساب باید تا تاریخ 31.12.2026 به دست شما برسد و اگر به دلیل قصور موجر تأخیر داشته باشد، موجر نمی‌تواند از شما درخواست پرداخت اضافی کند.",
+      "ru": "Если период расчета Nebenkostenabrechnung у вас приходится на 2025 год, то расчет должен поступить вам до 31.12.2026. Если он задерживается по вине арендодателя, то он не вправе требовать от вас дополнительной оплаты.",
+      "date": "29.11.2026",
+      "visible": true
+    },
     {
       "ar": "اشتراك التقاعد Rentenversicherung يبقى في 2027 بنسبة 18.6% من الراتب الإجمالي.",
       "de": "Der Rentenversicherungsbeitrag bleibt 2027 bei 18,6 % des Bruttogehalts.",
