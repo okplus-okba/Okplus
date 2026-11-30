@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "29.11.2026 09:52"
+    "last_updated": "30.11.2026 10:01"
   },
   "gold": {
-    "k24": 107.38,
-    "k21": 93.96,
-    "k18": 80.54,
-    "updatedAt": "29.11.2026 09:52"
+    "k24": 107.44,
+    "k21": 94.01,
+    "k18": 80.58,
+    "updatedAt": "30.11.2026 10:01"
   },
   "news": [
+    {
+      "ar": "عدّادات التدفئة القديمة يجب أن تُقرأ عن بُعد حتى 31.12.2026، وإن لم يركّبها المؤجّر يحق لك تخفيض حصتك من تكاليف التدفئة 3%.",
+      "de": "Alte Heizkostenverteiler müssen bis zum 31.12.2026 fernablesbar sein. Wenn der Vermieter sie nicht einbaut, haben Sie das Recht, Ihren Anteil an den Heizkosten um 3 % zu kürzen.",
+      "en": "Old heating meters must be remotely readable by 31.12.2026. If the landlord has not installed such meters, you have the right to reduce your share of heating costs by 3%.",
+      "uk": "Показання старих лічильників теплової енергії мають зчитуватися дистанційно до 31.12.2026 р. Якщо орендодавець їх не встановив, ви маєте право зменшити свою частку витрат на опалення на 3%.",
+      "tr": "Eski ısı sayaçları 31.12.2026 tarihine kadar uzaktan okunmalıdır. Kiraya veren bunları kurdurmamışsa, ısıtma maliyetlerinden size düşen payı %3 oranında azaltma hakkınız vardır.",
+      "fa": "کنتورهای گرمایش قدیمی باید تا تاریخ 31.12.2026 از راه دور قرائت شوند و اگر موجر آنها را نصب نکرده باشد، شما حق دارید سهم خود از هزینه‌های گرمایش را 3 درصد کاهش دهید.",
+      "ru": "Показания старых счетчиков тепла должны считываться дистанционно до 31.12.2026 г. Если арендодатель не установил их, вы имеете право уменьшить свою долю в расходах на отопление на 3%.",
+      "date": "30.11.2026",
+      "visible": true
+    },
+    {
+      "ar": "إذا لم تكن ملزَماً بالتصريح الضريبي Steuererklärung، فآخر موعد لتقديم تصريح 2022 طوعياً هو 31.12.2026، والمهلة لا تُمدَّد.",
+      "de": "Wenn Sie nicht zur Abgabe einer Steuererklärung verpflichtet sind, ist die Frist für die freiwillige Abgabe der Steuererklärung 2022 der 31.12.2026, und diese Frist wird nicht verlängert.",
+      "en": "If you are not required to file a tax return (Steuererklärung), the deadline for voluntarily filing your 2022 return is December 31, 2026, and this deadline will not be extended.",
+      "uk": "Якщо ви не зобов'язані подавати податкову декларацію (Steuererklärung), то кінцевий термін добровільного подання декларації за 2022 рік – 31.12.2026, і цей термін не продовжується.",
+      "tr": "Vergi beyannamesi (Steuererklärung) vermek zorunda değilseniz 2022 yılına ait beyannameyi gönüllü olarak sunmak için son tarih 31.12.2026'dır ve bu süre uzatılmaz.",
+      "fa": "اگر ملزم به ارائه اظهارنامه مالیاتی Steuererklärung نیستید، آخرین مهلت برای ارائه داوطلبانه اظهارنامه 2022، 31 دسامبر 2026 است و این مهلت تمدید نمی‌شود.",
+      "ru": "Если вы не обязаны подавать налоговую декларацию (Steuererklärung), крайний срок добровольной подачи декларации за 2022 год — 31.12.2026, и этот срок не продлевается.",
+      "date": "30.11.2026",
+      "visible": true
+    },
     {
       "ar": "من 9.12.2026 تشمل مسؤولية المنتج البرامج والذكاء الاصطناعي، فالشركة المصنّعة تتحمّل أضرار البرنامج المعيب.",
       "de": "Ab dem 9.12.2026 umfasst die Produkthaftung auch Software und künstliche Intelligenz. Der Hersteller haftet für Schäden durch fehlerhafte Software.",
