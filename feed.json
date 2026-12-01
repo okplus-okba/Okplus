@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "30.11.2026 10:01"
+    "last_updated": "01.12.2026 11:40"
   },
   "gold": {
-    "k24": 107.44,
-    "k21": 94.01,
-    "k18": 80.58,
-    "updatedAt": "30.11.2026 10:01"
+    "k24": 107.49,
+    "k21": 94.06,
+    "k18": 80.62,
+    "updatedAt": "01.12.2026 11:40"
   },
   "news": [
+    {
+      "ar": "الحكومة أقرّت مشروع إصلاح Elterngeld: الحد الأدنى 330 يورو والأعلى 1,900 يورو، والبدء المخطط 1.11.2027.",
+      "de": "Die Bundesregierung hat den Gesetzentwurf zur Elterngeldreform beschlossen: Mindestbetrag 330 Euro, Höchstbetrag 1.900 Euro, geplanter Start am 1.11.2027.",
+      "en": "The government has approved the draft Elterngeld reform: minimum 330 euros, maximum 1,900 euros, planned start on 1.11.2027.",
+      "uk": "Уряд схвалив проєкт реформи Elterngeld: мінімальний розмір — 330 євро, максимальний — 1900 євро, запланований початок — 01.11.2027.",
+      "tr": "Hükümet, Elterngeld reformu taslağını onayladı: asgari 330 Euro, azami 1.900 Euro; planlanan başlangıç tarihi 1.11.2027.",
+      "fa": "دولت لایحه اصلاح Elterngeld را تصویب کرد: حداقل 330 یورو و حداکثر 1900 یورو، با اجرای برنامه‌ریزی‌شده از تاریخ 1 نوامبر 2027.",
+      "ru": "Правительство одобрило законопроект о реформе пособия по уходу за ребенком (Elterngeld): минимальный размер пособия составит 330 евро, а максимальный — 1900 евро. Вступление в силу запланировано на 1 ноября 2027 года.",
+      "date": "01.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "لكي تصل رسائلك وطرودك قبل عيد الميلاد داخل ألمانيا أرسلها حتى 21.12.2026، والمسجّلة حتى 22.12. البريد لا يُغلق بعدها، لكن الوصول قبل العيد غير مضمون.",
+      "de": "Damit Ihre Briefe und Pakete innerhalb Deutschlands vor Weihnachten ankommen, versenden Sie sie bis zum 21.12.2026 und Einschreiben bis zum 22.12. Die Post schließt danach nicht, aber eine Zustellung vor Weihnachten ist nicht garantiert.",
+      "en": "To ensure your letters and parcels arrive before Christmas within Germany, send them by December 21, 2026, and registered mail by December 22. The post office does not close after that, but delivery before Christmas is not guaranteed.",
+      "uk": "Щоб ваші листи та посилки надійшли до Різдва в межах Німеччини, надсилайте їх до 21.12.2026 р., а рекомендовані — до 22.12. Після цього пошта не припиняє роботу, але доставка до Різдва не гарантується.",
+      "tr": "Mektuplarınızın ve paketlerinizin Almanya içinde Noel'den önce ulaşması için bunları 21.12.2026 tarihine kadar, taahhütlü gönderileri ise 22.12 tarihine kadar gönderin. Bundan sonra posta hizmeti durmaz, ancak Noel'den önce teslimat garantisi verilmez.",
+      "fa": "برای اینکه نامه‌ها و بسته‌های شما قبل از کریسمس به مقصد خود در داخل آلمان برسند، آنها را تا تاریخ 21 دسامبر 2026 و بسته‌های ثبت‌شده را تا تاریخ 22 دسامبر ارسال کنید. پس از آن، خدمات پستی متوقف نمی‌شود، اما رسیدن مرسولات قبل از کریسمس تضمین‌شده نیست.",
+      "ru": "Чтобы ваши письма и посылки дошли до получателей в Германии до Рождества, отправьте их до 21.12.2026, а заказные отправления — до 22.12. После этого почта не прекращает работу, но доставка до праздника не гарантируется.",
+      "date": "01.12.2026",
+      "visible": true
+    },
     {
       "ar": "عدّادات التدفئة القديمة يجب أن تُقرأ عن بُعد حتى 31.12.2026، وإن لم يركّبها المؤجّر يحق لك تخفيض حصتك من تكاليف التدفئة 3%.",
       "de": "Alte Heizkostenverteiler müssen bis zum 31.12.2026 fernablesbar sein. Wenn der Vermieter sie nicht einbaut, haben Sie das Recht, Ihren Anteil an den Heizkosten um 3 % zu kürzen.",
