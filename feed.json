@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "01.12.2026 11:40"
+    "last_updated": "02.12.2026 08:37"
   },
   "gold": {
-    "k24": 107.49,
-    "k21": 94.06,
-    "k18": 80.62,
-    "updatedAt": "01.12.2026 11:40"
+    "k24": 106.87,
+    "k21": 93.51,
+    "k18": 80.15,
+    "updatedAt": "02.12.2026 08:37"
   },
   "news": [
+    {
+      "ar": "من 1.1.2027 ترتفع مساهمتك في ثمن الدواء بوصفة: 10% من السعر، بحد أدنى 7.50 وأعلى 15 يورو (حالياً من 5 إلى 10). والمستشفى 15 يورو يومياً بدل 10.",
+      "de": "Ab dem 1.1.2027 steigt die Zuzahlung für verschreibungspflichtige Arzneimittel: 10 % des Preises, mindestens 7,50 € und höchstens 15 € (bisher 5 bis 10 €). Im Krankenhaus 15 € pro Tag statt 10 €.",
+      "en": "From 1.1.2027 your co-payment for prescription medicines rises: 10% of the price, at least 7.50 and at most 15 euros (currently 5 to 10). In hospital: 15 euros per day instead of 10.",
+      "uk": "З 01.01.2027 р. ваш внесок у вартість лікарського засобу за рецептом збільшується: 10% від ціни, мінімум 7,50 євро та максимум 15 євро (наразі від 5 до 10 євро). А за перебування в лікарні — 15 євро на день замість 10.",
+      "tr": "1.1.2027 tarihinden itibaren reçeteli ilaçlar için katkı payı artıyor: fiyatın %10'u, en az 7,50 ve en fazla 15 Euro (şu anda 5 ile 10 Euro). Hastanede günlük 10 Euro yerine 15 Euro ödenecek.",
+      "fa": "از تاریخ 1.1.2027، سهم شما در هزینه داروهای تجویزی افزایش می‌یابد: 10% از قیمت، با حداقل 7.50 و حداکثر 15 یورو (در حال حاضر از 5 تا 10). و هزینه بیمارستان 15 یورو در روز به جای 10 یورو خواهد بود.",
+      "ru": "С 01.01.2027 г. ваша доля в стоимости лекарственного препарата, отпускаемого по рецепту, увеличивается: 10% от цены, минимум 7,50 и максимум 15 евро (в настоящее время от 5 до 10). Стоимость пребывания в больнице составит 15 евро в день вместо 10.",
+      "date": "02.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "رخصة القيادة البطاقية الصادرة بين 2002 و2004 يجب تبديلها حتى 19.01.2027 لدى دائرة رخص القيادة في مكان سكنك. حقّ القيادة يبقى، والتأخير غرامته 10 يورو.",
+      "de": "Kartenführerscheine, die zwischen 2002 und 2004 ausgestellt wurden, müssen bis zum 19.01.2027 bei der Fahrerlaubnisbehörde Ihres Wohnortes umgetauscht werden. Die Fahrerlaubnis bleibt bestehen; bei Verspätung droht ein Verwarnungsgeld von 10 Euro.",
+      "en": "Card driving licences issued between 2002 and 2004 must be exchanged by 19.01.2027 at the driving licence authority where you live. Your right to drive remains; a late exchange can cost a 10-euro fine.",
+      "uk": "Посвідчення водія у вигляді картки, видане в період з 2002 по 2004 рік, необхідно замінити до 19.01.2027 у відділі з видачі посвідчень водія за місцем вашого проживання. Право керування транспортним засобом зберігається, а за затримку стягується штраф у розмірі 10 євро.",
+      "tr": "2002-2004 yılları arasında verilen kart tipi sürücü belgelerinin 19.01.2027 tarihine kadar ikamet ettiğiniz yerdeki sürücü belgesi dairesinden değiştirilmesi gerekmektedir. Sürüş hakkı devam eder ve gecikme cezası 10 Euro'dur.",
+      "fa": "گواهینامه رانندگی کارتی صادر شده بین سال‌های 2002 تا 2004 باید تا تاریخ 19.01.2027 در اداره صدور گواهینامه رانندگی محل سکونت شما تعویض شود. حق رانندگی باقی می‌ماند و جریمه تأخیر 10 یورو است.",
+      "ru": "Водительские права в виде пластиковой карты, выданные в период с 2002 по 2004 год, должны быть заменены до 19.01.2027 в отделе выдачи водительских прав по месту вашего жительства. Право на управление транспортным средством сохраняется, а за просрочку взимается штраф в размере 10 евро.",
+      "date": "02.12.2026",
+      "visible": true
+    },
     {
       "ar": "الحكومة أقرّت مشروع إصلاح Elterngeld: الحد الأدنى 330 يورو والأعلى 1,900 يورو، والبدء المخطط 1.11.2027.",
       "de": "Die Bundesregierung hat den Gesetzentwurf zur Elterngeldreform beschlossen: Mindestbetrag 330 Euro, Höchstbetrag 1.900 Euro, geplanter Start am 1.11.2027.",
