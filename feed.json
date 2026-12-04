@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "02.12.2026 08:37"
+    "last_updated": "04.12.2026 17:25"
   },
   "gold": {
-    "k24": 106.87,
-    "k21": 93.51,
-    "k18": 80.15,
-    "updatedAt": "02.12.2026 08:37"
+    "k24": 111.15,
+    "k21": 97.26,
+    "k18": 83.36,
+    "updatedAt": "04.12.2026 17:25"
   },
   "news": [
+    {
+      "ar": "من يبدأ تدريباً مهنياً Ausbildung في 2027 يستحق راتباً لا يقل عن 764 يورو شهرياً في السنة الأولى (كان 724)، و902 في الثانية، و1,031 في الثالثة.",
+      "de": "Wer 2027 eine Ausbildung beginnt, hat Anspruch auf eine Ausbildungsvergütung von mindestens 764 Euro im Monat im ersten Jahr (bisher 724 Euro), 902 Euro im zweiten und 1.031 Euro im dritten Jahr.",
+      "en": "Anyone who starts a vocational training program (Ausbildung) in 2027 is entitled to a salary of at least 764 euros per month in the first year (previously 724), 902 in the second year, and 1,031 in the third year.",
+      "uk": "Той, хто розпочне професійне навчання (Ausbildung) у 2027 році, матиме право на заробітну плату не менше 764 євро на місяць у перший рік (раніше було 724 євро), 902 євро — у другий рік і 1031 євро — у третій рік.",
+      "tr": "2027 yılında mesleki eğitime (Ausbildung) başlayan kişi, ilk yılında ayda en az 764 Euro (önceden 724 Euro), ikinci yılında 902 Euro ve üçüncü yılında 1.031 Euro eğitim ücreti almaya hak kazanır.",
+      "fa": "کسی که در سال 2027 دوره کارآموزی حرفه‌ای (Ausbildung) را آغاز می‌کند، در سال اول حداقل 764 یورو در ماه (قبلاً 724 یورو بود)، در سال دوم 902 یورو و در سال سوم 1031 یورو حقوق دریافت می‌کند.",
+      "ru": "Тот, кто начинает профессиональное обучение (Ausbildung) в 2027 году, имеет право на заработную плату не менее 764 евро в месяц в первый год (ранее было 724 евро), 902 евро во второй год и 1031 евро в третий год.",
+      "date": "04.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "إذا رفع صندوقك الصحي Zusatzbeitrag من 1.1.2027 يحق لك الانتقال لصندوق آخر حتى 31.01.2027. الصندوق لم يعد ملزماً بإبلاغك برسالة، فتحقّق بنفسك.",
+      "de": "Wenn Ihre Krankenkasse den Zusatzbeitrag ab dem 01.01.2027 erhöht, haben Sie bis zum 31.01.2027 das Recht, zu einer anderen Krankenkasse zu wechseln. Die Krankenkasse ist nicht mehr verpflichtet, Sie per Schreiben zu informieren. Informieren Sie sich also selbst.",
+      "en": "If your health insurance fund increases the Zusatzbeitrag from January 1, 2027, you have the right to switch to another fund until January 31, 2027. The fund is no longer obliged to notify you by letter, so check for yourself.",
+      "uk": "Якщо ваша медична каса підвищить Zusatzbeitrag з 01.01.2027 р., ви маєте право перейти в іншу касу до 31.01.2027 р. Страхова компанія більше не зобов’язана повідомляти вас листом, тому перевіряйте інформацію самостійно.",
+      "tr": "Sağlık sigortanız 1.1.2027 tarihinden itibaren Zusatzbeitrag'ı artırırsa, 31.01.2027 tarihine kadar başka bir sigortaya geçme hakkınız vardır. Artık sigorta kurumunun size bir mektup göndermekle yükümlü olmadığı için durumu kendiniz kontrol edin.",
+      "fa": "اگر صندوق بیمه سلامت شما از تاریخ 1.1.2027 مبلغ Zusatzbeitrag را افزایش دهد، شما تا تاریخ 31.01.2027 حق دارید به صندوق دیگری منتقل شوید. صندوق دیگر موظف نیست با ارسال نامه‌ای به شما اطلاع دهد، بنابراین خودتان پیگیری کنید.",
+      "ru": "Если ваша медицинская страховая компания повысит Zusatzbeitrag с 01.01.2027, вы имеете право перейти в другую страховую компанию до 31.01.2027. Страховая касса больше не обязана уведомлять вас письмом, поэтому проверяйте информацию самостоятельно.",
+      "date": "04.12.2026",
+      "visible": true
+    },
     {
       "ar": "من 1.1.2027 ترتفع مساهمتك في ثمن الدواء بوصفة: 10% من السعر، بحد أدنى 7.50 وأعلى 15 يورو (حالياً من 5 إلى 10). والمستشفى 15 يورو يومياً بدل 10.",
       "de": "Ab dem 1.1.2027 steigt die Zuzahlung für verschreibungspflichtige Arzneimittel: 10 % des Preises, mindestens 7,50 € und höchstens 15 € (bisher 5 bis 10 €). Im Krankenhaus 15 € pro Tag statt 10 €.",
