@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "04.12.2026 17:25"
+    "last_updated": "05.12.2026 21:19"
   },
   "gold": {
-    "k24": 111.15,
-    "k21": 97.26,
-    "k18": 83.36,
-    "updatedAt": "04.12.2026 17:25"
+    "k24": 112.63,
+    "k21": 98.55,
+    "k18": 84.47,
+    "updatedAt": "05.12.2026 21:19"
   },
   "news": [
+    {
+      "ar": "من 1.1.2027 سقف الدخل الخاضع لاشتراك التقاعد 8,850 يورو شهرياً، وللتأمين الصحي 6,375 يورو. ومن يتجاوز دخله السنوي 84,150 يورو يحق له اختيار التأمين الصحي الخاص.",
+      "de": "Ab dem 1.1.2027 beträgt die Beitragsbemessungsgrenze in der Rentenversicherung 8.850 Euro pro Monat und in der Krankenversicherung 6.375 Euro. Wer im Jahr mehr als 84.150 Euro verdient, darf sich privat krankenversichern.",
+      "en": "From January 1, 2027, the income ceiling subject to pension contributions will be EUR 8,850 per month, and EUR 6,375 for health insurance. Individuals with an annual income exceeding EUR 84,150 are entitled to opt for private health insurance.",
+      "uk": "З 01.01.2027 р. максимальний розмір доходу, на який нараховується внесок на пенсійне страхування, становить 8850 євро на місяць, а на медичне страхування — 6375 євро. Особи, чий річний дохід перевищує 84 150 євро, мають право обрати приватне медичне страхування.",
+      "tr": "1.1.2027 tarihinden itibaren emeklilik katkı payına tabi gelir tavanı aylık 8.850 Euro, sağlık sigortası için ise 6.375 Euro olacaktır. Yıllık geliri 84.150 Euro'yu aşan kişiler özel sağlık sigortası seçme hakkına sahiptir.",
+      "fa": "از تاریخ 1.1.2027، سقف درآمد مشمول حق بیمه بازنشستگی 8,850 یورو در ماه و برای بیمه سلامت 6,375 یورو خواهد بود. افرادی که درآمد سالانه آنها بیش از 84,150 یورو است، حق انتخاب بیمه سلامت خصوصی را دارند.",
+      "ru": "С 01.01.2027 г. максимальный размер дохода, подлежащего обложению взносами на пенсионное страхование, составляет 8850 евро в месяц, а на медицинское страхование — 6375 евро. Лица, чей годовой доход превышает 84 150 евро, имеют право выбрать частное медицинское страхование.",
+      "date": "05.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "حسب القانون الحالي تعود أيام رعاية الطفل المريض Kinderkrankentage من 1.1.2027 إلى 10 أيام لكل طفل ولكل والد (كانت 15)، و20 للوالد المنفرد (كانت 30). أيام 2026 تنتهي في 31.12.",
+      "de": "Nach dem aktuellen Gesetz werden die Kinderkrankentage ab dem 1.1.2027 auf 10 Tage pro Kind und pro Elternteil (bisher 15) und auf 20 Tage für Alleinerziehende (bisher 30) reduziert. Die Tage für 2026 enden am 31.12.",
+      "en": "Under the current law, starting from January 1, 2027, the number of sick child care days (Kinderkrankentage) will be reduced to 10 days per child and per parent (previously 15), and 20 days for single parents (previously 30). The 2026 days end on December 31.",
+      "uk": "Відповідно до чинного законодавства, з 1 січня 2027 року кількість днів догляду за хворою дитиною (Kinderkrankentage) становитиме 10 днів на кожну дитину та кожного з батьків (раніше було 15) і 20 днів для одинокого батька або матері (раніше було 30). Дні 2026 року закінчуються 31.12.",
+      "tr": "Mevcut yasaya göre, hasta çocuğa bakım günleri (Kinderkrankentage) 1.1.2027 tarihinden itibaren her çocuk ve her ebeveyn için 10 güne (eski haliyle 15 gün) ve tek ebeveyn için 20 güne (eski haliyle 30 gün) düşecektir. 2026 yılındaki günler 31.12 tarihinde sona erecektir.",
+      "fa": "طبق قانون فعلی، از تاریخ 1 ژانویه 2027، تعداد روزهای مرخصی مراقبت از کودک بیمار (Kinderkrankentage) به 10 روز برای هر کودک و هر یک از والدین (که قبلاً 15 روز بود) و 20 روز برای والدین مجرد (که قبلاً 30 روز بود) کاهش می‌یابد. روزهای سال 2026 در تاریخ 31.12 به پایان می‌رسد.",
+      "ru": "Согласно действующему законодательству, с 1 января 2027 года количество дней по уходу за больным ребенком (Kinderkrankentage) составит 10 дней на каждого ребенка и каждого родителя (ранее было 15 дней) и 20 дней для одинокого родителя (ранее было 30 дней). Дни 2026 года заканчиваются 31.12.",
+      "date": "05.12.2026",
+      "visible": true
+    },
     {
       "ar": "من يبدأ تدريباً مهنياً Ausbildung في 2027 يستحق راتباً لا يقل عن 764 يورو شهرياً في السنة الأولى (كان 724)، و902 في الثانية، و1,031 في الثالثة.",
       "de": "Wer 2027 eine Ausbildung beginnt, hat Anspruch auf eine Ausbildungsvergütung von mindestens 764 Euro im Monat im ersten Jahr (bisher 724 Euro), 902 Euro im zweiten und 1.031 Euro im dritten Jahr.",
