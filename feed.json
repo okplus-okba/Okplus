@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "05.12.2026 21:19"
+    "last_updated": "06.12.2026 21:31"
   },
   "gold": {
     "k24": 112.63,
     "k21": 98.55,
     "k18": 84.47,
-    "updatedAt": "05.12.2026 21:19"
+    "updatedAt": "06.12.2026 21:31"
   },
   "news": [
+    {
+      "ar": "إذا كان صندوقك الصحي يدفع عنك أدوية المعالجة المثلية Homöopathie كخدمة إضافية، فهذا مسموح فقط حتى 31.12.2026، ثم يمنعه القانون من 1.1.2027.",
+      "de": "Wenn Ihre Krankenkasse Homöopathie als Zusatzleistung für Sie bezahlt, ist dies nur bis zum 31.12.2026 zulässig und ab dem 1.1.2027 gesetzlich verboten.",
+      "en": "If your health insurance covers homeopathic medicines as an additional benefit, this is only allowed until December 31, 2026. After that, it will be prohibited by law starting January 1, 2027.",
+      "uk": "Якщо ваша медична каса оплачує вам гомеопатичні препарати як додаткову послугу, це дозволено лише до 31.12.2026 р., а потім з 01.01.2027 р. це заборонено законом.",
+      "tr": "Sağlık sigortanız homeopati ilaçlarını ek bir hizmet olarak sizin adınıza ödüyorsa bu, yalnızca 31.12.2026 tarihine kadar mümkündür. 1.1.2027 tarihinden itibaren ise yasalarca yasaklanacaktır.",
+      "fa": "اگر صندوق بیمه سلامت شما هزینه‌های داروهای هومیوپاتی را به عنوان یک خدمت اضافی برای شما پرداخت می‌کند، این امر فقط تا تاریخ 31.12.2026 مجاز است و از تاریخ 1.1.2027 به موجب قانون ممنوع می‌شود.",
+      "ru": "Если ваша медицинская страховая компания оплачивает гомеопатические препараты в качестве дополнительной услуги, это разрешено только до 31.12.2026 г., а с 01.01.2027 г. это будет запрещено законом.",
+      "date": "06.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "من 1.1.2027 يبدأ الادخار التقاعدي المدعوم الجديد بدل Riester: الدولة تضيف 50 سنتاً لكل يورو حتى 360 يورو، ثم 25 سنتاً حتى 1,440 يورو أخرى، أي حتى 540 يورو سنوياً. عقود Riester القديمة تستمر.",
+      "de": "Ab dem 1.1.2027 beginnt die neue geförderte Altersvorsorge als Ersatz für die Riester-Rente: Der Staat legt 50 Cent pro Euro bis zu 360 Euro und dann 25 Cent bis zu weiteren 1.440 Euro hinzu, also bis zu 540 Euro pro Jahr. Die alten Riester-Verträge laufen weiter.",
+      "en": "From January 1, 2027, the new subsidized retirement savings plan will replace the Riester plan: the state will add 50 cents for every euro up to 360 euros, then 25 cents for an additional 1,440 euros, i.e., up to 540 euros per year. The old Riester contracts remain in effect.",
+      "uk": "З 01.01.2027 р. замість програми «Рістер» починає діяти нова субсидована програма пенсійних заощаджень: держава додає 50 центів за кожен євро до суми 360 євро, а потім — 25 центів за кожен євро до наступних 1440 євро, тобто до 540 євро на рік. Дія старих договорів Рістера продовжується.",
+      "tr": "1.1.2027 tarihinden itibaren Riester yerine yeni sübvansiyonlu emeklilik tasarrufu başlıyor: Devlet, 360 Euro'ya kadar her Euro için 50 sent, ardından 1.440 Euro'ya kadar 25 sent, yani yılda 540 Euro'ya kadar katkı sağlıyor. Eski Riester sözleşmeleri devam etmektedir.",
+      "fa": "از تاریخ 1 ژانویه 2027، طرح جدید پس‌انداز بازنشستگی یارانه دار جایگزین طرح Riester می‌شود: دولت به ازای هر یورو تا سقف 360 یورو، 50 سنت و سپس به ازای هر یورو تا سقف 1440 یورو، 25 سنت اضافه می‌کند؛ یعنی تا سقف 540 یورو در سال. قراردادهای قدیمی Riester همچنان ادامه دارند.",
+      "ru": "С 01.01.2027 г. вместо пенсионного плана Ристера вводится новая субсидируемая пенсионная программа: государство добавляет 50 центов на каждый евро до суммы 360 евро, а затем 25 центов на каждый евро до дополнительной суммы 1440 евро, то есть до 540 евро в год. Действие старых договоров «Ризтер» продолжается.",
+      "date": "06.12.2026",
+      "visible": true
+    },
     {
       "ar": "من 1.1.2027 سقف الدخل الخاضع لاشتراك التقاعد 8,850 يورو شهرياً، وللتأمين الصحي 6,375 يورو. ومن يتجاوز دخله السنوي 84,150 يورو يحق له اختيار التأمين الصحي الخاص.",
       "de": "Ab dem 1.1.2027 beträgt die Beitragsbemessungsgrenze in der Rentenversicherung 8.850 Euro pro Monat und in der Krankenversicherung 6.375 Euro. Wer im Jahr mehr als 84.150 Euro verdient, darf sich privat krankenversichern.",
