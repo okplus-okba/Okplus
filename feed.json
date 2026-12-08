@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "06.12.2026 22:12"
+    "last_updated": "08.12.2026 20:44"
   },
   "gold": {
-    "k24": 112.63,
-    "k21": 98.55,
-    "k18": 84.47,
-    "updatedAt": "06.12.2026 22:12"
+    "k24": 111.49,
+    "k21": 97.55,
+    "k18": 83.62,
+    "updatedAt": "08.12.2026 20:44"
   },
   "news": [
+    {
+      "ar": "من 10.7.2027 لا يجوز الدفع نقداً بأكثر من 10,000 يورو لتاجر أو شركة في الاتحاد الأوروبي، ومن 3,000 يورو نقداً يتحقق التاجر من هويتك. البيع بين شخصين عاديين غير مشمول.",
+      "de": "Ab dem 10.07.2027 dürfen an einen Händler oder ein Unternehmen in der Europäischen Union höchstens 10.000 Euro in bar gezahlt werden. Ab 3.000 Euro in bar überprüft der Händler Ihre Identität. Der Verkauf zwischen zwei Privatpersonen ist nicht betroffen.",
+      "en": "From July 10, 2027, it will not be permitted to make cash payments exceeding EUR 10,000 to a trader or company within the European Union. For cash payments of EUR 3,000 or more, the trader will be required to verify your identity. Sales between two private individuals are not covered.",
+      "uk": "З 10.07.2027 р. забороняється здійснювати готівкові платежі на суму понад 10 000 євро на користь підприємця або компанії в Європейському Союзі, а починаючи з суми 3000 євро готівкою підприємець зобов’язаний перевірити вашу особу. Продаж між двома звичайними особами не підпадає під дію цього положення.",
+      "tr": "10.7.2027 tarihinden itibaren Avrupa Birliği'ndeki bir tüccara veya şirkete 10.000 Euro'dan fazla nakit ödeme yapılamaz ve 3.000 Euro'dan itibaren nakit ödemelerde tüccar kimliğinizi kontrol eder. İki sıradan kişi arasındaki satışlar kapsama dahil değildir.",
+      "fa": "از تاریخ 10.7.2027، پرداخت نقدی بیش از 10,000 یورو به یک تاجر یا شرکت در اتحادیه اروپا مجاز نیست و از مبلغ 3,000 یورو به بالا، تاجر باید هویت شما را تأیید کند. معاملات بین دو شخص عادی مشمول این قانون نیست.",
+      "ru": "С 10.07.2027 г. запрещается осуществлять наличные платежи на сумму более 10 000 евро в пользу продавца или компании в Европейском Союзе, а при наличных платежах на сумму от 3 000 евро продавец обязан проверить вашу личность. Продажа между двумя физическими лицами не подпадает под действие этого правила.",
+      "date": "08.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "من 1.1.2027 تنخفض مساهمة الصندوق الصحي في تعويض الأسنان Zahnersatz من 60% إلى 50%، ومع دفتر المكافآت Bonusheft من 70% إلى 60% بعد 5 سنوات ومن 75% إلى 65% بعد 10 سنوات.",
+      "de": "Ab dem 1.1.2027 sinkt der Festzuschuss der Krankenkasse für Zahnersatz von 60 % auf 50 %, mit Bonusheft nach 5 Jahren von 70 % auf 60 % und nach 10 Jahren von 75 % auf 65 %.",
+      "en": "From January 1, 2027, the health insurance fund's contribution to dental prostheses (Zahnersatz) will decrease from 60% to 50%, and with the Bonusheft (bonus booklet), it will decrease from 70% to 60% after 5 years and from 75% to 65% after 10 years.",
+      "uk": "З 1 січня 2027 року внесок фонду медичного страхування у відшкодування вартості зубних протезів (Zahnersatz) зменшиться з 60% до 50%, а з бонусною книжкою (Bonusheft) — з 70% до 60% через 5 років і з 75% до 65% через 10 років.",
+      "tr": "1.1.2027 tarihinden itibaren sağlık sigortası kurumunun Zahnersatz (diş protezi) tazminatına yaptığı katkı %60'tan %50'ye, Bonusheft (prim defteri) ile birlikte 5 yıl sonra %70'ten %60'a ve 10 yıl sonra %75'ten %65'e düşecektir.",
+      "fa": "از تاریخ 1 ژانویه 2027، سهم صندوق بیمه سلامت در جبران هزینه دندان مصنوعی Zahnersatz از 60% به 50% و با داشتن دفترچه پاداش Bonusheft از 70% به 60% پس از 5 سال و از 75% به 65% پس از 10 سال کاهش می‌یابد.",
+      "ru": "С 01.01.2027 г. доля участия фонда медицинского страхования в возмещении расходов на зубные протезы (Zahnersatz) снижается с 60% до 50%, а при наличии бонусной книжки (Bonusheft) — с 70% до 60% через 5 лет и с 75% до 65% через 10 лет.",
+      "date": "08.12.2026",
+      "visible": true
+    },
     {
       "ar": "إذا كان صندوقك الصحي يدفع عنك أدوية المعالجة المثلية Homöopathie كخدمة إضافية، فهذا مسموح فقط حتى 31.12.2026، ثم يمنعه القانون من 1.1.2027.",
       "de": "Wenn Ihre Krankenkasse Homöopathie als Zusatzleistung für Sie bezahlt, ist dies nur bis zum 31.12.2026 zulässig und ab dem 1.1.2027 gesetzlich verboten.",
