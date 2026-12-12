@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "10.12.2026 12:20"
+    "last_updated": "12.12.2026 12:45"
   },
   "gold": {
-    "k24": 111.68,
-    "k21": 97.72,
-    "k18": 83.76,
-    "updatedAt": "10.12.2026 12:20"
+    "k24": 111.19,
+    "k21": 97.29,
+    "k18": 83.39,
+    "updatedAt": "12.12.2026 12:45"
   },
   "news": [
+    {
+      "ar": "عند الثلج أو الجليد أو الصقيع على الطريق يجب أن تحمل إطارات السيارة رمز الجبل مع ندفة الثلج، ولم تعد علامة M+S وحدها كافية. المخالفة 60 يورو ونقطة في Flensburg، وتصل إلى 120 يورو عند وقوع حادث.",
+      "de": "Bei Schnee, Eis oder Glätte auf der Straße müssen die Reifen das Alpine-Symbol (Bergpiktogramm mit Schneeflocke) tragen, die M+S-Kennzeichnung allein reicht nicht mehr. Das Bußgeld beträgt 60 Euro und einen Punkt in Flensburg, bei einem Unfall bis zu 120 Euro.",
+      "en": "When there is snow, ice, or frost on the road, the car's tires must bear the mountain symbol with the snowflake. The M+S marking alone is no longer sufficient. The fine is 60 euros and one point on your Flensburg record, and up to 120 euros in the event of an accident.",
+      "uk": "У разі снігу, ожеледиці або гололедиці на дорозі шини автомобіля повинні мати позначку у вигляді гори зі сніжинкою. Позначки M+S вже недостатньо. Штраф становить 60 євро та один бал у Фленсбурзькому реєстрі порушень, а в разі ДТП — до 120 євро.",
+      "tr": "Yolda kar, buz veya kırağı olduğunda araç lastiklerinde kar taneli dağ sembolü bulunmalıdır. Artık yalnızca M+S işareti yeterli değildir. Ceza 60 Euro ve Flensburg'da bir ceza puanıdır; kaza durumunda ise 120 Euro'ya kadar çıkabilir.",
+      "fa": "در صورت وجود برف، یخ یا یخبندان در جاده، تایر خودرو باید دارای علامت کوه با دانه برف باشد و علامت M+S به تنهایی دیگر کافی نیست. جریمه 60 یورو و یک امتیاز در فلنسبورگ و در صورت وقوع حادثه تا 120 یورو است.",
+      "ru": "При наличии снега, льда или гололеда на дороге шины автомобиля должны иметь маркировку в виде горы со снежинкой. Одной маркировки M+S больше недостаточно. Штраф составляет 60 евро и один штрафной балл в Фленсбурге, а в случае ДТП — до 120 евро.",
+      "date": "12.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "ما تشتريه من متجر لا يحق لك قانونياً إرجاعه إذا كان سليماً، إلا إذا وعدك المتجر بذلك، فاطلب كتابة الإرجاع على الإيصال. أما ما تشتريه عبر الإنترنت فيمكنك إلغاؤه خلال 14 يوماً من الاستلام دون ذكر سبب.",
+      "de": "Sie haben kein gesetzliches Recht, Waren, die Sie in einem Geschäft gekauft haben, zurückzugeben, wenn sie unbeschädigt sind, es sei denn, das Geschäft hat Ihnen dies zugesagt. Lassen Sie sich die Rückgabe auf dem Kassenbon vermerken. Online-Käufe können Sie innerhalb von 14 Tagen nach Erhalt ohne Angabe von Gründen stornieren.",
+      "en": "You are not legally entitled to return items purchased from a store if they are in good condition, unless the store has promised to allow returns. In such cases, ask for the return policy to be noted on the receipt. However, you can cancel online purchases within 14 days of receipt without providing a reason.",
+      "uk": "Ви не маєте законного права повернути товар, придбаний у магазині, якщо він неушкоджений, за винятком випадків, коли магазин пообіцяв вам це зробити. У такому разі попросіть зазначити можливість повернення на чеку. Що стосується товарів, придбаних в Інтернеті, ви можете відмовитися від них протягом 14 днів з моменту отримання без пояснення причин.",
+      "tr": "Bir mağazadan satın aldığınız ürünü, mağaza size bu konuda söz vermişse hariç olmak üzere, sağlam olduğu sürece yasal olarak iade etme hakkınız yoktur. Bu nedenle, iade işleminin fiş üzerine yazılmasını talep edin. İnternetten satın aldığınız ürünleri ise bir sebep belirtmeksizin teslim aldıktan sonraki 14 gün içinde iptal edebilirsiniz.",
+      "fa": "آنچه را که از فروشگاه خریداری می‌کنید، اگر سالم باشد، از نظر قانونی حق ندارید آن را برگردانید، مگر اینکه فروشگاه به شما قول داده باشد. در این صورت، درخواست کنید که امکان بازگرداندن کالا روی رسید نوشته شود. اما آنچه را که به صورت آنلاین خریداری می‌کنید، می‌توانید ظرف 14 روز پس از دریافت، بدون ذکر دلیل، لغو کنید.",
+      "ru": "По закону вы не имеете права вернуть товар, приобретенный в магазине, если он в исправном состоянии, за исключением случаев, когда магазин обещал вам это. В таком случае попросите указать информацию о возможности возврата на чеке. Что касается покупок, сделанных через Интернет, вы можете отменить их в течение 14 дней с момента получения без указания причины.",
+      "date": "12.12.2026",
+      "visible": true
+    },
     {
       "ar": "من 22.10.2027 تُطبَّق حقوق المسافرين الجديدة في الاتحاد الأوروبي: الطفل تحت 14 سنة يجلس بجانب مرافقه دون رسوم حجز مقعد إذا حُجزا معاً، والقطعة الشخصية الصغيرة تحت المقعد مجانية، والتعويض عن التأخير 3 ساعات أو أكثر يبقى 250 أو 400 أو 600 يورو.",
       "de": "Ab dem 22.10.2027 gelten neue Passagierrechte in der EU: Kinder unter 14 Jahren sitzen neben ihrer Begleitperson ohne Sitzplatzreservierungsgebühr, wenn sie gemeinsam gebucht werden. Das kleine persönliche Gepäckstück unter dem Sitz ist kostenlos. Die Entschädigung für Verspätungen von 3 Stunden oder mehr beträgt weiterhin 250, 400 oder 600 Euro.",
