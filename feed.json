@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "12.12.2026 12:45"
+    "last_updated": "13.12.2026 10:44"
   },
   "gold": {
     "k24": 111.19,
     "k21": 97.29,
     "k18": 83.39,
-    "updatedAt": "12.12.2026 12:45"
+    "updatedAt": "13.12.2026 10:44"
   },
   "news": [
+    {
+      "ar": "لا يجوز قطع الكهرباء أو الغاز إلا إذا بلغ دينك ضعف القسط الشهري و100 يورو على الأقل، وبعد إنذار قبل 4 أسابيع ثم رسالة قبل 8 أيام عمل. ومن عنده المورّد الأساسي (Grundversorger) له حق اتفاق تقسيط لتجنّب القطع.",
+      "de": "Strom oder Gas dürfen nur dann abgestellt werden, wenn Ihre Schuld das Doppelte der monatlichen Rate und mindestens 100 Euro beträgt, und zwar nach einer Ankündigung 4 Wochen im Voraus und anschließend einem Schreiben 8 Werktage im Voraus. Wer einen Grundversorger hat, hat das Recht, eine Ratenzahlungsvereinbarung zu treffen, um eine Unterbrechung der Versorgung zu vermeiden.",
+      "en": "Electricity or gas may only be disconnected if your debt amounts to twice the monthly installment and at least 100 euros, and after a warning 4 weeks in advance, followed by a notice 8 working days in advance. Anyone who has a basic supplier (Grundversorger) has the right to enter into an installment agreement to avoid disconnection.",
+      "uk": "Електро- або газопостачання може бути припинено лише в тому випадку, якщо ваша заборгованість становить щонайменше подвійну суму щомісячного платежу та 100 євро, а також після попередження за 4 тижні, а потім повідомлення за 8 робочих днів. Особа, яка має базового постачальника (Grundversorger), має право укласти угоду про розстрочку, щоб уникнути відключення.",
+      "tr": "Elektrik veya gaz kesintisi ancak borcunuz aylık taksitin iki katına ve en az 100 Euro'ya ulaşmışsa, 4 hafta önceden yapılan bir ihtar ve ardından 8 iş günü önceden gönderilen bir mektuptan sonra yapılabilir. Temel tedarikçisi (Grundversorger) olanlar, kesintiyi önlemek için taksitli ödeme anlaşması yapma hakkına sahiptir.",
+      "fa": "قطع برق یا گاز تنها در صورتی مجاز است که بدهی شما دو برابر قسط ماهانه و حداقل 100 یورو باشد و پس از اخطار 4 هفته قبل و سپس نامه 8 روز کاری قبل انجام شود. هر کسی که تأمین‌کننده اصلی (Grundversorger) داشته باشد، حق دارد برای جلوگیری از قطع خدمات، توافق‌نامه پرداخت اقساطی منعقد کند.",
+      "ru": "Электроснабжение или газоснабжение могут быть прекращены только в том случае, если ваша задолженность составляет не менее двойного размера ежемесячного платежа и 100 евро, а также после уведомления за 4 недели, а затем письма за 8 рабочих дней. Лицо, имеющее основного поставщика (Grundversorger), имеет право заключить соглашение о рассрочке, чтобы избежать отключения.",
+      "date": "13.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "قسيمة الشراء (Gutschein) التي اشتُريت في 2023 دون تاريخ انتهاء تنتهي صلاحيتها في 31.12.2026، لأن مدتها 3 سنوات تبدأ من نهاية سنة الشراء. استعملها قبل نهاية الشهر.",
+      "de": "Ein im Jahr 2023 erworbener Gutschein ohne Ablaufdatum verfällt am 31.12.2026, da seine Gültigkeitsdauer von 3 Jahren ab dem Ende des Jahres des Kaufs beginnt. Nutzen Sie ihn vor Monatsende.",
+      "en": "A voucher (Gutschein) purchased in 2023 without an expiration date expires on December 31, 2026, because its validity period of 3 years starts from the end of the year of purchase. Use it before the end of the month.",
+      "uk": "Термін дії ваучера (Gutschein), придбаного в 2023 році без зазначення дати закінчення терміну дії, закінчується 31.12.2026 р., оскільки його термін дії становить 3 роки, починаючи з кінця року придбання. Скористайтеся ним до кінця місяця.",
+      "tr": "2023 yılında son kullanma tarihi olmadan satın alınan hediye çekinin (Gutschein) geçerlilik süresi, satın alma yılının sonundan itibaren başlayan 3 yıllık süre nedeniyle 31.12.2026 tarihinde sona erer. Ay sonundan önce kullanın.",
+      "fa": "بن خرید (Gutschein) که در سال 2023 بدون تاریخ انقضا خریداری شده است، در تاریخ 31.12.2026 منقضی می‌شود، زیرا مدت اعتبار آن 3 سال است که از پایان سال خرید شروع می‌شود. قبل از پایان ماه از آن استفاده کنید.",
+      "ru": "Подарочный сертификат (Gutschein), приобретенный в 2023 году без указания срока действия, действителен до 31.12.2026, поскольку его срок действия составляет 3 года, начиная с конца года покупки. Воспользуйтесь им до конца месяца.",
+      "date": "13.12.2026",
+      "visible": true
+    },
     {
       "ar": "عند الثلج أو الجليد أو الصقيع على الطريق يجب أن تحمل إطارات السيارة رمز الجبل مع ندفة الثلج، ولم تعد علامة M+S وحدها كافية. المخالفة 60 يورو ونقطة في Flensburg، وتصل إلى 120 يورو عند وقوع حادث.",
       "de": "Bei Schnee, Eis oder Glätte auf der Straße müssen die Reifen das Alpine-Symbol (Bergpiktogramm mit Schneeflocke) tragen, die M+S-Kennzeichnung allein reicht nicht mehr. Das Bußgeld beträgt 60 Euro und einen Punkt in Flensburg, bei einem Unfall bis zu 120 Euro.",
