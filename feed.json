@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "13.12.2026 10:44"
+    "last_updated": "15.12.2026 10:39"
   },
   "gold": {
-    "k24": 111.19,
-    "k21": 97.29,
-    "k18": 83.39,
-    "updatedAt": "13.12.2026 10:44"
+    "k24": 110.73,
+    "k21": 96.89,
+    "k18": 83.05,
+    "updatedAt": "15.12.2026 10:39"
   },
   "news": [
+    {
+      "ar": "إذا عملت يوم 24 ديسمبر بعد الساعة 14 أو يومي 25 و26 ديسمبر، فالعلاوة التي يدفعها لك صاحب العمل معفاة من الضريبة حتى 150% من أجرك الأساسي، ويوم 31 ديسمبر بعد الساعة 14 حتى 125%.",
+      "de": "Wenn Sie am 24. Dezember nach 14 Uhr oder am 25. und 26. Dezember arbeiten, ist der Zuschlag, den Ihr Arbeitgeber Ihnen zahlt, bis zu 150 % Ihres Grundlohns steuerfrei, und am 31. Dezember nach 14 Uhr bis zu 125 %.",
+      "en": "If you work on December 24 after 2:00 p.m. or on December 25 and 26, the premium paid to you by your employer is tax-exempt up to 150% of your basic wage, and on December 31 after 2:00 p.m. up to 125%.",
+      "uk": "Якщо ви працюєте 24 грудня після 14:00 або 25 та 26 грудня, надбавка, яку вам сплачує роботодавець, не оподатковується до 150% від вашої базової заробітної плати, а 31 грудня після 14:00 – до 125%.",
+      "tr": "24 Aralık'ta saat 14.00'ten sonra veya 25 ve 26 Aralık'ta çalışırsanız, işvereninizin size ödediği ek ödeme (Zuschlag) temel ücretinizin %150'sine kadar vergiden muaftır; 31 Aralık'ta saat 14.00'ten sonra ise %125'e kadar.",
+      "fa": "اگر در روز 24 دسامبر بعد از ساعت 14 یا در روزهای 25 و 26 دسامبر کار کنید، حق‌الزحمه‌ای که کارفرمایتان به شما پرداخت می‌کند تا سقف 150 درصد حقوق پایه شما معاف از مالیات است و در روز 31 دسامبر بعد از ساعت 14 تا سقف 125 درصد معاف از مالیات است.",
+      "ru": "Если вы работаете 24 декабря после 14:00 или 25 и 26 декабря, надбавка, выплачиваемая вам работодателем, не облагается налогом в размере до 150% от вашего базового оклада, а 31 декабря после 14:00 — до 125%.",
+      "date": "15.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "الإجازة السنوية (Urlaub) يجب أن تؤخذ قبل نهاية السنة، وتنتقل حتى 31.03.2027 فقط لسبب عمل أو سبب شخصي ملحّ. ولا تسقط الأيام المتبقية إلا إذا نبّهك صاحب العمل إليها كتابياً وفي الوقت المناسب.",
+      "de": "Der Jahresurlaub (Urlaub) muss vor Jahresende genommen werden und kann nur aus beruflichen oder zwingenden persönlichen Gründen bis zum 31.03.2027 übertragen werden. Die verbleibenden Urlaubstage verfallen nur, wenn der Arbeitgeber Sie schriftlich und rechtzeitig darauf hingewiesen hat.",
+      "en": "Annual leave (Urlaub) must be taken before the end of the year and can only be carried over until March 31, 2027, for work-related or compelling personal reasons. The remaining days are forfeited only if the employer notifies you of them in writing and in a timely manner.",
+      "uk": "Щорічну відпустку (Urlaub) необхідно використати до кінця року, і її можна перенести на період до 31.03.2027 р. лише з робочих або невідкладних особистих причин. Дні, що залишилися, не втрачаються, якщо тільки роботодавець не повідомить вас про це в письмовій формі та своєчасно.",
+      "tr": "Yıllık izin (Urlaub) yıl sonundan önce kullanılmalıdır ve yalnızca iş veya acil kişisel nedenlerle 31.03.2027 tarihine kadar devredilebilir. Kalan günler, yalnızca işveren sizi yazılı olarak ve zamanında bilgilendirirse kaybedilir.",
+      "fa": "مرخصی سالانه (Urlaub) باید قبل از پایان سال گرفته شود و فقط به دلیل کاری یا دلیل شخصی ضروری تا تاریخ 31.03.2027 قابل انتقال است. روزهای باقی‌مانده فقط در صورتی از بین می‌روند که کارفرما به موقع و به صورت کتبی شما را از آنها مطلع کند.",
+      "ru": "Ежегодный отпуск (Urlaub) должен быть использован до конца года и может быть перенесен на период до 31.03.2027 только по производственной или уважительной личной причине. Оставшиеся дни не аннулируются, если только работодатель не уведомит вас об этом в письменной форме и своевременно.",
+      "date": "15.12.2026",
+      "visible": true
+    },
     {
       "ar": "لا يجوز قطع الكهرباء أو الغاز إلا إذا بلغ دينك ضعف القسط الشهري و100 يورو على الأقل، وبعد إنذار قبل 4 أسابيع ثم رسالة قبل 8 أيام عمل. ومن عنده المورّد الأساسي (Grundversorger) له حق اتفاق تقسيط لتجنّب القطع.",
       "de": "Strom oder Gas dürfen nur dann abgestellt werden, wenn Ihre Schuld das Doppelte der monatlichen Rate und mindestens 100 Euro beträgt, und zwar nach einer Ankündigung 4 Wochen im Voraus und anschließend einem Schreiben 8 Werktage im Voraus. Wer einen Grundversorger hat, hat das Recht, eine Ratenzahlungsvereinbarung zu treffen, um eine Unterbrechung der Versorgung zu vermeiden.",
