@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "15.12.2026 10:39"
+    "last_updated": "16.12.2026 13:34"
   },
   "gold": {
-    "k24": 110.73,
-    "k21": 96.89,
-    "k18": 83.05,
-    "updatedAt": "15.12.2026 10:39"
+    "k24": 109.85,
+    "k21": 96.12,
+    "k18": 82.39,
+    "updatedAt": "16.12.2026 13:34"
   },
   "news": [
+    {
+      "ar": "التقاعد لشهر يناير يُحوَّل يوم 29.01.2027 لمن بدأ تقاعده من أبريل 2004 فما بعد، ويوم 30.12.2026 لمن بدأ تقاعده قبل ذلك.",
+      "de": "Die Rente für den Monat Januar wird am 29.01.2027 für diejenigen überwiesen, deren Rentenbezug ab April 2004 begonnen hat, und am 30.12.2026 für diejenigen, deren Rentenbezug davor begonnen hat.",
+      "en": "The January pension will be transferred on January 29, 2027, for those who started their retirement from April 2004 onwards, and on December 30, 2026, for those who started their retirement before that.",
+      "uk": "Пенсія за січень перераховується 29.01.2027 р. для тих, хто вийшов на пенсію з квітня 2004 р. і пізніше, та 30.12.2026 р. для тих, хто вийшов на пенсію раніше.",
+      "tr": "Ocak ayı emekli maaşı, emekliliğine Nisan 2004'ten itibaren başlayanlar için 29.01.2027 tarihinde, emekliliğine bundan önce başlayanlar için ise 30.12.2026 tarihinde ödenecektir.",
+      "fa": "حقوق بازنشستگی ماه ژانویه برای کسانی که از آوریل 2004 به بعد بازنشسته شده‌اند، در تاریخ 29.01.2027 و برای کسانی که قبل از آن بازنشسته شده‌اند، در تاریخ 30.12.2026 واریز می‌شود.",
+      "ru": "Пенсия за январь перечисляется 29.01.2027 г. тем, кто начал получать пенсию с апреля 2004 г. и позднее, и 30.12.2026 г. тем, кто начал получать пенсию ранее.",
+      "date": "16.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "مساعدة الطفل (Kindergeld) لشهر يناير تُحوَّل حسب آخر رقم في رقم ملف مساعدة الطفل: من 8 يناير للرقم 0 حتى 26 يناير للرقم 9، أي متأخرة عن ديسمبر. ومساعدة الطفل الإضافية (Kinderzuschlag) تصل في اليوم نفسه.",
+      "de": "Das Kindergeld für den Monat Januar wird entsprechend der letzten Ziffer der Kindergeldnummer überwiesen: vom 8. Januar für die Ziffer 0 bis zum 26. Januar für die Ziffer 9, d. h. später als im Dezember. Der Kinderzuschlag wird am selben Tag überwiesen.",
+      "en": "The Child Benefit (Kindergeld) for January is transferred based on the last digit of the Child Benefit file number: from January 8th for the number 0 to January 26th for the number 9, i.e., later than December. The additional child allowance (Kinderzuschlag) arrives on the same day.",
+      "uk": "Допомога на дитину (Kindergeld) за січень перераховується відповідно до останньої цифри номера справи про допомогу на дитину: з 8 січня для цифри 0 до 26 січня для цифри 9, тобто із затримкою відносно грудня. Додаткова допомога на дитину (Kinderzuschlag) надходить того самого дня.",
+      "tr": "Ocak ayı çocuk parası (Kindergeld), çocuk parası dosya numarasının son rakamına göre aktarılır: 0 rakamı için 8 Ocak'tan 9 rakamı için 26 Ocak'a kadar, yani Aralık ayına göre geç aktarılır. Ek çocuk yardımı (Kinderzuschlag) ise aynı gün ulaşır.",
+      "fa": "کمک‌هزینه فرزند (Kindergeld) برای ماه ژانویه بر اساس آخرین رقم شماره پرونده کمک‌هزینه فرزند واریز می‌شود: از 8 ژانویه برای رقم 0 تا 26 ژانویه برای رقم 9، یعنی با تأخیر نسبت به دسامبر. کمک‌هزینه اضافی فرزند (Kinderzuschlag) در همان روز واریز می‌شود.",
+      "ru": "Пособие на ребенка (Kindergeld) за январь перечисляется в зависимости от последней цифры номера дела о пособии на ребенка: с 8 января для цифры 0 до 26 января для цифры 9, то есть с задержкой по сравнению с декабрем. Дополнительное пособие на ребенка (Kinderzuschlag) поступает в тот же день.",
+      "date": "16.12.2026",
+      "visible": true
+    },
     {
       "ar": "إذا عملت يوم 24 ديسمبر بعد الساعة 14 أو يومي 25 و26 ديسمبر، فالعلاوة التي يدفعها لك صاحب العمل معفاة من الضريبة حتى 150% من أجرك الأساسي، ويوم 31 ديسمبر بعد الساعة 14 حتى 125%.",
       "de": "Wenn Sie am 24. Dezember nach 14 Uhr oder am 25. und 26. Dezember arbeiten, ist der Zuschlag, den Ihr Arbeitgeber Ihnen zahlt, bis zu 150 % Ihres Grundlohns steuerfrei, und am 31. Dezember nach 14 Uhr bis zu 125 %.",
