@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "16.12.2026 13:34"
+    "last_updated": "18.12.2026 11:27"
   },
   "gold": {
-    "k24": 109.85,
-    "k21": 96.12,
-    "k18": 82.39,
-    "updatedAt": "16.12.2026 13:34"
+    "k24": 109.53,
+    "k21": 95.84,
+    "k18": 82.15,
+    "updatedAt": "18.12.2026 11:27"
   },
   "news": [
+    {
+      "ar": "إذا ظهر عيب في سلعة جديدة خلال السنة الأولى من استلامها، فالقانون يفترض أنه موجود منذ البيع، وعلى البائع أن يثبت العكس. وحق ضمان العيوب (Gewährleistung) مدته سنتان، وهو غير «الضمان» الطوعي من الشركة المصنّعة.",
+      "de": "Tritt innerhalb des ersten Jahres nach Erhalt eines neuen Artikels ein Mangel auf, geht das Gesetz davon aus, dass dieser bereits zum Zeitpunkt des Verkaufs vorhanden war, und der Verkäufer muss das Gegenteil beweisen. Das Recht auf Gewährleistung (Gewährleistung) beträgt zwei Jahre und ist nicht mit der freiwilligen „Garantie“ des Herstellers gleichzusetzen.",
+      "en": "If a defect appears in a new item within the first year of receipt, the law presumes that it existed at the time of sale, and the seller must prove otherwise. The statutory right for defects (Gewährleistung) lasts two years and is not the same as the voluntary manufacturer's guarantee (Garantie).",
+      "uk": "Якщо протягом першого року з моменту отримання нового товару виявляється дефект, закон передбачає, що він існував на момент продажу, і продавець повинен довести протилежне. Право на гарантію щодо дефектів (Gewährleistung) діє протягом двох років і відрізняється від добровільної «гарантії» виробника.",
+      "tr": "Yeni bir üründe teslim alındıktan sonraki ilk yıl içinde bir kusur ortaya çıkarsa, yasa bu kusurun satış anından itibaren mevcut olduğunu varsayar ve satıcının aksini kanıtlaması gerekir. Kusur garantisi hakkı (Gewährleistung) iki yıldır ve üreticinin gönüllü \"garantisi\" değildir.",
+      "fa": "اگر در سال اول دریافت یک کالای نو، عیبی در آن ظاهر شود، قانون فرض می‌کند که این عیب از زمان فروش وجود داشته است و فروشنده باید خلاف آن را ثابت کند. حق ضمانت عیوب (Gewährleistung) دو سال اعتبار دارد و با «گارانتی» اختیاری شرکت سازنده متفاوت است.",
+      "ru": "Если в течение первого года с момента получения нового товара обнаруживается дефект, закон предполагает, что он существовал с момента продажи, и продавец должен доказать обратное. Право на гарантию в отношении дефектов (Gewährleistung) действует в течение двух лет и отличается от добровольной «гарантии» производителя.",
+      "date": "18.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "من لا يلزمه تقديم الإقرار الضريبي (Steuererklärung) يستطيع تقديمه طوعاً عن سنة 2022 حتى 31.12.2026 فقط. يجب أن يصل إلى مكتب الضرائب في هذا التاريخ، ولا يكفي ختم البريد. بعده تضيع إعادة الضريبة لتلك السنة.",
+      "de": "Wer keine Steuererklärung abgeben muss, kann diese für das Jahr 2022 nur noch bis zum 31.12.2026 freiwillig abgeben. Sie muss an diesem Tag beim Finanzamt eingehen; der Poststempel reicht nicht aus. Danach verfällt der Anspruch auf Steuererstattung für dieses Jahr.",
+      "en": "Those who are not required to file a tax return (Steuererklärung) can do so voluntarily for the year 2022 only until December 31, 2026. It must reach the tax office by this date; the postmark is not sufficient. After that, the tax refund for that year is forfeited.",
+      "uk": "Особи, які не зобов’язані подавати податкову декларацію (Steuererklärung), можуть зробити це добровільно за 2022 рік лише до 31.12.2026. Вона має надійти до податкової інспекції до цієї дати, а поштового штемпеля недостатньо. Після цієї дати можливість повернення податку за цей рік буде втрачено.",
+      "tr": "Vergi beyannamesi (Steuererklärung) vermesi zorunlu olmayan kişiler, 2022 yılına ilişkin beyannameyi yalnızca 31.12.2026 tarihine kadar gönüllü olarak verebilirler. Bu tarihte vergi dairesine ulaşmış olmalıdır; postanın damgası yeterli değildir. Bu tarihten sonra o yıla ait vergi iadesi hakkı kaybedilir.",
+      "fa": "کسانی که ملزم به ارائه اظهارنامه مالیاتی (Steuererklärung) نیستند، می‌توانند آن را به‌صورت داوطلبانه فقط برای سال 2022 تا تاریخ 31.12.2026 ارائه دهند. باید در این تاریخ به اداره مالیات برسد و مهر پست کافی نیست. پس از آن، امکان استرداد مالیات برای آن سال از بین می‌رود.",
+      "ru": "Лица, которые не обязаны подавать налоговую декларацию (Steuererklärung), могут подать ее добровольно за 2022 год только до 31.12.2026. Она должна поступить в налоговую инспекцию до этой даты, и почтового штемпеля недостаточно. После этой даты возможность возврата налога за этот год утрачивается.",
+      "date": "18.12.2026",
+      "visible": true
+    },
     {
       "ar": "التقاعد لشهر يناير يُحوَّل يوم 29.01.2027 لمن بدأ تقاعده من أبريل 2004 فما بعد، ويوم 30.12.2026 لمن بدأ تقاعده قبل ذلك.",
       "de": "Die Rente für den Monat Januar wird am 29.01.2027 für diejenigen überwiesen, deren Rentenbezug ab April 2004 begonnen hat, und am 30.12.2026 für diejenigen, deren Rentenbezug davor begonnen hat.",
