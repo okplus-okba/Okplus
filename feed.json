@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "19.12.2026 12:25"
+    "last_updated": "21.12.2026 11:03"
   },
   "gold": {
-    "k24": 110.19,
-    "k21": 96.42,
-    "k18": 82.65,
-    "updatedAt": "19.12.2026 12:25"
+    "k24": 109.75,
+    "k21": 96.03,
+    "k18": 82.31,
+    "updatedAt": "21.12.2026 11:03"
   },
   "news": [
+    {
+      "ar": "من يبدأ تدريباً مهنياً (Ausbildung) في سنة 2027 لا يقل راتبه عن 764 يورو في السنة الأولى و902 يورو في الثانية (كان 724 ثم 854 يورو)، إلا إذا كانت الشركة ملتزمة بعقد عمل جماعي (Tarifvertrag).",
+      "de": "Wer 2027 eine Ausbildung beginnt, verdient im ersten Jahr mindestens 764 Euro und im zweiten Jahr 902 Euro (bisher 724 bzw. 854 Euro), es sei denn, das Unternehmen ist an einen Tarifvertrag gebunden.",
+      "en": "Anyone who starts a vocational training program (Ausbildung) in 2027 will earn no less than EUR 764 in the first year and EUR 902 in the second year (previously EUR 724 and EUR 854), unless the company is bound by a collective bargaining agreement (Tarifvertrag).",
+      "uk": "Той, хто розпочне професійне навчання (Ausbildung) у 2027 році, отримуватиме не менше 764 євро на рік у перший рік і 902 євро на другий рік (раніше було 724 і 854 євро відповідно), якщо компанія не зобов’язана дотримуватися колективного трудового договору (Tarifvertrag).",
+      "tr": "2027 yılında mesleki eğitime (Ausbildung) başlayan bir kişi, şirket bir toplu iş sözleşmesine (Tarifvertrag) tabi değilse, ilk yılında en az 764 euro, ikinci yılında ise en az 902 euro maaş alacaktır (önceden bu tutarlar sırasıyla 724 ve 854 euroydu).",
+      "fa": "کسی که در سال 2027 دوره کارآموزی حرفه‌ای (Ausbildung) را آغاز می‌کند، دستمزدش در سال اول کمتر از 764 یورو و در سال دوم کمتر از 902 یورو نخواهد بود (قبلاً 724 و سپس 854 یورو بود)، مگر اینکه شرکت به یک قرارداد جمعی کار (Tarifvertrag) متعهد باشد.",
+      "ru": "Лица, начинающие профессиональное обучение (Ausbildung) в 2027 году, будут получать не менее 764 евро в первый год и 902 евро во второй год (ранее 724 и 854 евро соответственно), если только компания не связана коллективным трудовым договором (Tarifvertrag).",
+      "date": "21.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "من 1.1.2027 لا يحتاج من يأخذ مساعدة الجوب سنتر (Jobcenter) أن يسلّم شهادة المرض بنفسه، فالجوب سنتر يطلبها إلكترونياً من صندوق التأمين الصحي. لكن يجب إبلاغه بالمرض فوراً، والورقة تبقى مطلوبة للتأمين الخاص ومرض الطفل والطبيب خارج ألمانيا.",
+      "de": "Ab dem 1.1.2027 müssen Personen, die Leistungen vom Jobcenter beziehen, die Krankschreibung nicht mehr selbst einreichen: Das Jobcenter ruft sie elektronisch bei der Krankenkasse ab. Die Krankheit muss dem Jobcenter aber sofort gemeldet werden. Bei privater Krankenversicherung, Krankheit des Kindes und Ärzten im Ausland bleibt die Bescheinigung auf Papier nötig.",
+      "en": "From January 1, 2027, individuals receiving assistance from the Jobcenter will no longer need to submit their sick notes in person. The Jobcenter will request them electronically from the health insurance fund. However, the Jobcenter must be informed of the illness immediately, and the certificate remains required for private insurance, child illness, and doctors outside Germany.",
+      "uk": "Починаючи з 01.01.2027 р. особи, які отримують допомогу від центру зайнятости (Jobcenter), не повинні самостійно подавати довідку про хворобу. Центр зайнятости запитує її в електронному вигляді в касі медичного страхування. Однак про захворювання слід повідомляти негайно, а довідка залишається обов’язковою для приватного страхування, у разі хвороби дитини та звернення до лікаря за межами Німеччини.",
+      "tr": "1.1.2027 tarihinden itibaren, İş Merkezi'nden (Jobcenter) yardım alan kişilerin hastalık raporunu kendilerinin teslim etmelerine gerek yoktur. İş Merkezi, bu raporu elektronik olarak sağlık sigortası kurumundan talep edecektir. Ancak hastalık derhal bildirilmelidir. Özel sigorta, çocuğun hastalığı ve Almanya dışındaki doktor için belge yine de gereklidir.",
+      "fa": "از تاریخ 1.1.2027، افرادی که از مرکز مشاغل (Jobcenter) کمک دریافت می‌کنند، نیازی به ارائه شخصاً گواهی بیماری ندارند، زیرا مرکز مشاغل این گواهی را به صورت الکترونیکی از صندوق بیمه سلامت درخواست می‌کند. اما باید فوراً بیماری به آن اطلاع داده شود و همچنان برای بیمه خصوصی، بیماری کودک و پزشک خارج از آلمان ارائه گواهی لازم است.",
+      "ru": "С 01.01.2027 лицам, получающим помощь от Центра занятости (Jobcenter), не нужно самостоятельно предоставлять справку о болезни, поскольку Центр занятости запрашивает её в электронном виде у фонда медицинского страхования. Однако о болезни следует сообщать незамедлительно, а справка по-прежнему требуется для частного страхования, в случае болезни ребенка и при обращении к врачу за пределами Германии.",
+      "date": "21.12.2026",
+      "visible": true
+    },
     {
       "ar": "إذا ظهر عيب في سلعة جديدة خلال السنة الأولى من استلامها، فالقانون يفترض أنه موجود منذ البيع، وعلى البائع أن يثبت العكس. وحق ضمان العيوب (Gewährleistung) مدته سنتان، وهو غير «الضمان» الطوعي من الشركة المصنّعة.",
       "de": "Tritt innerhalb des ersten Jahres nach Erhalt eines neuen Artikels ein Mangel auf, geht das Gesetz davon aus, dass dieser bereits zum Zeitpunkt des Verkaufs vorhanden war, und der Verkäufer muss das Gegenteil beweisen. Das Recht auf Gewährleistung (Gewährleistung) beträgt zwei Jahre und ist nicht mit der freiwilligen „Garantie“ des Herstellers gleichzusetzen.",
