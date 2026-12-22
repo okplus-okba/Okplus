@@ -7,13 +7,13 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "21.12.2026 11:03"
+    "last_updated": "22.12.2026 23:44"
   },
   "gold": {
     "k24": 109.75,
     "k21": 96.03,
     "k18": 82.31,
-    "updatedAt": "21.12.2026 11:03"
+    "updatedAt": "22.12.2026 23:44"
   },
   "news": [
     {
@@ -939,14 +939,14 @@
     "asylklage": {
       "youtube_url": "",
       "youtube_visible": true,
-      "alert": "",
-      "alert_visible": false,
-      "alert_de": "",
-      "alert_en": "",
-      "alert_uk": "",
-      "alert_tr": "",
-      "alert_fa": "",
-      "alert_ru": ""
+      "alert": "تنبيه مهم: هذه الأداة لا تفحص حالتك، بل تملأ نموذجاً عاماً من البيانات التي تكتبها أنت فقط. إذا كانت مهلة الطعن في قرارك أسبوعاً واحداً (innerhalb einer Woche)، أو كُتب في القرار offensichtlich unbegründet أو unzulässig، فلا تعتمد على هذه الأداة. اذهب اليوم نفسه إلى محامٍ، أو إلى مركز استشارة لجوء، أو إلى مكتب الطلبات Rechtsantragstelle في المحكمة المذكورة في قرارك.",
+      "alert_visible": true,
+      "alert_de": "Wichtiger Hinweis: Dieses Werkzeug prüft Ihren Fall nicht. Es füllt nur ein allgemeines Muster mit Ihren eigenen Angaben aus. Beträgt die Klagefrist in Ihrem Bescheid nur eine Woche („innerhalb einer Woche“) oder steht im Bescheid „offensichtlich unbegründet“ oder „unzulässig“, verlassen Sie sich nicht auf dieses Werkzeug. Gehen Sie noch heute zu einer Rechtsanwältin oder einem Rechtsanwalt, zu einer Asylverfahrensberatung oder zur Rechtsantragstelle des Gerichts, das in Ihrem Bescheid genannt ist.",
+      "alert_en": "Important: This tool does not check your case. It only fills in a general template with the details you enter yourself. If the deadline in your decision is only one week (\"innerhalb einer Woche\"), or the decision says \"offensichtlich unbegründet\" or \"unzulässig\", do not rely on this tool. Go today to a lawyer, an asylum counselling service, or the Rechtsantragstelle of the court named in your decision.",
+      "alert_uk": "Важливо: цей інструмент не перевіряє ваш випадок. Він лише заповнює загальний зразок даними, які ви вводите самі. Якщо строк оскарження у вашому рішенні лише один тиждень («innerhalb einer Woche») або в рішенні написано «offensichtlich unbegründet» чи «unzulässig», не покладайтеся на цей інструмент. Сьогодні ж зверніться до адвоката, до консультації з питань притулку або до Rechtsantragstelle суду, зазначеного у вашому рішенні.",
+      "alert_tr": "Önemli uyarı: Bu araç durumunuzu incelemez; yalnızca sizin yazdığınız bilgilerle genel bir örnek doldurur. Kararınızdaki dava süresi yalnızca bir hafta ise („innerhalb einer Woche“) ya da kararda „offensichtlich unbegründet“ veya „unzulässig“ yazıyorsa, bu araca güvenmeyin. Bugün bir avukata, bir iltica danışma merkezine veya kararınızda adı geçen mahkemenin Rechtsantragstelle birimine gidin.",
+      "alert_fa": "هشدار مهم: این ابزار وضعیت شما را بررسی نمی‌کند؛ فقط یک نمونهٔ عمومی را با معلوماتی که خودتان می‌نویسید پُر می‌کند. اگر مهلت اعتراض در تصمیم شما فقط یک هفته است («innerhalb einer Woche»)، یا در تصمیم «offensichtlich unbegründet» یا «unzulässig» نوشته شده، به این ابزار اعتماد نکنید. همین امروز به یک وکیل، یک مرکز مشوره پناهندگی، یا به Rechtsantragstelle محکمه‌ای بروید که در تصمیم شما نوشته شده است.",
+      "alert_ru": "Важно: этот инструмент не проверяет ваш случай. Он только заполняет общий образец данными, которые вы вводите сами. Если срок обжалования в вашем решении всего одна неделя («innerhalb einer Woche») или в решении написано «offensichtlich unbegründet» или «unzulässig», не полагайтесь на этот инструмент. Сегодня же обратитесь к адвокату, в консультацию по вопросам убежища или в Rechtsantragstelle суда, указанного в вашем решении."
     },
     "kaufvertrag": {
       "youtube_url": "",
