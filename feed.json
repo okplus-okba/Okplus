@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "22.12.2026 23:44"
+    "last_updated": "25.12.2026 12:53"
   },
   "gold": {
-    "k24": 109.75,
-    "k21": 96.03,
-    "k18": 82.31,
-    "updatedAt": "22.12.2026 23:44"
+    "k24": 109.21,
+    "k21": 95.56,
+    "k18": 81.9,
+    "updatedAt": "25.12.2026 12:53"
   },
   "news": [
+    {
+      "ar": "من 1.1.2027 تبدأ قاعدة تُلزم كل دوائر التسجيل في ألمانيا بتقديم تسجيل السكن عبر الإنترنت. تسجيل السكن الرئيسي أو تغيير العنوان بعد الانتقال يصير ممكناً من البيت. المصدر: الحكومة الاتحادية",
+      "de": "Ab dem 1.1.2027 gilt eine Regelung, nach der alle Meldeämter in Deutschland verpflichtet sind, die Wohnsitzanmeldung online anzubieten. Die Anmeldung des Hauptwohnsitzes oder die Änderung der Anschrift nach einem Umzug ist von zu Hause aus möglich. Quelle: Bundesregierung",
+      "en": "From January 1, 2027, a rule will come into effect requiring all registration offices in Germany to offer online residence registration. Registering your primary residence or changing your address after moving will be possible from home. Source: Federal Government",
+      "uk": "З 01.01.2027 р. набуває чинності норма, згідно з якою всі реєстраційні служби в Німеччині зобов’язані забезпечувати можливість реєстрації місця проживання в режимі онлайн. Реєстрація основного місця проживання або зміна адреси після переїзду стають можливими, не виходячи з дому. Джерело: Федеральний уряд",
+      "tr": "1.1.2027 tarihinden itibaren Almanya'daki tüm nüfus müdürlüklerinin ikamet kaydını internet üzerinden yapmalarını zorunlu kılan bir kural yürürlüğe girecektir. Ana ikametgahın kaydını yaptırmak veya taşındıktan sonra adres değişikliği yapmak artık evden mümkün olacaktır. Kaynak: Federal Hükûmet",
+      "fa": "از تاریخ 1.1.2027، قانونی لازم‌الاجرا می‌شود که طبق آن، کلیه ادارات ثبت‌نام در آلمان موظف خواهند بود امکان ثبت‌نام محل سکونت را به‌صورت آنلاین فراهم کنند. ثبت محل سکونت اصلی یا تغییر آدرس پس از نقل مکان از خانه امکان‌پذیر می‌شود. منبع: دولت فدرال",
+      "ru": "С 1 января 2027 года вступает в силу правило, обязывающее все регистрационные службы в Германии предоставлять услугу регистрации места жительства в режиме онлайн. Регистрация основного места жительства или изменение адреса после переезда теперь возможны из дома. Источник: Федеральное правительство",
+      "date": "25.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "ينتهي تخفيض ضريبة البنزين والديزل في 31.12.2026، ويبدأ سقف أسعار الوقود في 6.1.2027. بين 1 و 5 يناير لا يوجد تخفيض ولا سقف، فقد ترتفع الأسعار. المصدر: الحكومة الاتحادية",
+      "de": "Die Steuerermäßigung für Benzin und Diesel endet am 31.12.2026, und die Kraftstoffpreisobergrenze tritt am 06.01.2027 in Kraft. Zwischen dem 1. und 5. Januar gibt es weder eine Ermäßigung noch eine Preisobergrenze, sodass die Preise steigen können. Quelle: Bundesregierung",
+      "en": "The reduction in gasoline and diesel tax ends on December 31, 2026, and the fuel price cap begins on January 6, 2027. Between January 1 and 5, there is neither a reduction nor a cap, so prices may rise. Source: Federal Government",
+      "uk": "Зниження податку на бензин і дизельне пальне закінчується 31.12.2026, а граничний рівень цін на пальне починає діяти з 06.01.2027. З 1 по 5 січня не діятимуть ні зниження, ні граничні ціни, тому вартість може зрости. Джерело: Федеральний уряд",
+      "tr": "Benzin ve motorin vergi indirimi 31.12.2026 tarihinde sona erecek ve akaryakıt fiyat tavanı 6.1.2027 tarihinde başlayacaktır. 1-5 Ocak tarihleri arasında ne indirim ne de tavan fiyat uygulanacak; bu nedenle fiyatlar yükselebilir. Kaynak: Federal Hükûmet",
+      "fa": "کاهش مالیات بر بنزین و گازوئیل در تاریخ 31.12.2026 به پایان می‌رسد و سقف قیمت سوخت از تاریخ 6.1.2027 اعمال می‌شود. بین 1 تا 5 ژانویه نه تخفیفی وجود دارد و نه سقفی، بنابراین ممکن است قیمت‌ها افزایش یابد. منبع: دولت فدرال",
+      "ru": "Снижение налога на бензин и дизельное топливо прекращается 31.12.2026, а верхний предел цен на топливо вступает в силу 06.01.2027. С 1 по 5 января не действуют ни снижение, ни предельная цена, поэтому цены могут вырасти. Источник: Федеральное правительство",
+      "date": "25.12.2026",
+      "visible": true
+    },
     {
       "ar": "من يبدأ تدريباً مهنياً (Ausbildung) في سنة 2027 لا يقل راتبه عن 764 يورو في السنة الأولى و902 يورو في الثانية (كان 724 ثم 854 يورو)، إلا إذا كانت الشركة ملتزمة بعقد عمل جماعي (Tarifvertrag).",
       "de": "Wer 2027 eine Ausbildung beginnt, verdient im ersten Jahr mindestens 764 Euro und im zweiten Jahr 902 Euro (bisher 724 bzw. 854 Euro), es sei denn, das Unternehmen ist an einen Tarifvertrag gebunden.",
