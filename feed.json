@@ -7,13 +7,13 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "26.12.2026 22:31"
+    "last_updated": "26.12.2026 23:04"
   },
   "gold": {
     "k24": 109.21,
     "k21": 95.56,
     "k18": 81.9,
-    "updatedAt": "26.12.2026 22:31"
+    "updatedAt": "26.12.2026 23:04"
   },
   "news": [
     {
@@ -1182,7 +1182,7 @@
     },
     "jobsuche": {
       "youtube_url": "",
-      "youtube_visible": false,
+      "youtube_visible": true,
       "alert": "",
       "alert_visible": false,
       "alert_de": "",
@@ -1191,12 +1191,12 @@
       "alert_tr": "",
       "alert_fa": "",
       "alert_ru": "",
-      "youtube_url_de": "",
-      "youtube_url_en": "",
+      "youtube_url_de": "https://www.youtube.com/shorts/LUwsQRisg_E",
+      "youtube_url_en": "https://www.youtube.com/shorts/2YjTP1USuN4",
       "youtube_url_uk": "",
-      "youtube_url_tr": "",
-      "youtube_url_fa": "",
-      "youtube_url_ru": ""
+      "youtube_url_tr": "https://www.youtube.com/shorts/XrZpUU1N3as",
+      "youtube_url_fa": "https://www.youtube.com/shorts/6cVShe5Qp5U",
+      "youtube_url_ru": "https://www.youtube.com/shorts/UVFZAC_JpKM"
     },
     "notes": {
       "youtube_url": "",
@@ -1218,7 +1218,7 @@
     },
     "expenses": {
       "youtube_url": "",
-      "youtube_visible": false,
+      "youtube_visible": true,
       "alert": "",
       "alert_visible": false,
       "alert_de": "",
@@ -1227,12 +1227,12 @@
       "alert_tr": "",
       "alert_fa": "",
       "alert_ru": "",
-      "youtube_url_de": "",
-      "youtube_url_en": "",
+      "youtube_url_de": "https://www.youtube.com/shorts/_glau82N96k",
+      "youtube_url_en": "https://www.youtube.com/shorts/Uy_iKTmETLA",
       "youtube_url_uk": "",
-      "youtube_url_tr": "",
-      "youtube_url_fa": "",
-      "youtube_url_ru": ""
+      "youtube_url_tr": "https://www.youtube.com/shorts/k-A_GlT6ia4",
+      "youtube_url_fa": "https://www.youtube.com/shorts/49iERnLTEZ8",
+      "youtube_url_ru": "https://www.youtube.com/shorts/up3qoxwi8zY"
     },
     "phrases": {
       "youtube_url": "",
@@ -1343,8 +1343,8 @@
       "youtube_url_ru": "https://www.youtube.com/shorts/Hp-8J2Z9Gj8"
     },
     "kuendigung": {
-      "youtube_url": "",
-      "youtube_visible": false,
+      "youtube_url": "https://www.youtube.com/shorts/MUOa3ldKdkM",
+      "youtube_visible": true,
       "alert": "",
       "alert_visible": false,
       "alert_de": "",
@@ -1353,12 +1353,12 @@
       "alert_tr": "",
       "alert_fa": "",
       "alert_ru": "",
-      "youtube_url_de": "",
-      "youtube_url_en": "",
-      "youtube_url_uk": "",
-      "youtube_url_tr": "",
-      "youtube_url_fa": "",
-      "youtube_url_ru": ""
+      "youtube_url_de": "https://www.youtube.com/shorts/9hKjGzNtMQQ",
+      "youtube_url_en": "https://www.youtube.com/shorts/eEYsyESxQfY",
+      "youtube_url_uk": "https://www.youtube.com/shorts/5VkiRdCrq_0",
+      "youtube_url_tr": "https://www.youtube.com/shorts/AFJyAhfUJrw",
+      "youtube_url_fa": "https://www.youtube.com/shorts/WFRZF0s_5Ow",
+      "youtube_url_ru": "https://www.youtube.com/shorts/R115gqmXzGM"
     },
     "widerspruch": {
       "youtube_url": "",
@@ -1415,8 +1415,8 @@
       "youtube_url_ru": "https://www.youtube.com/shorts/Wk6YTlGdxxk"
     },
     "rente": {
-      "youtube_url": "",
-      "youtube_visible": false,
+      "youtube_url": "https://www.youtube.com/shorts/xV4Mbo9gDo0",
+      "youtube_visible": true,
       "alert": "",
       "alert_visible": false,
       "alert_de": "",
@@ -1425,12 +1425,12 @@
       "alert_tr": "",
       "alert_fa": "",
       "alert_ru": "",
-      "youtube_url_de": "",
-      "youtube_url_en": "",
+      "youtube_url_de": "https://www.youtube.com/shorts/Pz3stiXdB_w",
+      "youtube_url_en": "https://www.youtube.com/shorts/qS03UUH9Rxg",
       "youtube_url_uk": "",
-      "youtube_url_tr": "",
-      "youtube_url_fa": "",
-      "youtube_url_ru": ""
+      "youtube_url_tr": "https://www.youtube.com/shorts/EsDwpkQlZSo",
+      "youtube_url_fa": "https://www.youtube.com/shorts/lkgaQzu7zas",
+      "youtube_url_ru": "https://www.youtube.com/shorts/x9JyKhtoPeA"
     },
     "beratungshilfe": {
       "youtube_url": "",
