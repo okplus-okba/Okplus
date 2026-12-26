@@ -7,13 +7,13 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "26.12.2026 21:08"
+    "last_updated": "26.12.2026 21:57"
   },
   "gold": {
     "k24": 109.21,
     "k21": 95.56,
     "k18": 81.9,
-    "updatedAt": "26.12.2026 21:08"
+    "updatedAt": "26.12.2026 21:57"
   },
   "news": [
     {
@@ -1843,6 +1843,12 @@
     "items": {
       "ar": [
         {
+          "url": "https://youtu.be/Qtmcc47cnsw",
+          "title": "أهم التغييرات لعام 2027 في ألمانيا | الراتب والضرائب وكندرغيلد والصحة",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
           "url": "https://youtu.be/_XsGs2QZHGk",
           "title": "التدريب المهني في ألمانيا: راتب من أول يوم! أعلى المهن أجراً وحقوقك",
           "date": "2026-12-26",
@@ -1873,14 +1879,32 @@
           "visible": true
         },
         {
-          "url": "https://youtu.be/xk6fL9rPLE8",
-          "title": "الإقرار الضريبي في ألمانيا: لا تترك مالك للدولة | آخر فرصة لسنة 2022",
+          "url": "https://youtu.be/MQB8jEvqn00",
+          "title": "التأمين الصحي في ألمانيا: هل تدفع أكثر من اللازم؟ الحكومي أم الخاص",
           "date": "2026-12-26",
           "visible": true
         },
         {
-          "url": "https://youtu.be/MQB8jEvqn00",
-          "title": "التأمين الصحي في ألمانيا: هل تدفع أكثر من اللازم؟ الحكومي أم الخاص",
+          "url": "https://youtu.be/97BXEz6o2rE",
+          "title": "نظام المدارس في ألمانيا بالعربي | من الحضانة حتى الجامعة وطريق 12 مهنة",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/5Wwq6RTMdb4",
+          "title": "50 سؤال مهم في اختبار الجنسية الألمانية - الجزء الاول",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/lluaM9P4DMo",
+          "title": "اختبار الجنسية الألمانية Einbürgerungstest — الجزء الثاني",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/H6mfip_OFCM",
+          "title": "تعلّم الألمانية A1 | الدرس 1: مرحباً! كيف الحال؟ 🇩🇪",
           "date": "2026-12-26",
           "visible": true
         }
@@ -1905,8 +1929,32 @@
           "visible": true
         },
         {
-          "url": "https://www.youtube.com/shorts/v_8w-GglXD8",
-          "title": "Der Fehler vieler Eltern beim Gymnasium",
+          "url": "https://www.youtube.com/shorts/jLXN50AoJMw",
+          "title": "Anerkennung: Ist dein Abschluss in Deutschland anerkannt?",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/ud4e_Lni00A",
+          "title": "Rundfunkbeitrag: Bist du befreit? So prüfst du es",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/Q0-5XxHj6cE",
+          "title": "Mietpreisbremse: Zahlst du zu viel Miete? So prüfst du es",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/3yTuhRHbVVU",
+          "title": "SCHUFA-Auskunft kostenlos: Antrag als fertiges PDF erstellen",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/RmBf8EwA9AY",
+          "title": "Neu seit August 2026: Recht auf Ganztagsbetreuung in der Grundschule",
           "date": "2026-12-26",
           "visible": true
         },
@@ -1917,8 +1965,8 @@
           "visible": true
         },
         {
-          "url": "https://www.youtube.com/shorts/Evs28XVhazw",
-          "title": "3 Schlüssel zur Hochschule – nicht nur das Abitur",
+          "url": "https://www.youtube.com/shorts/moanPi2omqU",
+          "title": "„Er ist am Ende“ – stimmt das? Hauptschule-Empfehlung erklärt",
           "date": "2026-12-26",
           "visible": true
         },
@@ -1949,8 +1997,32 @@
           "visible": true
         },
         {
-          "url": "https://www.youtube.com/shorts/6M1UJQMFfFE",
-          "title": "The mistake many parents in Germany make",
+          "url": "https://www.youtube.com/shorts/0jtMnRxe-Uk",
+          "title": "Anerkennung: is your degree recognized in Germany?",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/mS-o4CJ29T4",
+          "title": "Rundfunkbeitrag: are you exempt from paying it?",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/RxeLeN7j5Hk",
+          "title": "Mietpreisbremse: are you paying more rent than allowed?",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/QRyQdR1se4s",
+          "title": "SCHUFA: rejected for a flat or contract? Get your free report",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/kXZQKX-relc",
+          "title": "New since August 2026: right to all-day care in primary school",
           "date": "2026-12-26",
           "visible": true
         },
@@ -1961,8 +2033,8 @@
           "visible": true
         },
         {
-          "url": "https://www.youtube.com/shorts/mo93l_ao-qA",
-          "title": "3 keys to university in Germany – not just the Abitur",
+          "url": "https://www.youtube.com/shorts/2y0U6i8Vepo",
+          "title": "“He’s finished” – is that true? Hauptschule recommendation explained",
           "date": "2026-12-26",
           "visible": true
         },
@@ -1993,8 +2065,32 @@
           "visible": true
         },
         {
-          "url": "https://www.youtube.com/shorts/TFmYfvOBw00",
-          "title": "Помилка багатьох батьків у Німеччині",
+          "url": "https://www.youtube.com/shorts/5VkiRdCrq_0",
+          "title": "Kündigung: як правильно розірвати договір у Німеччині",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/hygpg56IEGA",
+          "title": "Rundfunkbeitrag: перевір, чи можна тобі не платити",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/m7RF8YFa6WA",
+          "title": "Mietpreisbremse: а чи не переплачуєш ти за оренду?",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/v-mfh6FOy04",
+          "title": "SCHUFA: безкоштовна довідка, виправлення й видалення записів",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/sHMAVyl3ZtY",
+          "title": "Нове з серпня 2026: право на групу продовженого дня в початковій школі",
           "date": "2026-12-26",
           "visible": true
         },
@@ -2037,8 +2133,32 @@
           "visible": true
         },
         {
-          "url": "https://www.youtube.com/shorts/YPQqnM7tCCs",
-          "title": "Almanya’da birçok ailenin yaptığı hata",
+          "url": "https://www.youtube.com/shorts/-wO4TiiMiGE",
+          "title": "Anerkennung: Diploman Almanya'da tanınıyor mu? Önce bunu öğren",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/LlytcXuHkdg",
+          "title": "Rundfunkbeitrag: Muaf olabilir misin? Hemen kontrol et",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/JvJT4dgi4zc",
+          "title": "Mietpreisbremse: Yasal sınırdan fazla kira mı ödüyorsun?",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/MADOftkosL0",
+          "title": "SCHUFA: Ücretsiz rapor, düzeltme ve silme talebini hazırla",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/VQ596GvXvCQ",
+          "title": "Ağustos 2026’dan beri yeni: ilkokulda tam gün bakım hakkı",
           "date": "2026-12-26",
           "visible": true
         },
@@ -2049,8 +2169,8 @@
           "visible": true
         },
         {
-          "url": "https://www.youtube.com/shorts/rboihaNELmg",
-          "title": "Almanya’da üniversiteye 3 anahtar – sadece Abitur değil",
+          "url": "https://www.youtube.com/shorts/LenC85oB6Sw",
+          "title": "“O bitti” – doğru mu? Hauptschule tavsiyesi",
           "date": "2026-12-26",
           "visible": true
         },
@@ -2077,6 +2197,30 @@
         {
           "url": "https://youtu.be/88f33XUMZbs",
           "title": "جستجوی کار، شکایت پناهندگی، قرارداد خرید – ابزارهای آلمان | قسمت ۳ از ۳",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/0HYh_2xA9Cc",
+          "title": "Anerkennung: مدرکت در آلمان به رسمیت شناخته می‌شود؟",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/rD3_zjPjzsk",
+          "title": "Rundfunkbeitrag: شاید از پرداخت آن معاف باشی",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/fCkOqpScaTI",
+          "title": "Mietpreisbremse: شاید بیشتر از حد مجاز اجاره می‌دهی",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/4Q_ee2kKXAw",
+          "title": "SCHUFA: گزارش رایگان، اصلاح و حذف اطلاعات غلط با یک PDF",
           "date": "2026-12-26",
           "visible": true
         },
@@ -2125,8 +2269,32 @@
           "visible": true
         },
         {
-          "url": "https://www.youtube.com/shorts/eUtE7S6lqxY",
-          "title": "Ошибка многих родителей в Германии",
+          "url": "https://www.youtube.com/shorts/l3f7jmXVY94",
+          "title": "Anerkennung: признают ли твой диплом в Германии?",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/kV3YIpzwNQg",
+          "title": "Rundfunkbeitrag: возможно, ты освобождён от платы",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/B0s94mza5dE",
+          "title": "Mietpreisbremse: не платишь ли ты за аренду больше, чем можно?",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/VWq109vPhLs",
+          "title": "SCHUFA: бесплатная выписка, исправление и удаление записей",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/yJTY0YUAI8U",
+          "title": "Новое с августа 2026: право на продлёнку в начальной школе",
           "date": "2026-12-26",
           "visible": true
         },
@@ -2137,8 +2305,8 @@
           "visible": true
         },
         {
-          "url": "https://www.youtube.com/shorts/B-EgDpTuEwk",
-          "title": "3 ключа к университету в Германии – не только Abitur",
+          "url": "https://www.youtube.com/shorts/lsBhmP3JKuY",
+          "title": "«Ему конец» – это правда? Рекомендация Hauptschule",
           "date": "2026-12-26",
           "visible": true
         },
