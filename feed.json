@@ -7,13 +7,13 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "25.12.2026 12:53"
+    "last_updated": "26.12.2026 21:08"
   },
   "gold": {
     "k24": 109.21,
     "k21": 95.56,
     "k18": 81.9,
-    "updatedAt": "25.12.2026 12:53"
+    "updatedAt": "26.12.2026 21:08"
   },
   "news": [
     {
@@ -624,6 +624,12 @@
   },
   "youtube": {
     "url": "https://youtu.be/aucYLAWRRT8",
+    "url_de": "",
+    "url_en": "",
+    "url_uk": "",
+    "url_tr": "",
+    "url_fa": "",
+    "url_ru": "",
     "title_ar": "تعبئة طلب Kinderzuschlag",
     "title_de": "Kinderzuschlag-Antrag ausfüllen",
     "title_en": "Filling out the Kinderzuschlag application",
@@ -896,7 +902,13 @@
       "alert_uk": "Точно розрахуй свою чисту зарплату з брутто.",
       "alert_tr": "Brüt maaşından net maaşını doğru şekilde hesapla.",
       "alert_fa": "حقوق خالص خود را از حقوق ناخالص دقیق محاسبه کنید.",
-      "alert_ru": "Точно рассчитай свою чистую зарплату из брутто."
+      "alert_ru": "Точно рассчитай свою чистую зарплату из брутто.",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "wohngeld": {
       "youtube_url": "https://youtu.be/-0hPI2KCgYA",
@@ -908,7 +920,13 @@
       "alert_uk": "Чи маєш ти право на Wohngeld? Скористайся цим калькулятором, щоб дізнатися деталі.",
       "alert_tr": "Wohngeld almaya hakkın var mı? Ayrıntılar için bu hesaplayıcıyı kullan.",
       "alert_fa": "آیا واجد شرایط دریافت Wohngeld هستید؟ برای جزئیات از این محاسبه‌گر استفاده کنید.",
-      "alert_ru": "Имеешь ли ты право на Wohngeld? Воспользуйся этим калькулятором, чтобы узнать подробности."
+      "alert_ru": "Имеешь ли ты право на Wohngeld? Воспользуйся этим калькулятором, чтобы узнать подробности.",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "elterngeld": {
       "youtube_url": "https://youtu.be/a9jGB7GHbhk",
@@ -920,7 +938,13 @@
       "alert_uk": "Чи маєш ти право на Elterngeld?",
       "alert_tr": "Elterngeld almaya hakkın var mı?",
       "alert_fa": "آیا واجد شرایط دریافت Elterngeld هستید؟",
-      "alert_ru": "Имеешь ли ты право на Elterngeld?"
+      "alert_ru": "Имеешь ли ты право на Elterngeld?",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "alg1": {
       "youtube_url": "https://youtube.com/shorts/K88Rr0mWUmQ?si=uWS1EZ0cQFMaG8Re",
@@ -932,7 +956,13 @@
       "alert_uk": "Чи маєш ти право на Arbeitslosengeld? Розрахуй тут.",
       "alert_tr": "Arbeitslosengeld almaya hakkın var mı? Burada hesapla.",
       "alert_fa": "آیا واجد شرایط دریافت Arbeitslosengeld هستید؟ اینجا محاسبه کنید.",
-      "alert_ru": "Имеешь ли ты право на Arbeitslosengeld? Рассчитай здесь."
+      "alert_ru": "Имеешь ли ты право на Arbeitslosengeld? Рассчитай здесь.",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "verkehr": {
       "youtube_url": "",
@@ -944,7 +974,13 @@
       "alert_uk": "Точно розрахуй тут свій штраф за порушення ПДР.",
       "alert_tr": "Trafik cezanı burada doğru şekilde hesapla.",
       "alert_fa": "جریمهٔ ترافیکی خود را اینجا دقیق محاسبه کنید.",
-      "alert_ru": "Точно рассчитай здесь свой штраф за нарушение ПДД."
+      "alert_ru": "Точно рассчитай здесь свой штраф за нарушение ПДД.",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "antraege": {
       "youtube_url": "",
@@ -956,7 +992,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "asylklage": {
       "youtube_url": "",
@@ -968,7 +1010,13 @@
       "alert_uk": "Важливо: цей інструмент не перевіряє ваш випадок. Він лише заповнює загальний зразок даними, які ви вводите самі. Якщо строк оскарження у вашому рішенні лише один тиждень («innerhalb einer Woche») або в рішенні написано «offensichtlich unbegründet» чи «unzulässig», не покладайтеся на цей інструмент. Сьогодні ж зверніться до адвоката, до консультації з питань притулку або до Rechtsantragstelle суду, зазначеного у вашому рішенні.",
       "alert_tr": "Önemli uyarı: Bu araç durumunuzu incelemez; yalnızca sizin yazdığınız bilgilerle genel bir örnek doldurur. Kararınızdaki dava süresi yalnızca bir hafta ise („innerhalb einer Woche“) ya da kararda „offensichtlich unbegründet“ veya „unzulässig“ yazıyorsa, bu araca güvenmeyin. Bugün bir avukata, bir iltica danışma merkezine veya kararınızda adı geçen mahkemenin Rechtsantragstelle birimine gidin.",
       "alert_fa": "هشدار مهم: این ابزار وضعیت شما را بررسی نمی‌کند؛ فقط یک نمونهٔ عمومی را با معلوماتی که خودتان می‌نویسید پُر می‌کند. اگر مهلت اعتراض در تصمیم شما فقط یک هفته است («innerhalb einer Woche»)، یا در تصمیم «offensichtlich unbegründet» یا «unzulässig» نوشته شده، به این ابزار اعتماد نکنید. همین امروز به یک وکیل، یک مرکز مشوره پناهندگی، یا به Rechtsantragstelle محکمه‌ای بروید که در تصمیم شما نوشته شده است.",
-      "alert_ru": "Важно: этот инструмент не проверяет ваш случай. Он только заполняет общий образец данными, которые вы вводите сами. Если срок обжалования в вашем решении всего одна неделя («innerhalb einer Woche») или в решении написано «offensichtlich unbegründet» или «unzulässig», не полагайтесь на этот инструмент. Сегодня же обратитесь к адвокату, в консультацию по вопросам убежища или в Rechtsantragstelle суда, указанного в вашем решении."
+      "alert_ru": "Важно: этот инструмент не проверяет ваш случай. Он только заполняет общий образец данными, которые вы вводите сами. Если срок обжалования в вашем решении всего одна неделя («innerhalb einer Woche») или в решении написано «offensichtlich unbegründet» или «unzulässig», не полагайтесь на этот инструмент. Сегодня же обратитесь к адвокату, в консультацию по вопросам убежища или в Rechtsantragstelle суда, указанного в вашем решении.",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "kaufvertrag": {
       "youtube_url": "",
@@ -980,7 +1028,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "buergergeld": {
       "youtube_url": "",
@@ -992,7 +1046,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "kindergeld": {
       "youtube_url": "",
@@ -1004,7 +1064,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "kinderzuschlag": {
       "youtube_url": "",
@@ -1016,7 +1082,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "unterhalt": {
       "youtube_url": "",
@@ -1028,7 +1100,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "schufa": {
       "youtube_url": "",
@@ -1040,7 +1118,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "currency": {
       "youtube_url": "",
@@ -1052,7 +1136,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "scanner": {
       "youtube_url": "",
@@ -1064,7 +1154,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "calendar": {
       "youtube_url": "",
@@ -1076,7 +1172,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "jobsuche": {
       "youtube_url": "",
@@ -1088,7 +1190,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "notes": {
       "youtube_url": "",
@@ -1100,7 +1208,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "expenses": {
       "youtube_url": "",
@@ -1112,7 +1226,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "phrases": {
       "youtube_url": "",
@@ -1124,7 +1244,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "notfall": {
       "youtube_url": "",
@@ -1136,7 +1262,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "prayer": {
       "youtube_url": "",
@@ -1148,7 +1280,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "links": {
       "youtube_url": "",
@@ -1160,7 +1298,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "wohnungsbewerbung": {
       "youtube_url": "",
@@ -1172,7 +1316,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "bewerbung": {
       "youtube_url": "",
@@ -1184,7 +1334,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "kuendigung": {
       "youtube_url": "",
@@ -1196,7 +1352,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "widerspruch": {
       "youtube_url": "",
@@ -1208,7 +1370,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "vollmacht": {
       "youtube_url": "",
@@ -1220,7 +1388,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "ratenzahlung": {
       "youtube_url": "",
@@ -1232,7 +1406,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "rente": {
       "youtube_url": "",
@@ -1244,7 +1424,13 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "beratungshilfe": {
       "youtube_url": "",
@@ -1256,10 +1442,76 @@
       "alert_uk": "",
       "alert_tr": "",
       "alert_fa": "",
-      "alert_ru": ""
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
     },
     "mietpreisbremse": {
       "youtube_url": "",
+      "youtube_visible": true,
+      "alert": "",
+      "alert_visible": false,
+      "alert_de": "",
+      "alert_en": "",
+      "alert_uk": "",
+      "alert_tr": "",
+      "alert_fa": "",
+      "alert_ru": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": ""
+    },
+    "steuer": {
+      "youtube_url": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": "",
+      "youtube_visible": true,
+      "alert": "",
+      "alert_visible": false,
+      "alert_de": "",
+      "alert_en": "",
+      "alert_uk": "",
+      "alert_tr": "",
+      "alert_fa": "",
+      "alert_ru": ""
+    },
+    "videos": {
+      "youtube_url": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": "",
+      "youtube_visible": false,
+      "alert": "",
+      "alert_visible": false,
+      "alert_de": "",
+      "alert_en": "",
+      "alert_uk": "",
+      "alert_tr": "",
+      "alert_fa": "",
+      "alert_ru": ""
+    },
+    "lebenslauf": {
+      "youtube_url": "",
+      "youtube_url_de": "",
+      "youtube_url_en": "",
+      "youtube_url_uk": "",
+      "youtube_url_tr": "",
+      "youtube_url_fa": "",
+      "youtube_url_ru": "",
       "youtube_visible": true,
       "alert": "",
       "alert_visible": false,
@@ -1585,5 +1837,318 @@
         "visible": true
       }
     ]
+  },
+  "videos": {
+    "visible": true,
+    "items": {
+      "ar": [
+        {
+          "url": "https://youtu.be/_XsGs2QZHGk",
+          "title": "التدريب المهني في ألمانيا: راتب من أول يوم! أعلى المهن أجراً وحقوقك",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/mT71CYIlx48",
+          "title": "12 شيئاً لا توفّر فيها أبداً في ألمانيا: التوفير هنا يكلّفك أكثر",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/moAz6ef-qOY",
+          "title": "أين يذهب مالك؟ 13 شيئاً لا تصرف عليها المال في ألمانيا",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/4ckIBjWx-l0",
+          "title": "الحساب فارغ آخر الشهر؟ 7 ملتهمين يأكلون راتبك في ألمانيا وكيف توقفهم",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/cg0t4KQQHgM",
+          "title": "التدفئة والكهرباء في ألمانيا: كيف تنظّم مصاريفك وتدفع أقل؟",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/xk6fL9rPLE8",
+          "title": "الإقرار الضريبي في ألمانيا: لا تترك مالك للدولة | آخر فرصة لسنة 2022",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/MQB8jEvqn00",
+          "title": "التأمين الصحي في ألمانيا: هل تدفع أكثر من اللازم؟ الحكومي أم الخاص",
+          "date": "2026-12-26",
+          "visible": true
+        }
+      ],
+      "de": [
+        {
+          "url": "https://youtu.be/cXejXvtN0o8",
+          "title": "Kindergeld, Bürgergeld, Elterngeld & Co. – Rechner in einer App | Teil 1 von 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/q9d7ajO71hA",
+          "title": "Bewerbung, Vollmacht, Bußgeld & Co. – fertige Schreiben per App | Teil 2 von 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/Gm04C9o2GBA",
+          "title": "Jobbörse, Asylklage, Kaufvertrag & Co. – Alltagshelfer per App | Teil 3 von 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/v_8w-GglXD8",
+          "title": "Der Fehler vieler Eltern beim Gymnasium",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/DYxsnwN564U",
+          "title": "Arzt werden in Deutschland: Der ganze Weg",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/Evs28XVhazw",
+          "title": "3 Schlüssel zur Hochschule – nicht nur das Abitur",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/MRqYtLHC5r4",
+          "title": "Kita-Platz in Deutschland: Dein Rechtsanspruch ab 1 Jahr",
+          "date": "2026-12-26",
+          "visible": true
+        }
+      ],
+      "en": [
+        {
+          "url": "https://youtu.be/JXffE6E0CB0",
+          "title": "Kindergeld, Jobcenter, Elterngeld – German benefit calculators in one app | Part 1 of 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/9UZSxN6qc8o",
+          "title": "Job application, Vollmacht, Bußgeld – German letters made easy | Part 2 of 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/sw0BeqJQJjM",
+          "title": "Job search, asylum lawsuit, purchase contract – Germany tools | Part 3 of 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/6M1UJQMFfFE",
+          "title": "The mistake many parents in Germany make",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/OOYcu1qQ2Yw",
+          "title": "Becoming a doctor in Germany: the full path",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/mo93l_ao-qA",
+          "title": "3 keys to university in Germany – not just the Abitur",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/RPdcEpDy3Tk",
+          "title": "Kita in Germany: your legal right from age 1",
+          "date": "2026-12-26",
+          "visible": true
+        }
+      ],
+      "uk": [
+        {
+          "url": "https://youtu.be/Rt0M78gU9VE",
+          "title": "Kindergeld, Jobcenter, Elterngeld – калькулятори в одному застосунку | Частина 1 з 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/Sxzrtq1VbY4",
+          "title": "Заявка на роботу, довіреність, штрафи – готові листи німецькою | Частина 2 з 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/5-Eu8Gz3QLk",
+          "title": "Пошук роботи, позов щодо притулку, договір купівлі-продажу | Частина 3 з 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/TFmYfvOBw00",
+          "title": "Помилка багатьох батьків у Німеччині",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/9zl2-Ke-BQY",
+          "title": "Стати лікарем у Німеччині: увесь шлях",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/nFglGOapCVo",
+          "title": "3 ключі до університету в Німеччині – не лише Abitur",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/MINBVmgVeZQ",
+          "title": "Kita в Німеччині: ваше право з 1 року",
+          "date": "2026-12-26",
+          "visible": true
+        }
+      ],
+      "tr": [
+        {
+          "url": "https://youtu.be/H3yN04-rfSs",
+          "title": "Kindergeld, Jobcenter, Elterngeld – Almanya hesaplayıcıları tek uygulamada | Bölüm 1 / 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/ilhUbk8tDjs",
+          "title": "İş başvurusu, Vollmacht, Bußgeld – hazır Almanca yazılar | Bölüm 2 / 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/gUZEem3JlzA",
+          "title": "İş arama, iltica davası, satış sözleşmesi – Almanya araçları | Bölüm 3 / 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/YPQqnM7tCCs",
+          "title": "Almanya’da birçok ailenin yaptığı hata",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/PewXwZ6hFm8",
+          "title": "Almanya’da doktor olmak: bütün yol",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/rboihaNELmg",
+          "title": "Almanya’da üniversiteye 3 anahtar – sadece Abitur değil",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/T_Qc31A-d24",
+          "title": "Almanya’da Kita: 1 yaşından itibaren yasal hakkın",
+          "date": "2026-12-26",
+          "visible": true
+        }
+      ],
+      "fa": [
+        {
+          "url": "https://youtu.be/X-nNESGsY8Y",
+          "title": "Kindergeld، Jobcenter، Elterngeld – ماشین‌حساب‌ها در یک اپ | قسمت ۱ از ۳",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/4LatKa16ZG8",
+          "title": "درخواست کار، وکالت‌نامه، جریمه – نامه‌های آماده آلمانی | قسمت ۲ از ۳",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/88f33XUMZbs",
+          "title": "جستجوی کار، شکایت پناهندگی، قرارداد خرید – ابزارهای آلمان | قسمت ۳ از ۳",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/JEKTismsf-g",
+          "title": "اشتباه بسیاری از والدین در آلمان",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/rTT9i8Q51j0",
+          "title": "پزشک شدن در آلمان: کل مسیر",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/Cmq7L0_hmx0",
+          "title": "3 کلید برای دانشگاه در آلمان – نه فقط Abitur",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/lILEW5fi-ko",
+          "title": "کیتا در آلمان: حق قانونی شما از یک‌سالگی",
+          "date": "2026-12-26",
+          "visible": true
+        }
+      ],
+      "ru": [
+        {
+          "url": "https://youtu.be/74f5Dy9cGqw",
+          "title": "Kindergeld, Jobcenter, Elterngeld – калькуляторы в одном приложении | Часть 1 из 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/Y6LqO9wEYLI",
+          "title": "Заявление на работу, доверенность, штрафы – готовые письма | Часть 2 из 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://youtu.be/ciTIFmhazEM",
+          "title": "Поиск работы, иск по убежищу, договор купли-продажи | Часть 3 из 3",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/eUtE7S6lqxY",
+          "title": "Ошибка многих родителей в Германии",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/WrmtRoDxOkw",
+          "title": "Стать врачом в Германии: весь путь",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/B-EgDpTuEwk",
+          "title": "3 ключа к университету в Германии – не только Abitur",
+          "date": "2026-12-26",
+          "visible": true
+        },
+        {
+          "url": "https://www.youtube.com/shorts/Osd--bvsoL4",
+          "title": "Kita в Германии: ваше право с 1 года",
+          "date": "2026-12-26",
+          "visible": true
+        }
+      ]
+    }
   }
 }
