@@ -7,13 +7,13 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "26.12.2026 23:04"
+    "last_updated": "27.12.2026 18:16"
   },
   "gold": {
     "k24": 109.21,
     "k21": 95.56,
     "k18": 81.9,
-    "updatedAt": "26.12.2026 23:04"
+    "updatedAt": "27.12.2026 18:16"
   },
   "news": [
     {
@@ -267,7 +267,7 @@
       "fa": "کسی که در سال 2027 دوره کارآموزی حرفه‌ای (Ausbildung) را آغاز می‌کند، در سال اول حداقل 764 یورو در ماه (قبلاً 724 یورو بود)، در سال دوم 902 یورو و در سال سوم 1031 یورو حقوق دریافت می‌کند.",
       "ru": "Тот, кто начинает профессиональное обучение (Ausbildung) в 2027 году, имеет право на заработную плату не менее 764 евро в месяц в первый год (ранее было 724 евро), 902 евро во второй год и 1031 евро в третий год.",
       "date": "04.12.2026",
-      "visible": true
+      "visible": false
     },
     {
       "ar": "إذا رفع صندوقك الصحي Zusatzbeitrag من 1.1.2027 يحق لك الانتقال لصندوق آخر حتى 31.01.2027. الصندوق لم يعد ملزماً بإبلاغك برسالة، فتحقّق بنفسك.",
@@ -344,7 +344,7 @@
       "fa": "اگر ملزم به ارائه اظهارنامه مالیاتی Steuererklärung نیستید، آخرین مهلت برای ارائه داوطلبانه اظهارنامه 2022، 31 دسامبر 2026 است و این مهلت تمدید نمی‌شود.",
       "ru": "Если вы не обязаны подавать налоговую декларацию (Steuererklärung), крайний срок добровольной подачи декларации за 2022 год — 31.12.2026, и этот срок не продлевается.",
       "date": "30.11.2026",
-      "visible": true
+      "visible": false
     },
     {
       "ar": "من 9.12.2026 تشمل مسؤولية المنتج البرامج والذكاء الاصطناعي، فالشركة المصنّعة تتحمّل أضرار البرنامج المعيب.",
@@ -465,7 +465,7 @@
       "fa": "قیمت Deutschlandticket از 1 ژانویه 2027 به جای 63 یورو، ماهانه 66,80 یورو می‌شود.",
       "ru": "С 1 января 2027 года Deutschlandticket будет стоить 66,80 евро в месяц вместо 63 евро.",
       "date": "15.11.2026",
-      "visible": true
+      "visible": false
     },
     {
       "ar": "الحد الأدنى للأجور يصبح 14,60 يورو للساعة من 1 يناير 2027، ويرتفع حد Minijob إلى 633 يورو شهرياً.",
@@ -498,7 +498,7 @@
       "fa": "گواهینامه‌های کارتی صادرشده بین 2002 تا 2004 باید تا 19 ژانویه 2027 تعویض شوند، وگرنه ممکن است 10 یورو جریمه شوید.",
       "ru": "Пластиковые водительские права, выданные в 2002–2004 годах, нужно обменять до 19 января 2027 года – иначе возможен штраф 10 евро.",
       "date": "15.11.2026",
-      "visible": true
+      "visible": false
     },
     {
       "ar": "متوسط Zusatzbeitrag للتأمين الصحي يبقى 2,9% في 2027، لكن كل صندوق يحدد نسبته بنفسه، وإذا رفعها صندوقك يحق لك الانتقال إلى صندوق آخر.",
@@ -512,13 +512,13 @@
       "visible": true
     },
     {
-      "ar": "ابتداءً من الشهر القادم ستبدأ رحلات طيران مباشرة من ألمانيا إلى العراق.",
-      "de": "Ab nächstem Monat starten Direktflüge von Deutschland in den Irak.",
-      "en": "Starting next month, direct flights from Germany to Iraq will begin.",
-      "uk": "З наступного місяця почнуться прямі рейси з Німеччини до Іраку.",
-      "tr": "Önümüzdeki aydan itibaren Almanya'dan Irak'a direkt uçuşlar başlayacak.",
-      "fa": "از ماه آینده پروازهای مستقیم از آلمان به عراق آغاز خواهد شد.",
-      "ru": "Со следующего месяца начнутся прямые рейсы из Германии в Ирак.",
+      "ar": "رحلات مباشرة من ألمانيا إلى العراق في جدول شتاء 2026/2027 لشركة Eurowings: إلى أربيل من 3 نوفمبر من ست مدن ألمانية، وإلى بغداد من 10 ديسمبر من برلين ودوسلدورف.",
+      "de": "Direktflüge von Deutschland in den Irak im Winterflugplan 2026/2027 von Eurowings: nach Erbil ab 3. November aus sechs deutschen Städten, nach Bagdad ab 10. Dezember aus Berlin und Düsseldorf.",
+      "en": "Direct flights from Germany to Iraq in the Eurowings winter 2026/2027 schedule: to Erbil from 3 November from six German cities, and to Baghdad from 10 December from Berlin and Düsseldorf.",
+      "uk": "Прямі рейси з Німеччини до Іраку в зимовому розкладі Eurowings 2026/2027: до Ербіля з 3 листопада з шести німецьких міст, до Багдада з 10 грудня з Берліна та Дюссельдорфа.",
+      "tr": "Eurowings’in 2026/2027 kış tarifesinde Almanya’dan Irak’a direkt uçuşlar: 3 Kasım’dan itibaren altı Alman şehrinden Erbil’e, 10 Aralık’tan itibaren Berlin ve Düsseldorf’tan Bağdat’a.",
+      "fa": "پروازهای مستقیم از آلمان به عراق در برنامه زمستانی 2026/2027 شرکت Eurowings: به اربیل از 3 نوامبر از شش شهر آلمان، و به بغداد از 10 دسامبر از برلین و دوسلدورف.",
+      "ru": "Прямые рейсы из Германии в Ирак в зимнем расписании Eurowings 2026/2027: в Эрбиль с 3 ноября из шести немецких городов, в Багдад с 10 декабря из Берлина и Дюссельдорфа.",
       "date": "21.10.2026",
       "visible": true
     },
@@ -899,10 +899,10 @@
       "alert_visible": true,
       "alert_de": "Berechne hier genau dein Netto aus dem Brutto.",
       "alert_en": "Calculate your net salary from your gross accurately.",
-      "alert_uk": "Точно розрахуй свою чисту зарплату з брутто.",
-      "alert_tr": "Brüt maaşından net maaşını doğru şekilde hesapla.",
+      "alert_uk": "Точно розрахуйте свою чисту зарплату з брутто.",
+      "alert_tr": "Brüt maaşınızdan net maaşınızı doğru şekilde hesaplayın.",
       "alert_fa": "حقوق خالص خود را از حقوق ناخالص دقیق محاسبه کنید.",
-      "alert_ru": "Точно рассчитай свою чистую зарплату из брутто.",
+      "alert_ru": "Точно рассчитайте свою чистую зарплату из брутто.",
       "youtube_url_de": "https://www.youtube.com/shorts/VV6yoAtY1SM",
       "youtube_url_en": "https://www.youtube.com/shorts/uAE95rGLWio",
       "youtube_url_uk": "https://www.youtube.com/shorts/HGsqoSxvVEU",
@@ -917,10 +917,10 @@
       "alert_visible": true,
       "alert_de": "Hast du Anspruch auf Wohngeld? Nutze diesen Rechner für die Details.",
       "alert_en": "Are you entitled to Wohngeld? Use this calculator for the details.",
-      "alert_uk": "Чи маєш ти право на Wohngeld? Скористайся цим калькулятором, щоб дізнатися деталі.",
-      "alert_tr": "Wohngeld almaya hakkın var mı? Ayrıntılar için bu hesaplayıcıyı kullan.",
+      "alert_uk": "Чи маєте ви право на Wohngeld? Скористайтеся цим калькулятором, щоб дізнатися деталі.",
+      "alert_tr": "Wohngeld almaya hakkınız var mı? Ayrıntılar için bu hesaplayıcıyı kullanın.",
       "alert_fa": "آیا واجد شرایط دریافت Wohngeld هستید؟ برای جزئیات از این محاسبه‌گر استفاده کنید.",
-      "alert_ru": "Имеешь ли ты право на Wohngeld? Воспользуйся этим калькулятором, чтобы узнать подробности.",
+      "alert_ru": "Имеете ли вы право на Wohngeld? Воспользуйтесь этим калькулятором, чтобы узнать подробности.",
       "youtube_url_de": "",
       "youtube_url_en": "",
       "youtube_url_uk": "",
@@ -935,10 +935,10 @@
       "alert_visible": true,
       "alert_de": "Hast du Anspruch auf Elterngeld?",
       "alert_en": "Are you entitled to Elterngeld?",
-      "alert_uk": "Чи маєш ти право на Elterngeld?",
-      "alert_tr": "Elterngeld almaya hakkın var mı?",
+      "alert_uk": "Чи маєте ви право на Elterngeld?",
+      "alert_tr": "Elterngeld almaya hakkınız var mı?",
       "alert_fa": "آیا واجد شرایط دریافت Elterngeld هستید؟",
-      "alert_ru": "Имеешь ли ты право на Elterngeld?",
+      "alert_ru": "Имеете ли вы право на Elterngeld?",
       "youtube_url_de": "https://www.youtube.com/shorts/3jfIFZWP1-s",
       "youtube_url_en": "https://www.youtube.com/shorts/WAIF9IHJyJw",
       "youtube_url_uk": "https://www.youtube.com/shorts/71TbYmLlh68",
@@ -953,10 +953,10 @@
       "alert_visible": true,
       "alert_de": "Hast du Anspruch auf Arbeitslosengeld? Berechne es hier.",
       "alert_en": "Are you entitled to Arbeitslosengeld? Calculate it here.",
-      "alert_uk": "Чи маєш ти право на Arbeitslosengeld? Розрахуй тут.",
-      "alert_tr": "Arbeitslosengeld almaya hakkın var mı? Burada hesapla.",
+      "alert_uk": "Чи маєте ви право на Arbeitslosengeld? Розрахуйте тут.",
+      "alert_tr": "Arbeitslosengeld almaya hakkınız var mı? Burada hesaplayın.",
       "alert_fa": "آیا واجد شرایط دریافت Arbeitslosengeld هستید؟ اینجا محاسبه کنید.",
-      "alert_ru": "Имеешь ли ты право на Arbeitslosengeld? Рассчитай здесь.",
+      "alert_ru": "Имеете ли вы право на Arbeitslosengeld? Рассчитайте здесь.",
       "youtube_url_de": "https://www.youtube.com/shorts/WAGProVBSJw",
       "youtube_url_en": "https://www.youtube.com/shorts/bznQh4dt_PM",
       "youtube_url_uk": "https://www.youtube.com/shorts/HuCjqaCnL9k",
@@ -971,10 +971,10 @@
       "alert_visible": true,
       "alert_de": "Berechne hier dein Bußgeld genau.",
       "alert_en": "Calculate your traffic fine accurately here.",
-      "alert_uk": "Точно розрахуй тут свій штраф за порушення ПДР.",
-      "alert_tr": "Trafik cezanı burada doğru şekilde hesapla.",
+      "alert_uk": "Точно розрахуйте тут свій штраф за порушення ПДР.",
+      "alert_tr": "Trafik cezanızı burada doğru şekilde hesaplayın.",
       "alert_fa": "جریمهٔ ترافیکی خود را اینجا دقیق محاسبه کنید.",
-      "alert_ru": "Точно рассчитай здесь свой штраф за нарушение ПДД.",
+      "alert_ru": "Точно рассчитайте здесь свой штраф за нарушение ПДД.",
       "youtube_url_de": "https://www.youtube.com/shorts/_dWfY0NGvQQ",
       "youtube_url_en": "https://www.youtube.com/shorts/JrMBrcV6WDc",
       "youtube_url_uk": "",
@@ -1005,7 +1005,7 @@
       "youtube_visible": true,
       "alert": "تنبيه مهم: هذه الأداة لا تفحص حالتك، بل تملأ نموذجاً عاماً من البيانات التي تكتبها أنت فقط. إذا كانت مهلة الطعن في قرارك أسبوعاً واحداً (innerhalb einer Woche)، أو كُتب في القرار offensichtlich unbegründet أو unzulässig، فلا تعتمد على هذه الأداة. اذهب اليوم نفسه إلى محامٍ، أو إلى مركز استشارة لجوء، أو إلى مكتب الطلبات Rechtsantragstelle في المحكمة المذكورة في قرارك.",
       "alert_visible": true,
-      "alert_de": "Wichtiger Hinweis: Dieses Werkzeug prüft Ihren Fall nicht. Es füllt nur ein allgemeines Muster mit Ihren eigenen Angaben aus. Beträgt die Klagefrist in Ihrem Bescheid nur eine Woche („innerhalb einer Woche“) oder steht im Bescheid „offensichtlich unbegründet“ oder „unzulässig“, verlassen Sie sich nicht auf dieses Werkzeug. Gehen Sie noch heute zu einer Rechtsanwältin oder einem Rechtsanwalt, zu einer Asylverfahrensberatung oder zur Rechtsantragstelle des Gerichts, das in Ihrem Bescheid genannt ist.",
+      "alert_de": "Wichtiger Hinweis: Dieses Werkzeug prüft deinen Fall nicht. Es füllt nur ein allgemeines Muster mit deinen eigenen Angaben aus. Beträgt die Klagefrist in deinem Bescheid nur eine Woche („innerhalb einer Woche“) oder steht im Bescheid „offensichtlich unbegründet“ oder „unzulässig“, verlass dich nicht auf dieses Werkzeug. Geh noch heute zu einer Rechtsanwältin oder einem Rechtsanwalt, zu einer Asylverfahrensberatung oder zur Rechtsantragstelle des Gerichts, das in deinem Bescheid genannt ist.",
       "alert_en": "Important: This tool does not check your case. It only fills in a general template with the details you enter yourself. If the deadline in your decision is only one week (\"innerhalb einer Woche\"), or the decision says \"offensichtlich unbegründet\" or \"unzulässig\", do not rely on this tool. Go today to a lawyer, an asylum counselling service, or the Rechtsantragstelle of the court named in your decision.",
       "alert_uk": "Важливо: цей інструмент не перевіряє ваш випадок. Він лише заповнює загальний зразок даними, які ви вводите самі. Якщо строк оскарження у вашому рішенні лише один тиждень («innerhalb einer Woche») або в рішенні написано «offensichtlich unbegründet» чи «unzulässig», не покладайтеся на цей інструмент. Сьогодні ж зверніться до адвоката, до консультації з питань притулку або до Rechtsantragstelle суду, зазначеного у вашому рішенні.",
       "alert_tr": "Önemli uyarı: Bu araç durumunuzu incelemez; yalnızca sizin yazdığınız bilgilerle genel bir örnek doldurur. Kararınızdaki dava süresi yalnızca bir hafta ise („innerhalb einer Woche“) ya da kararda „offensichtlich unbegründet“ veya „unzulässig“ yazıyorsa, bu araca güvenmeyin. Bugün bir avukata, bir iltica danışma merkezine veya kararınızda adı geçen mahkemenin Rechtsantragstelle birimine gidin.",
@@ -1555,7 +1555,7 @@
           "tr": "1 Ocak 2027'den itibaren yasal sağlık sigortasında katkı payları (Zuzahlungen) %50 artıyor: ilaç 7,50 ile 15 Euro arası, hastane günlük 15 Euro. Yıllık üst sınır gelirin %2'si, kronik hastalar için %1 olarak kalıyor. Yasa kabul edildi.",
           "fa": "از 1 ژانویه 2027 سهم پرداختی بیمار در بیمه درمانی دولتی (Zuzahlungen) 50% بیشتر می‌شود: دارو از 7,50 تا 15 یورو، بیمارستان روزی 15 یورو. سقف سالانه همان 2% درآمد می‌ماند و برای بیماران مزمن 1%. قانون تصویب شده است.",
           "ru": "С 1 января 2027 года доплаты (Zuzahlungen) в государственной медицинской страховке вырастут на 50%: лекарства от 7,50 до 15 евро, больница 15 евро в день. Годовой предел остаётся 2% дохода, для хронически больных 1%. Закон принят.",
-          "visible": true,
+          "visible": false,
           "date": "15.11.2026"
         },
         {
@@ -1614,15 +1614,15 @@
           "date": "15.11.2026"
         },
         {
-          "ar": "مشروع قانون Wohngeld لسنة 2027: لا زيادة في يناير 2027، وجزء التدفئة داخل الحساب ينخفض إلى النصف. وحسب المشروع: من يقدّم طلبه حتى 31 ديسمبر 2026 يأخذ خلال فترة القرار المبلغ القديم على الأقل. لم يُقرّ نهائياً بعد.",
-          "de": "Gesetzentwurf zum Wohngeld 2027: keine Erhöhung im Januar 2027, die Heizkostenkomponente wird halbiert. Laut Entwurf gilt: Wer bis 31. Dezember 2026 beantragt, bekommt im Bewilligungszeitraum mindestens den bisherigen Betrag. Noch nicht endgültig beschlossen.",
-          "en": "Draft law on Wohngeld 2027: no increase in January 2027, and the heating cost component is halved. According to the draft, anyone who applies by 31 December 2026 keeps at least the old amount for the approval period. Not yet finally passed.",
-          "uk": "Законопроєкт щодо Wohngeld 2027: без підвищення в січні 2027 року, а складова на опалення зменшується вдвічі. За проєктом, хто подасть заяву до 31 грудня 2026 року, отримуватиме в період рішення щонайменше колишню суму. Ще остаточно не ухвалено.",
-          "tr": "Wohngeld 2027 yasa tasarısı: Ocak 2027'de artış yok, ısınma payı yarıya iniyor. Tasarıya göre 31 Aralık 2026'ya kadar başvuran, onay süresi boyunca en az eski tutarı alır. Henüz kesinleşmedi.",
-          "fa": "طرح قانونی Wohngeld برای 2027: در ژانویه 2027 افزایشی نیست و سهم هزینه گرمایش نصف می‌شود. طبق طرح، هر کس تا 31 دسامبر 2026 درخواست بدهد، در دوره تصمیم دست‌کم همان مبلغ قبلی را می‌گیرد. هنوز به‌طور نهایی تصویب نشده است.",
-          "ru": "Законопроект о Wohngeld на 2027 год: повышения в январе 2027 не будет, а компонент на отопление сократят вдвое. По проекту, кто подаст заявление до 31 декабря 2026 года, сохранит на период решения как минимум прежнюю сумму. Окончательно ещё не принят.",
+          "ar": "قانون Wohngeld الجديد صدر ويبدأ في 1 يناير 2027: لا زيادة في المبالغ، وجزء التدفئة يبقى كما هو بلا تخفيض. تتغير درجة الإيجار (Mietenstufe) في بلديات كثيرة، فقد يزيد المبلغ أو ينقص، ولا يُدفع Wohngeld إذا كان أقل من 15 يورو في الشهر (كان 10).",
+          "de": "Das neue Wohngeldgesetz ist verkündet und gilt ab 1. Januar 2027: keine Erhöhung, die Heizkostenentlastung bleibt ohne Kürzung. In vielen Gemeinden ändert sich die Mietenstufe, dadurch kann das Wohngeld steigen oder sinken. Unter 15 Euro im Monat wird nichts mehr ausgezahlt (bisher 10 Euro).",
+          "en": "The new Wohngeld law has been published and applies from 1 January 2027: no increase, and the heating cost component stays without a cut. The rent level (Mietenstufe) changes in many municipalities, so the amount can go up or down. Amounts below 15 euros a month are no longer paid (previously 10 euros).",
+          "uk": "Новий закон про Wohngeld опубліковано, він діє з 1 січня 2027 року: підвищення немає, складова на опалення залишається без скорочення. У багатьох громадах змінюється рівень оренди (Mietenstufe), тому сума може зрости або зменшитися. Суми менше 15 євро на місяць більше не виплачують (раніше 10 євро).",
+          "tr": "Yeni Wohngeld yasası yayımlandı ve 1 Ocak 2027’de yürürlüğe giriyor: artış yok, ısınma payı kesinti olmadan aynı kalıyor. Birçok belediyede kira kademesi (Mietenstufe) değişiyor; bu yüzden tutar artabilir veya azalabilir. Ayda 15 euronun altındaki tutarlar artık ödenmiyor (önceden 10 euro).",
+          "fa": "قانون جدید Wohngeld نشر شده و از 1 ژانویه 2027 اجرا می‌شود: افزایشی نیست و سهم هزینه گرمایش بدون کاهش می‌ماند. درجه کرایه (Mietenstufe) در بسیاری از شهرداری‌ها تغییر می‌کند، پس مبلغ ممکن است زیاد یا کم شود. مبلغ کمتر از 15 یورو در ماه دیگر پرداخت نمی‌شود (قبلاً 10 یورو).",
+          "ru": "Новый закон о Wohngeld опубликован и действует с 1 января 2027 года: повышения нет, компонент на отопление остаётся без сокращения. Во многих общинах меняется уровень аренды (Mietenstufe), поэтому сумма может вырасти или уменьшиться. Суммы менее 15 евро в месяц больше не выплачиваются (раньше 10 евро).",
           "visible": true,
-          "date": "15.11.2026"
+          "date": "27.12.2026"
         },
         {
           "ar": "من 1 يناير 2027: من يقدّم Steuererklärung عبر ELSTER يصله قرار الضريبة (Steuerbescheid) إلكترونياً فقط في حسابه، بلا رسالة ورقية. مهلة الاعتراض شهر واحد تبدأ بعد أيام قليلة من وضعه في الحساب، فافتح حسابك بانتظام. من يريد الورق يطلبه في ELSTER.",
