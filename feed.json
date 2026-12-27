@@ -7,13 +7,13 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "27.12.2026 18:16"
+    "last_updated": "27.12.2026 18:49"
   },
   "gold": {
     "k24": 109.21,
     "k21": 95.56,
     "k18": 81.9,
-    "updatedAt": "27.12.2026 18:16"
+    "updatedAt": "27.12.2026 18:49"
   },
   "news": [
     {
@@ -193,13 +193,13 @@
       "visible": true
     },
     {
-      "ar": "من 10.7.2027 لا يجوز الدفع نقداً بأكثر من 10,000 يورو لتاجر أو شركة في الاتحاد الأوروبي، ومن 3,000 يورو نقداً يتحقق التاجر من هويتك. البيع بين شخصين عاديين غير مشمول.",
-      "de": "Ab dem 10.07.2027 dürfen an einen Händler oder ein Unternehmen in der Europäischen Union höchstens 10.000 Euro in bar gezahlt werden. Ab 3.000 Euro in bar überprüft der Händler Ihre Identität. Der Verkauf zwischen zwei Privatpersonen ist nicht betroffen.",
-      "en": "From July 10, 2027, it will not be permitted to make cash payments exceeding EUR 10,000 to a trader or company within the European Union. For cash payments of EUR 3,000 or more, the trader will be required to verify your identity. Sales between two private individuals are not covered.",
-      "uk": "З 10.07.2027 р. забороняється здійснювати готівкові платежі на суму понад 10 000 євро на користь підприємця або компанії в Європейському Союзі, а починаючи з суми 3000 євро готівкою підприємець зобов’язаний перевірити вашу особу. Продаж між двома звичайними особами не підпадає під дію цього положення.",
-      "tr": "10.7.2027 tarihinden itibaren Avrupa Birliği'ndeki bir tüccara veya şirkete 10.000 Euro'dan fazla nakit ödeme yapılamaz ve 3.000 Euro'dan itibaren nakit ödemelerde tüccar kimliğinizi kontrol eder. İki sıradan kişi arasındaki satışlar kapsama dahil değildir.",
-      "fa": "از تاریخ 10.7.2027، پرداخت نقدی بیش از 10,000 یورو به یک تاجر یا شرکت در اتحادیه اروپا مجاز نیست و از مبلغ 3,000 یورو به بالا، تاجر باید هویت شما را تأیید کند. معاملات بین دو شخص عادی مشمول این قانون نیست.",
-      "ru": "С 10.07.2027 г. запрещается осуществлять наличные платежи на сумму более 10 000 евро в пользу продавца или компании в Европейском Союзе, а при наличных платежах на сумму от 3 000 евро продавец обязан проверить вашу личность. Продажа между двумя физическими лицами не подпадает под действие этого правила.",
+      "ar": "من 10.7.2027 لا يجوز الدفع نقداً بأكثر من 10000 يورو لتاجر أو شركة في الاتحاد الأوروبي، ومن 3000 يورو نقداً يتحقق التاجر من هويتك. البيع بين شخصين عاديين غير مشمول.",
+      "de": "Ab dem 10.07.2027 dürfen an einen Händler oder ein Unternehmen in der Europäischen Union höchstens 10000 Euro in bar gezahlt werden. Ab 3000 Euro in bar überprüft der Händler Ihre Identität. Der Verkauf zwischen zwei Privatpersonen ist nicht betroffen.",
+      "en": "From July 10, 2027, it will not be permitted to make cash payments exceeding EUR 10000 to a trader or company within the European Union. For cash payments of EUR 3000 or more, the trader will be required to verify your identity. Sales between two private individuals are not covered.",
+      "uk": "З 10.07.2027 р. забороняється здійснювати готівкові платежі на суму понад 10000 євро на користь підприємця або компанії в Європейському Союзі, а починаючи з суми 3000 євро готівкою підприємець зобов’язаний перевірити вашу особу. Продаж між двома звичайними особами не підпадає під дію цього положення.",
+      "tr": "10.7.2027 tarihinden itibaren Avrupa Birliği'ndeki bir tüccara veya şirkete 10000 Euro'dan fazla nakit ödeme yapılamaz ve 3000 Euro'dan itibaren nakit ödemelerde tüccar kimliğinizi kontrol eder. İki sıradan kişi arasındaki satışlar kapsama dahil değildir.",
+      "fa": "از تاریخ 10.7.2027، پرداخت نقدی بیش از 10000 یورو به یک تاجر یا شرکت در اتحادیه اروپا مجاز نیست و از مبلغ 3000 یورو به بالا، تاجر باید هویت شما را تأیید کند. معاملات بین دو شخص عادی مشمول این قانون نیست.",
+      "ru": "С 10.07.2027 г. запрещается осуществлять наличные платежи на сумму более 10000 евро в пользу продавца или компании в Европейском Союзе, а при наличных платежах на сумму от 3000 евро продавец обязан проверить вашу личность. Продажа между двумя физическими лицами не подпадает под действие этого правила.",
       "date": "08.12.2026",
       "visible": true
     },
@@ -226,24 +226,24 @@
       "visible": true
     },
     {
-      "ar": "من 1.1.2027 يبدأ الادخار التقاعدي المدعوم الجديد بدل Riester: الدولة تضيف 50 سنتاً لكل يورو حتى 360 يورو، ثم 25 سنتاً حتى 1,440 يورو أخرى، أي حتى 540 يورو سنوياً. عقود Riester القديمة تستمر.",
-      "de": "Ab dem 1.1.2027 beginnt die neue geförderte Altersvorsorge als Ersatz für die Riester-Rente: Der Staat legt 50 Cent pro Euro bis zu 360 Euro und dann 25 Cent bis zu weiteren 1.440 Euro hinzu, also bis zu 540 Euro pro Jahr. Die alten Riester-Verträge laufen weiter.",
-      "en": "From January 1, 2027, the new subsidized retirement savings plan will replace the Riester plan: the state will add 50 cents for every euro up to 360 euros, then 25 cents for an additional 1,440 euros, i.e., up to 540 euros per year. The old Riester contracts remain in effect.",
+      "ar": "من 1.1.2027 يبدأ الادخار التقاعدي المدعوم الجديد بدل Riester: الدولة تضيف 50 سنتاً لكل يورو حتى 360 يورو، ثم 25 سنتاً حتى 1440 يورو أخرى، أي حتى 540 يورو سنوياً. عقود Riester القديمة تستمر.",
+      "de": "Ab dem 1.1.2027 beginnt die neue geförderte Altersvorsorge als Ersatz für die Riester-Rente: Der Staat legt 50 Cent pro Euro bis zu 360 Euro und dann 25 Cent bis zu weiteren 1440 Euro hinzu, also bis zu 540 Euro pro Jahr. Die alten Riester-Verträge laufen weiter.",
+      "en": "From January 1, 2027, the new subsidized retirement savings plan will replace the Riester plan: the state will add 50 cents for every euro up to 360 euros, then 25 cents for an additional 1440 euros, i.e., up to 540 euros per year. The old Riester contracts remain in effect.",
       "uk": "З 01.01.2027 р. замість програми «Рістер» починає діяти нова субсидована програма пенсійних заощаджень: держава додає 50 центів за кожен євро до суми 360 євро, а потім — 25 центів за кожен євро до наступних 1440 євро, тобто до 540 євро на рік. Дія старих договорів Рістера продовжується.",
-      "tr": "1.1.2027 tarihinden itibaren Riester yerine yeni sübvansiyonlu emeklilik tasarrufu başlıyor: Devlet, 360 Euro'ya kadar her Euro için 50 sent, ardından 1.440 Euro'ya kadar 25 sent, yani yılda 540 Euro'ya kadar katkı sağlıyor. Eski Riester sözleşmeleri devam etmektedir.",
+      "tr": "1.1.2027 tarihinden itibaren Riester yerine yeni sübvansiyonlu emeklilik tasarrufu başlıyor: Devlet, 360 Euro'ya kadar her Euro için 50 sent, ardından 1440 Euro'ya kadar 25 sent, yani yılda 540 Euro'ya kadar katkı sağlıyor. Eski Riester sözleşmeleri devam etmektedir.",
       "fa": "از تاریخ 1 ژانویه 2027، طرح جدید پس‌انداز بازنشستگی یارانه دار جایگزین طرح Riester می‌شود: دولت به ازای هر یورو تا سقف 360 یورو، 50 سنت و سپس به ازای هر یورو تا سقف 1440 یورو، 25 سنت اضافه می‌کند؛ یعنی تا سقف 540 یورو در سال. قراردادهای قدیمی Riester همچنان ادامه دارند.",
       "ru": "С 01.01.2027 г. вместо пенсионного плана Ристера вводится новая субсидируемая пенсионная программа: государство добавляет 50 центов на каждый евро до суммы 360 евро, а затем 25 центов на каждый евро до дополнительной суммы 1440 евро, то есть до 540 евро в год. Действие старых договоров «Ризтер» продолжается.",
       "date": "06.12.2026",
       "visible": true
     },
     {
-      "ar": "من 1.1.2027 سقف الدخل الخاضع لاشتراك التقاعد 8,850 يورو شهرياً، وللتأمين الصحي 6,375 يورو. ومن يتجاوز دخله السنوي 84,150 يورو يحق له اختيار التأمين الصحي الخاص.",
-      "de": "Ab dem 1.1.2027 beträgt die Beitragsbemessungsgrenze in der Rentenversicherung 8.850 Euro pro Monat und in der Krankenversicherung 6.375 Euro. Wer im Jahr mehr als 84.150 Euro verdient, darf sich privat krankenversichern.",
-      "en": "From January 1, 2027, the income ceiling subject to pension contributions will be EUR 8,850 per month, and EUR 6,375 for health insurance. Individuals with an annual income exceeding EUR 84,150 are entitled to opt for private health insurance.",
-      "uk": "З 01.01.2027 р. максимальний розмір доходу, на який нараховується внесок на пенсійне страхування, становить 8850 євро на місяць, а на медичне страхування — 6375 євро. Особи, чий річний дохід перевищує 84 150 євро, мають право обрати приватне медичне страхування.",
-      "tr": "1.1.2027 tarihinden itibaren emeklilik katkı payına tabi gelir tavanı aylık 8.850 Euro, sağlık sigortası için ise 6.375 Euro olacaktır. Yıllık geliri 84.150 Euro'yu aşan kişiler özel sağlık sigortası seçme hakkına sahiptir.",
-      "fa": "از تاریخ 1.1.2027، سقف درآمد مشمول حق بیمه بازنشستگی 8,850 یورو در ماه و برای بیمه سلامت 6,375 یورو خواهد بود. افرادی که درآمد سالانه آنها بیش از 84,150 یورو است، حق انتخاب بیمه سلامت خصوصی را دارند.",
-      "ru": "С 01.01.2027 г. максимальный размер дохода, подлежащего обложению взносами на пенсионное страхование, составляет 8850 евро в месяц, а на медицинское страхование — 6375 евро. Лица, чей годовой доход превышает 84 150 евро, имеют право выбрать частное медицинское страхование.",
+      "ar": "من 1.1.2027 سقف الدخل الخاضع لاشتراك التقاعد 8850 يورو شهرياً، وللتأمين الصحي 6375 يورو. ومن يتجاوز دخله السنوي 84150 يورو يحق له اختيار التأمين الصحي الخاص.",
+      "de": "Ab dem 1.1.2027 beträgt die Beitragsbemessungsgrenze in der Rentenversicherung 8850 Euro pro Monat und in der Krankenversicherung 6375 Euro. Wer im Jahr mehr als 84150 Euro verdient, darf sich privat krankenversichern.",
+      "en": "From January 1, 2027, the income ceiling subject to pension contributions will be EUR 8850 per month, and EUR 6375 for health insurance. Individuals with an annual income exceeding EUR 84150 are entitled to opt for private health insurance.",
+      "uk": "З 01.01.2027 р. максимальний розмір доходу, на який нараховується внесок на пенсійне страхування, становить 8850 євро на місяць, а на медичне страхування — 6375 євро. Особи, чий річний дохід перевищує 84150 євро, мають право обрати приватне медичне страхування.",
+      "tr": "1.1.2027 tarihinden itibaren emeklilik katkı payına tabi gelir tavanı aylık 8850 Euro, sağlık sigortası için ise 6375 Euro olacaktır. Yıllık geliri 84150 Euro'yu aşan kişiler özel sağlık sigortası seçme hakkına sahiptir.",
+      "fa": "از تاریخ 1.1.2027، سقف درآمد مشمول حق بیمه بازنشستگی 8850 یورو در ماه و برای بیمه سلامت 6375 یورو خواهد بود. افرادی که درآمد سالانه آنها بیش از 84150 یورو است، حق انتخاب بیمه سلامت خصوصی را دارند.",
+      "ru": "С 01.01.2027 г. максимальный размер дохода, подлежащего обложению взносами на пенсионное страхование, составляет 8850 евро в месяц, а на медицинское страхование — 6375 евро. Лица, чей годовой доход превышает 84150 евро, имеют право выбрать частное медицинское страхование.",
       "date": "05.12.2026",
       "visible": true
     },
@@ -303,11 +303,11 @@
       "visible": true
     },
     {
-      "ar": "الحكومة أقرّت مشروع إصلاح Elterngeld: الحد الأدنى 330 يورو والأعلى 1,900 يورو، والبدء المخطط 1.11.2027.",
-      "de": "Die Bundesregierung hat den Gesetzentwurf zur Elterngeldreform beschlossen: Mindestbetrag 330 Euro, Höchstbetrag 1.900 Euro, geplanter Start am 1.11.2027.",
-      "en": "The government has approved the draft Elterngeld reform: minimum 330 euros, maximum 1,900 euros, planned start on 1.11.2027.",
+      "ar": "الحكومة أقرّت مشروع إصلاح Elterngeld: الحد الأدنى 330 يورو والأعلى 1900 يورو، والبدء المخطط 1.11.2027.",
+      "de": "Die Bundesregierung hat den Gesetzentwurf zur Elterngeldreform beschlossen: Mindestbetrag 330 Euro, Höchstbetrag 1900 Euro, geplanter Start am 1.11.2027.",
+      "en": "The government has approved the draft Elterngeld reform: minimum 330 euros, maximum 1900 euros, planned start on 1.11.2027.",
       "uk": "Уряд схвалив проєкт реформи Elterngeld: мінімальний розмір — 330 євро, максимальний — 1900 євро, запланований початок — 01.11.2027.",
-      "tr": "Hükümet, Elterngeld reformu taslağını onayladı: asgari 330 Euro, azami 1.900 Euro; planlanan başlangıç tarihi 1.11.2027.",
+      "tr": "Hükümet, Elterngeld reformu taslağını onayladı: asgari 330 Euro, azami 1900 Euro; planlanan başlangıç tarihi 1.11.2027.",
       "fa": "دولت لایحه اصلاح Elterngeld را تصویب کرد: حداقل 330 یورو و حداکثر 1900 یورو، با اجرای برنامه‌ریزی‌شده از تاریخ 1 نوامبر 2027.",
       "ru": "Правительство одобрило законопроект о реформе пособия по уходу за ребенком (Elterngeld): минимальный размер пособия составит 330 евро, а максимальный — 1900 евро. Вступление в силу запланировано на 1 ноября 2027 года.",
       "date": "01.12.2026",
@@ -505,7 +505,7 @@
       "de": "Der durchschnittliche Zusatzbeitrag der Krankenkassen bleibt 2027 bei 2,9 % – jede Kasse legt ihren Satz aber selbst fest. Erhöht deine Kasse, darfst du wechseln.",
       "en": "The average health insurance Zusatzbeitrag stays at 2.9% in 2027, but each fund sets its own rate. If yours raises it, you may switch.",
       "uk": "Середній Zusatzbeitrag медичних кас у 2027 році залишиться 2,9 %, але кожна каса встановлює свою ставку. Якщо ваша каса її підвищить, ви можете перейти в іншу.",
-      "tr": "Sağlık sigortası ortalama Zusatzbeitrag oranı 2027'de %2,9'da kalıyor, ama her kasa kendi oranını belirliyor. Kasan oranı artırırsa değiştirebilirsin.",
+      "tr": "Sağlık sigortası ortalama Zusatzbeitrag oranı 2027'de %2,9'da kalıyor, ama her kasa kendi oranını belirliyor. Kasanız oranı artırırsa değiştirebilirsiniz.",
       "fa": "میانگین Zusatzbeitrag بیمه درمانی در 2027 همان 2,9 درصد می‌ماند، اما هر صندوق نرخ خودش را تعیین می‌کند و اگر صندوقت آن را بالا ببرد، می‌توانی صندوق را عوض کنی.",
       "ru": "Средний Zusatzbeitrag больничных касс в 2027 году останется 2,9 %, но каждая касса устанавливает свою ставку. Если ваша касса её повысит, можно перейти в другую.",
       "date": "15.11.2026",
@@ -616,7 +616,7 @@
     "de": "Das OK PLUS-Team hofft, dass dir alle Funktionen der App gefallen. Bitte teile die App und bewerte sie im Store 💐",
     "en": "The OK PLUS team hopes you enjoy all the features of the app. Please share the app and rate it in the store 💐",
     "uk": "Команда OK PLUS сподівається, що вам сподобаються всі функції застосунку. Будь ласка, поділіться застосунком і оцініть його в магазині 💐",
-    "tr": "OK PLUS ekibi, uygulamanın tüm özelliklerini beğenmeni umuyor. Lütfen uygulamayı paylaş ve mağazada değerlendir 💐",
+    "tr": "OK PLUS ekibi, uygulamanın tüm özelliklerini beğenmenizi umuyor. Lütfen uygulamayı paylaşın ve mağazada değerlendirin 💐",
     "fa": "تیم OK PLUS امیدوار است از تمام خدمات برنامه لذت ببرید. لطفاً برنامه را در فروشگاه به اشتراک بگذارید و به آن امتیاز دهید 💐",
     "ru": "Команда OK PLUS надеется, что вам понравятся все функции приложения. Пожалуйста, поделитесь приложением и оцените его в магазине 💐",
     "visible": true,
@@ -647,7 +647,7 @@
       "de": "Wir wünschen dir einen schönen Tag – hier findest du die Erklärung der Karten 👆",
       "en": "Have a nice day – here you'll find the card explanations 👆",
       "uk": "Гарного вам дня – тут ви знайдете пояснення карток 👆",
-      "tr": "İyi günler dileriz – kartların açıklamasını burada bulabilirsin 👆",
+      "tr": "İyi günler dileriz – kartların açıklamasını burada bulabilirsiniz 👆",
       "fa": "روز خوبی داشته باشید – توضیح کارت‌ها را اینجا پیدا می‌کنید 👆",
       "ru": "Хорошего вам дня – здесь вы найдёте объяснение карточек 👆"
     },
@@ -658,7 +658,7 @@
         "de": "Gegen einen Bescheid hast du meist einen Monat Zeit für einen Widerspruch – lies die Rechtsbehelfsbelehrung am Ende.",
         "en": "You usually have one month to object to an official decision – read the Rechtsbehelfsbelehrung at the end.",
         "uk": "Зазвичай на заперечення проти рішення установи є один місяць – прочитайте Rechtsbehelfsbelehrung наприкінці.",
-        "tr": "Resmî bir karara itiraz süresi genellikle bir aydır – kararın sonundaki Rechtsbehelfsbelehrung kısmını oku.",
+        "tr": "Resmî bir karara itiraz süresi genellikle bir aydır – kararın sonundaki Rechtsbehelfsbelehrung kısmını okuyun.",
         "fa": "مهلت اعتراض به یک تصمیم رسمی معمولاً یک ماه است – بخش Rechtsbehelfsbelehrung در پایان نامه را بخوان.",
         "ru": "Обычно на возражение против решения ведомства есть один месяц – прочитайте Rechtsbehelfsbelehrung в конце."
       },
@@ -668,7 +668,7 @@
         "de": "Behalte von jedem Brief an eine Behörde eine Kopie oder ein Foto.",
         "en": "Keep a copy or photo of every letter you send to an authority.",
         "uk": "Зберігайте копію або фото кожного листа, надісланого до установи.",
-        "tr": "Bir kuruma gönderdiğin her mektubun kopyasını veya fotoğrafını sakla.",
+        "tr": "Bir kuruma gönderdiğiniz her mektubun kopyasını veya fotoğrafını saklayın.",
         "fa": "از هر نامه‌ای که به اداره‌ای می‌فرستی یک کپی یا عکس نگه دار.",
         "ru": "Сохраняйте копию или фото каждого письма, отправленного в ведомство."
       },
@@ -678,7 +678,7 @@
         "de": "Wichtige Briefe per Einschreiben schicken oder persönlich abgeben und einen Eingangsstempel geben lassen.",
         "en": "Send important letters by Einschreiben, or hand them in and ask for an Eingangsstempel.",
         "uk": "Важливі листи надсилайте через Einschreiben або здавайте особисто з відміткою Eingangsstempel.",
-        "tr": "Önemli mektupları Einschreiben ile gönder veya elden teslim edip Eingangsstempel iste.",
+        "tr": "Önemli mektupları Einschreiben ile gönderin veya elden teslim edip Eingangsstempel isteyin.",
         "fa": "نامه‌های مهم را با Einschreiben بفرست یا حضوری تحویل بده و Eingangsstempel بخواه.",
         "ru": "Важные письма отправляйте через Einschreiben или сдавайте лично с отметкой Eingangsstempel."
       },
@@ -688,7 +688,7 @@
         "de": "Der Auszahlungstag des Kindergeldes hängt von der letzten Ziffer deiner Kindergeldnummer ab – trag die Termine mit Erinnerung in den Kalender ein.",
         "en": "Your Kindergeld payment day depends on the last digit of your Kindergeldnummer – add the dates with a reminder in the calendar.",
         "uk": "День виплати Kindergeld залежить від останньої цифри Kindergeldnummer – додайте дати з нагадуванням у календар.",
-        "tr": "Kindergeld ödeme günü Kindergeldnummer'ının son rakamına bağlıdır – tarihleri hatırlatıcıyla takvime ekle.",
+        "tr": "Kindergeld ödeme günü Kindergeldnummer'ınızın son rakamına bağlıdır – tarihleri hatırlatıcıyla takvime ekleyin.",
         "fa": "روز پرداخت Kindergeld به رقم آخر Kindergeldnummer بستگی دارد – تاریخ‌ها را با یادآور در تقویم اضافه کن.",
         "ru": "День выплаты Kindergeld зависит от последней цифры Kindergeldnummer – добавьте даты с напоминанием в календарь."
       },
@@ -698,29 +698,29 @@
         "de": "Melde deine neue Wohnung innerhalb von zwei Wochen nach dem Einzug an.",
         "en": "Register your new home (Anmeldung) within two weeks of moving in.",
         "uk": "Зареєструйте нове житло (Anmeldung) протягом двох тижнів після переїзду.",
-        "tr": "Taşındıktan sonra iki hafta içinde yeni adresini kaydettir (Anmeldung).",
+        "tr": "Taşındıktan sonra iki hafta içinde yeni adresinizi kaydettirin (Anmeldung).",
         "fa": "ظرف دو هفته پس از نقل مکان، محل سکونت جدیدت را ثبت کن (Anmeldung).",
         "ru": "Зарегистрируйте новое жильё (Anmeldung) в течение двух недель после переезда."
       },
       {
         "visible": true,
-        "ar": "الحد الأدنى للأجور في 2026: ‏13,90 يورو للساعة قبل الضرائب.",
-        "de": "Der Mindestlohn 2026 beträgt 13,90 Euro brutto pro Stunde.",
-        "en": "The minimum wage in 2026 is €13.90 gross per hour.",
-        "uk": "Мінімальна оплата праці у 2026 році – 13,90 євро брутто за годину.",
-        "tr": "2026'da asgari ücret saat başı brüt 13,90 Euro.",
-        "fa": "حداقل دستمزد در 2026: ‏13,90 یورو ناخالص برای هر ساعت.",
-        "ru": "Минимальная оплата труда в 2026 году – 13,90 евро брутто в час."
+        "ar": "الحد الأدنى للأجور من 1 يناير 2027: ‏14,60 يورو للساعة قبل الضرائب.",
+        "de": "Ab dem 1. Januar 2027 beträgt der Mindestlohn 14,60 Euro brutto pro Stunde.",
+        "en": "From 1 January 2027, the minimum wage is €14.60 gross per hour.",
+        "uk": "З 1 січня 2027 року мінімальна оплата праці – 14,60 євро брутто за годину.",
+        "tr": "1 Ocak 2027'den itibaren asgari ücret saat başı brüt 14,60 Euro.",
+        "fa": "حداقل دستمزد از 1 ژانویه 2027: ‏14,60 یورو ناخالص برای هر ساعت.",
+        "ru": "С 1 января 2027 года минимальная оплата труда – 14,60 евро брутто в час."
       },
       {
         "visible": true,
-        "ar": "حد الدخل في Minijob سنة 2026: ‏603 يورو في الشهر.",
-        "de": "Die Minijob-Verdienstgrenze liegt 2026 bei 603 Euro im Monat.",
-        "en": "The Minijob earnings limit in 2026 is €603 per month.",
-        "uk": "Межа заробітку для Minijob у 2026 році – 603 євро на місяць.",
-        "tr": "2026'da Minijob kazanç sınırı ayda 603 Euro.",
-        "fa": "سقف درآمد Minijob در 2026: ‏603 یورو در ماه.",
-        "ru": "Предел заработка для Minijob в 2026 году – 603 евро в месяц."
+        "ar": "حد الدخل في Minijob من 1 يناير 2027: ‏633 يورو في الشهر.",
+        "de": "Ab dem 1. Januar 2027 liegt die Minijob-Verdienstgrenze bei 633 Euro im Monat.",
+        "en": "From 1 January 2027, the Minijob earnings limit is €633 per month.",
+        "uk": "З 1 січня 2027 року межа заробітку для Minijob – 633 євро на місяць.",
+        "tr": "1 Ocak 2027'den itibaren Minijob kazanç sınırı ayda 633 Euro.",
+        "fa": "سقف درآمد Minijob از 1 ژانویه 2027: ‏633 یورو در ماه.",
+        "ru": "С 1 января 2027 года предел заработка для Minijob – 633 евро в месяц."
       },
       {
         "visible": true,
@@ -728,7 +728,7 @@
         "de": "Wenn du Bürgergeld bekommst, kannst du die Befreiung vom Rundfunkbeitrag beantragen.",
         "en": "If you receive Bürgergeld, you can apply for exemption from the Rundfunkbeitrag.",
         "uk": "Якщо ви отримуєте Bürgergeld, можна подати заяву на звільнення від Rundfunkbeitrag.",
-        "tr": "Bürgergeld alıyorsan Rundfunkbeitrag muafiyeti için başvurabilirsin.",
+        "tr": "Bürgergeld alıyorsanız Rundfunkbeitrag muafiyeti için başvurabilirsiniz.",
         "fa": "اگر Bürgergeld می‌گیری، می‌توانی برای معافیت از Rundfunkbeitrag درخواست بدهی.",
         "ru": "Если вы получаете Bürgergeld, можно подать заявление на освобождение от Rundfunkbeitrag."
       },
@@ -738,7 +738,7 @@
         "de": "Wohngeld gibt es ab dem Monat des Antrags – stell den Antrag nicht zu spät.",
         "en": "Wohngeld is paid from the month you apply – don't delay your application.",
         "uk": "Wohngeld виплачується з місяця подання заяви – не відкладайте.",
-        "tr": "Wohngeld başvuru yaptığın aydan itibaren ödenir – başvuruyu erteleme.",
+        "tr": "Wohngeld başvuru yaptığınız aydan itibaren ödenir – başvuruyu ertelemeyin.",
         "fa": "Wohngeld از ماهی که درخواست می‌دهی حساب می‌شود – درخواست را عقب نینداز.",
         "ru": "Wohngeld выплачивается с месяца подачи заявления – не откладывайте."
       },
@@ -748,7 +748,7 @@
         "de": "Stell den Weiterbewilligungsantrag beim Jobcenter, bevor dein aktueller Bewilligungszeitraum endet.",
         "en": "Submit the Weiterbewilligungsantrag to the Jobcenter before your current approval period ends.",
         "uk": "Подайте Weiterbewilligungsantrag до Jobcenter до завершення поточного періоду.",
-        "tr": "Weiterbewilligungsantrag'ı mevcut onay süren bitmeden Jobcenter'a ver.",
+        "tr": "Weiterbewilligungsantrag'ı mevcut onay süreniz bitmeden Jobcenter'a verin.",
         "fa": "Weiterbewilligungsantrag را پیش از پایان دوره فعلی تصمیم به Jobcenter بده.",
         "ru": "Подайте Weiterbewilligungsantrag в Jobcenter до окончания текущего периода."
       },
@@ -758,7 +758,7 @@
         "de": "Nach der Mindestlaufzeit kannst du Handy- und Internetverträge mit einer Frist von einem Monat kündigen.",
         "en": "After the minimum term, you can cancel phone and internet contracts with one month's notice.",
         "uk": "Після мінімального строку договір на телефон та інтернет можна розірвати з попередженням за місяць.",
-        "tr": "Asgari süre bittikten sonra telefon ve internet sözleşmelerini bir ay önceden feshedebilirsin.",
+        "tr": "Asgari süre bittikten sonra telefon ve internet sözleşmelerini bir ay önceden feshedebilirsiniz.",
         "fa": "پس از پایان مدت اولیه، قرارداد تلفن و اینترنت را با مهلت یک‌ماهه لغو کن.",
         "ru": "После минимального срока договор на телефон и интернет можно расторгнуть с уведомлением за месяц."
       },
@@ -768,7 +768,7 @@
         "de": "Du hast 12 Monate Zeit, Einwände gegen die Nebenkostenabrechnung zu erheben, und darfst die Belege einsehen.",
         "en": "You have 12 months to object to the Nebenkostenabrechnung and may inspect the original receipts.",
         "uk": "На заперечення проти Nebenkostenabrechnung є 12 місяців, і ви маєте право переглянути оригінали рахунків.",
-        "tr": "Nebenkostenabrechnung'a itiraz için 12 ayın var ve orijinal faturaları görme hakkın var.",
+        "tr": "Nebenkostenabrechnung'a itiraz için 12 ayınız var ve orijinal faturaları görme hakkınız var.",
         "fa": "برای اعتراض به Nebenkostenabrechnung دوازده ماه وقت داری و حق دیدن فاکتورهای اصلی را داری.",
         "ru": "На возражение против Nebenkostenabrechnung есть 12 месяцев, и вы вправе посмотреть оригиналы счетов."
       },
@@ -778,7 +778,7 @@
         "de": "Mit einem Beratungshilfeschein vom Amtsgericht zahlst du beim Anwalt höchstens 15 Euro.",
         "en": "With a Beratungshilfeschein from the Amtsgericht, you pay a lawyer at most €15.",
         "uk": "З Beratungshilfeschein від Amtsgericht ви платите адвокату не більше 15 євро.",
-        "tr": "Amtsgericht'ten alınan Beratungshilfeschein ile avukata en fazla 15 Euro ödersin.",
+        "tr": "Amtsgericht'ten alınan Beratungshilfeschein ile avukata en fazla 15 Euro ödersiniz.",
         "fa": "با Beratungshilfeschein از Amtsgericht، به وکیل حداکثر 15 یورو می‌پردازی.",
         "ru": "С Beratungshilfeschein от Amtsgericht вы платите адвокату не более 15 евро."
       },
@@ -788,7 +788,7 @@
         "de": "Du hast Anspruch auf eine kostenlose Datenkopie bei der SCHUFA.",
         "en": "You are entitled to a free copy of your data from SCHUFA (Datenkopie).",
         "uk": "Ви маєте право на безкоштовну копію своїх даних у SCHUFA (Datenkopie).",
-        "tr": "SCHUFA'dan verilerinin ücretsiz bir kopyasını (Datenkopie) isteme hakkın var.",
+        "tr": "SCHUFA'dan verilerinizin ücretsiz bir kopyasını (Datenkopie) isteme hakkınız var.",
         "fa": "حق داری یک نسخه رایگان از اطلاعاتت را از SCHUFA بخواهی (Datenkopie).",
         "ru": "Вы имеете право на бесплатную копию своих данных в SCHUFA (Datenkopie)."
       },
@@ -808,7 +808,7 @@
         "de": "Eine freiwillige Steuererklärung kannst du bis zu vier Jahre rückwirkend abgeben – oft gibt es Geld zurück.",
         "en": "You can file a voluntary Steuererklärung up to four years back – often you get money back.",
         "uk": "Добровільну Steuererklärung можна подати за чотири роки назад – часто гроші повертають.",
-        "tr": "Gönüllü Steuererklärung'ı dört yıl geriye dönük verebilirsin – çoğu zaman para iadesi olur.",
+        "tr": "Gönüllü Steuererklärung'ı dört yıl geriye dönük verebilirsiniz – çoğu zaman para iadesi olur.",
         "fa": "Steuererklärung داوطلبانه را تا چهار سال گذشته می‌توانی بدهی – اغلب پول برمی‌گردد.",
         "ru": "Добровольную Steuererklärung можно подать за четыре года назад – часто деньги возвращают."
       },
@@ -818,7 +818,7 @@
         "de": "Melde dich sofort krank; die Arbeitsunfähigkeitsbescheinigung brauchst du ab dem vierten Tag, wenn der Vertrag nichts Früheres verlangt.",
         "en": "Report sick immediately; a sick note is needed from day four unless your contract requires it earlier.",
         "uk": "Одразу повідомте про хворобу; лікарняний потрібен з четвертого дня, якщо договір не вимагає раніше.",
-        "tr": "Hastalığını hemen bildir; sözleşme daha erken istemiyorsa rapor dördüncü günden itibaren gerekir.",
+        "tr": "Hastalığınızı hemen bildirin; sözleşme daha erken istemiyorsa rapor dördüncü günden itibaren gerekir.",
         "fa": "بیماری‌ات را فوراً خبر بده؛ گواهی بیماری از روز چهارم لازم است مگر قرارداد زودتر بخواهد.",
         "ru": "Сразу сообщите о болезни; больничный нужен с четвёртого дня, если договор не требует раньше."
       },
@@ -838,7 +838,7 @@
         "de": "Unterschreib nichts, was du nicht verstehst – bitte zuerst um Zeit oder eine Übersetzung.",
         "en": "Never sign anything you don't understand – ask for time or a translation first.",
         "uk": "Не підписуйте того, чого не розумієте – спершу попросіть час або переклад.",
-        "tr": "Anlamadığın hiçbir şeyi imzalama – önce zaman veya çeviri iste.",
+        "tr": "Anlamadığınız hiçbir şeyi imzalamayın – önce zaman veya çeviri isteyin.",
         "fa": "هیچ برگه‌ای را که نمی‌فهمی امضا نکن – اول وقت یا ترجمه بخواه.",
         "ru": "Не подписывайте того, чего не понимаете – сначала попросите время или перевод."
       },
@@ -848,7 +848,7 @@
         "de": "Kindergeld wird nur für die letzten sechs Monate vor dem Antragsmonat nachgezahlt – stell den Antrag rechtzeitig.",
         "en": "Kindergeld is paid retroactively for only six months before the month you apply – apply in time.",
         "uk": "Kindergeld доплачують лише за шість місяців до місяця заяви – подавайте вчасно.",
-        "tr": "Kindergeld, başvuru ayından önceki yalnızca altı ay için geriye dönük ödenir – zamanında başvur.",
+        "tr": "Kindergeld, başvuru ayından önceki yalnızca altı ay için geriye dönük ödenir – zamanında başvurun.",
         "fa": "Kindergeld فقط برای شش ماه پیش از ماه درخواست به‌صورت عطف‌به‌ماسبق پرداخت می‌شود – به‌موقع درخواست بده.",
         "ru": "Kindergeld доплачивают только за шесть месяцев до месяца заявления – подавайте вовремя."
       }
@@ -859,7 +859,7 @@
       "de": "Gegen einen Bescheid hast du meist einen Monat Zeit für einen Widerspruch – lies die Rechtsbehelfsbelehrung am Ende.",
       "en": "You usually have one month to object to an official decision – read the Rechtsbehelfsbelehrung at the end.",
       "uk": "Зазвичай на заперечення проти рішення установи є один місяць – прочитайте Rechtsbehelfsbelehrung наприкінці.",
-      "tr": "Resmî bir karara itiraz süresi genellikle bir aydır – kararın sonundaki Rechtsbehelfsbelehrung kısmını oku.",
+      "tr": "Resmî bir karara itiraz süresi genellikle bir aydır – kararın sonundaki Rechtsbehelfsbelehrung kısmını okuyun.",
       "fa": "مهلت اعتراض به یک تصمیم رسمی معمولاً یک ماه است – بخش Rechtsbehelfsbelehrung در پایان نامه را بخوان.",
       "ru": "Обычно на возражение против решения ведомства есть один месяц – прочитайте Rechtsbehelfsbelehrung в конце."
     },
@@ -1603,13 +1603,13 @@
           "date": "15.11.2026"
         },
         {
-          "ar": "مشروع قانون: الدخل المعفى من الضريبة (Grundfreibetrag) يرتفع من 12.348 إلى 12.564 يورو في السنة من 2027، فيبقى جزء أكبر من الراتب بلا ضريبة. لم يُقرّ نهائياً بعد.",
-          "de": "Gesetzentwurf: Der Grundfreibetrag soll 2027 von 12.348 auf 12.564 Euro im Jahr steigen – mehr Einkommen bleibt steuerfrei. Noch nicht endgültig beschlossen.",
-          "en": "Draft law: the tax-free allowance (Grundfreibetrag) is set to rise from €12,348 to €12,564 a year in 2027, so more income stays tax-free. Not yet finally passed.",
-          "uk": "Законопроєкт: неоподатковуваний мінімум (Grundfreibetrag) у 2027 році має зрости з 12 348 до 12 564 євро на рік — більша частина доходу залишиться без податку. Ще остаточно не ухвалено.",
-          "tr": "Yasa tasarısı: Vergiden muaf tutar (Grundfreibetrag) 2027'de yıllık 12.348 Euro'dan 12.564 Euro'ya çıkacak – gelirin daha büyük kısmı vergisiz kalacak. Henüz kesinleşmedi.",
-          "fa": "طرح قانونی: درآمد معاف از مالیات (Grundfreibetrag) در 2027 از 12.348 به 12.564 یورو در سال می‌رسد و بخش بیشتری از درآمد بدون مالیات می‌ماند. هنوز به‌طور نهایی تصویب نشده است.",
-          "ru": "Законопроект: необлагаемый минимум (Grundfreibetrag) в 2027 году должен вырасти с 12 348 до 12 564 евро в год — больше дохода останется без налога. Окончательно ещё не принят.",
+          "ar": "مشروع قانون: الدخل المعفى من الضريبة (Grundfreibetrag) يرتفع من 12348 إلى 12564 يورو في السنة من 2027، فيبقى جزء أكبر من الراتب بلا ضريبة. لم يُقرّ نهائياً بعد.",
+          "de": "Gesetzentwurf: Der Grundfreibetrag soll 2027 von 12348 auf 12564 Euro im Jahr steigen – mehr Einkommen bleibt steuerfrei. Noch nicht endgültig beschlossen.",
+          "en": "Draft law: the tax-free allowance (Grundfreibetrag) is set to rise from €12348 to €12564 a year in 2027, so more income stays tax-free. Not yet finally passed.",
+          "uk": "Законопроєкт: неоподатковуваний мінімум (Grundfreibetrag) у 2027 році має зрости з 12348 до 12564 євро на рік — більша частина доходу залишиться без податку. Ще остаточно не ухвалено.",
+          "tr": "Yasa tasarısı: Vergiden muaf tutar (Grundfreibetrag) 2027'de yıllık 12348 Euro'dan 12564 Euro'ya çıkacak – gelirin daha büyük kısmı vergisiz kalacak. Henüz kesinleşmedi.",
+          "fa": "طرح قانونی: درآمد معاف از مالیات (Grundfreibetrag) در 2027 از 12348 به 12564 یورو در سال می‌رسد و بخش بیشتری از درآمد بدون مالیات می‌ماند. هنوز به‌طور نهایی تصویب نشده است.",
+          "ru": "Законопроект: необлагаемый минимум (Grundfreibetrag) в 2027 году должен вырасти с 12348 до 12564 евро в год — больше дохода останется без налога. Окончательно ещё не принят.",
           "visible": true,
           "date": "15.11.2026"
         },
@@ -1629,7 +1629,7 @@
           "de": "Ab 1. Januar 2027: Wer die Steuererklärung über ELSTER abgibt, bekommt den Steuerbescheid nur noch digital ins ELSTER-Postfach, ohne Brief. Die einmonatige Einspruchsfrist beginnt wenige Tage nach der Bereitstellung – schau regelmäßig nach. Papier kann man in ELSTER beantragen.",
           "en": "From 1 January 2027: if you file your tax return via ELSTER, your tax assessment (Steuerbescheid) arrives only digitally in your ELSTER account, with no letter. The one-month objection period starts a few days after it is made available – check your account regularly. You can request paper in ELSTER.",
           "uk": "З 1 січня 2027 року: хто подає Steuererklärung через ELSTER, отримує податкове рішення (Steuerbescheid) лише в електронному вигляді в акаунті ELSTER, без листа. Місячний строк на заперечення починається через кілька днів після надходження — регулярно перевіряйте акаунт. Паперову версію можна замовити в ELSTER.",
-          "tr": "1 Ocak 2027'den itibaren: Vergi beyannamesini ELSTER üzerinden veren, vergi kararını (Steuerbescheid) mektup olmadan yalnızca dijital olarak ELSTER hesabına alır. Bir aylık itiraz süresi, hesaba konulduktan birkaç gün sonra başlar – hesabını düzenli kontrol et. Kâğıt istersen ELSTER'den talep edebilirsin.",
+          "tr": "1 Ocak 2027'den itibaren: Vergi beyannamesini ELSTER üzerinden veren, vergi kararını (Steuerbescheid) mektup olmadan yalnızca dijital olarak ELSTER hesabına alır. Bir aylık itiraz süresi, hesaba konulduktan birkaç gün sonra başlar – hesabınızı düzenli kontrol edin. Kâğıt isterseniz ELSTER'den talep edebilirsiniz.",
           "fa": "از 1 ژانویه 2027: هر کس Steuererklärung را از طریق ELSTER بدهد، تصمیم مالیاتی (Steuerbescheid) را فقط به‌صورت دیجیتال در حساب ELSTER می‌گیرد، بدون نامه کاغذی. مهلت یک‌ماهه اعتراض چند روز پس از قرار گرفتن در حساب شروع می‌شود؛ حساب خود را مرتب نگاه کنید. نسخه کاغذی را می‌توان در ELSTER درخواست کرد.",
           "ru": "С 1 января 2027 года: кто подаёт Steuererklärung через ELSTER, получает налоговое решение (Steuerbescheid) только в электронном виде в аккаунте ELSTER, без письма. Месячный срок на возражение начинается через несколько дней после поступления — регулярно проверяйте аккаунт. Бумажную версию можно запросить в ELSTER.",
           "visible": true,
