@@ -7,15 +7,37 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "27.12.2026 18:53"
+    "last_updated": "28.12.2026 18:55"
   },
   "gold": {
-    "k24": 109.17,
-    "k21": 95.52,
-    "k18": 81.88,
-    "updatedAt": "27.12.2026 18:53"
+    "k24": 108.03,
+    "k21": 94.53,
+    "k18": 81.02,
+    "updatedAt": "28.12.2026 18:55"
   },
   "news": [
+    {
+      "ar": "من 1.1.2027 تنخفض ضريبة الكهرباء للبيوت من 2.05 سنت إلى 0.1 سنت لكل كيلوواط ساعي، أي توفير نحو 2 سنت في كل كيلوواط ساعي، حتى نهاية 2027. اقرأ عدّاد الكهرباء يوم 31.12 وأرسل الرقم لشركة الكهرباء.",
+      "de": "Ab dem 1.1.2027 sinkt die Stromsteuer für Haushalte von 2,05 Cent auf 0,1 Cent pro Kilowattstunde, was bis Ende 2027 eine Ersparnis von rund 2 Cent pro Kilowattstunde bedeutet. Lesen Sie am 31.12. den Stromzähler ab und übermitteln Sie den Zählerstand an das Elektrizitätsunternehmen.",
+      "en": "From January 1, 2027, the electricity tax for households will decrease from 2.05 cents to 0.1 cents per kilowatt-hour, resulting in savings of approximately 2 cents per kilowatt-hour until the end of 2027. Read the electricity meter on December 31st and send the reading to the electricity company.",
+      "uk": "З 01.01.2027 р. податок на електроенергію для домогосподарств знизиться з 2,05 цента до 0,1 цента за кіловат-годину, тобто приблизно на 2 центи за кіловат-годину, до кінця 2027 року. Зніміть показники лічильника електроенергії 31.12 та надішліть їх електроенергетичній компанії.",
+      "tr": "1.1.2027 tarihinden itibaren konutlarda elektrik vergisi kilovat saat başına 2,05 sentten 0,1 sente düşecek, yani 2027 yılı sonuna kadar kilovat saat başına yaklaşık 2 sent tasarruf sağlanacaktır. 31.12 tarihinde elektrik sayacını okuyun ve rakamı elektrik şirketine gönderin.",
+      "fa": "از تاریخ 1.1.2027، مالیات برق خانگی از 2.05 سنت به 0.1 سنت به ازای هر کیلووات‌ساعت کاهش می‌یابد، یعنی تا پایان سال 2027، حدود 2 سنت در هر کیلووات‌ساعت صرفه‌جویی می‌شود. در تاریخ 31 دسامبر کنتور برق را بخوانید و عدد را برای شرکت برق ارسال کنید.",
+      "ru": "С 1 января 2027 года налог на электроэнергию для домохозяйств снизится с 2,05 цента до 0,1 цента за киловатт-час, что позволит сэкономить около 2 центов за киловатт-час до конца 2027 года. Снимите показания счетчика электроэнергии 31 декабря и отправьте их в электроэнергетическую компанию.",
+      "date": "28.12.2026",
+      "visible": true
+    },
+    {
+      "ar": "من 1.1.2027 يصير طابع الرسالة العادية داخل ألمانيا 1.15 € بدل 0.95 €، ومثله البطاقة البريدية. الطوابع القديمة تبقى صالحة إذا أضفت عليها طابعاً بفرق السعر.",
+      "de": "Ab dem 1.1.2027 kostet die Briefmarke für einen Standardbrief innerhalb Deutschlands 1,15 € statt 0,95 €, ebenso wie die Postkarte. Alte Briefmarken bleiben gültig, wenn Sie eine Briefmarke im Wert der Preisdifferenz hinzufügen.",
+      "en": "From January 1, 2027, the postage for a standard letter within Germany will be €1.15 instead of €0.95, and the same applies to postcards. Old stamps remain valid if you add a stamp for the price difference.",
+      "uk": "З 01.01.2027 р. вартість марки для звичайного листа в межах Німеччини становитиме 1,15 € замість 0,95 €, як і для поштової листівки. Старі марки залишаються дійсними, якщо ви доклеїте до них марку на суму різниці в тарифі.",
+      "tr": "1.1.2027 tarihinden itibaren Almanya içinde normal mektup pulu 0,95 € yerine 1,15 € olacak ve kartpostal pulu da aynı şekilde olacaktır. Eski pullar, üzerlerine fiyat farkı kadar bir pul eklerseniz geçerliliğini korur.",
+      "fa": "از تاریخ 1 ژانویه 2027، هزینه تمبر نامه عادی در داخل آلمان به جای 0.95 یورو، 1.15 یورو خواهد بود و هزینه تمبر کارت پستال نیز به همین میزان خواهد بود. تمبرهای قدیمی در صورتی معتبر باقی می‌مانند که تمبری با مبلغ مابه‌التفاوت به آنها اضافه کنید.",
+      "ru": "С 01.01.2027 г. стоимость марки для стандартного письма внутри Германии составит 1,15 евро вместо 0,95 евро, как и для почтовой открытки. Старые марки остаются действительными, если вы добавите к ним марку на сумму разницы в цене.",
+      "date": "28.12.2026",
+      "visible": true
+    },
     {
       "ar": "من 1.1.2027 تبدأ قاعدة تُلزم كل دوائر التسجيل في ألمانيا بتقديم تسجيل السكن عبر الإنترنت. تسجيل السكن الرئيسي أو تغيير العنوان بعد الانتقال يصير ممكناً من البيت. المصدر: الحكومة الاتحادية",
       "de": "Ab dem 1.1.2027 gilt eine Regelung, nach der alle Meldeämter in Deutschland verpflichtet sind, die Wohnsitzanmeldung online anzubieten. Die Anmeldung des Hauptwohnsitzes oder die Änderung der Anschrift nach einem Umzug ist von zu Hause aus möglich. Quelle: Bundesregierung",
