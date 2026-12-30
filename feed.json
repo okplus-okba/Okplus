@@ -7,13 +7,13 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "30.12.2026 19:35"
+    "last_updated": "30.12.2026 19:41"
   },
   "gold": {
     "k24": 106.85,
     "k21": 93.5,
     "k18": 80.14,
-    "updatedAt": "30.12.2026 19:35"
+    "updatedAt": "30.12.2026 19:41"
   },
   "news": [
     {
@@ -105,17 +105,6 @@
       "visible": true
     },
     {
-      "ar": "من لا يلزمه تقديم الإقرار الضريبي (Steuererklärung) يستطيع تقديمه طوعاً عن سنة 2022 حتى 31.12.2026 فقط. يجب أن يصل إلى مكتب الضرائب في هذا التاريخ، ولا يكفي ختم البريد. بعده تضيع إعادة الضريبة لتلك السنة.",
-      "de": "Wer keine Steuererklärung abgeben muss, kann diese für das Jahr 2022 nur noch bis zum 31.12.2026 freiwillig abgeben. Sie muss an diesem Tag beim Finanzamt eingehen; der Poststempel reicht nicht aus. Danach verfällt der Anspruch auf Steuererstattung für dieses Jahr.",
-      "en": "Those who are not required to file a tax return (Steuererklärung) can do so voluntarily for the year 2022 only until December 31, 2026. It must reach the tax office by this date; the postmark is not sufficient. After that, the tax refund for that year is forfeited.",
-      "uk": "Особи, які не зобов’язані подавати податкову декларацію (Steuererklärung), можуть зробити це добровільно за 2022 рік лише до 31.12.2026. Вона має надійти до податкової інспекції до цієї дати, а поштового штемпеля недостатньо. Після цієї дати можливість повернення податку за цей рік буде втрачено.",
-      "tr": "Vergi beyannamesi (Steuererklärung) vermesi zorunlu olmayan kişiler, 2022 yılına ilişkin beyannameyi yalnızca 31.12.2026 tarihine kadar gönüllü olarak verebilirler. Bu tarihte vergi dairesine ulaşmış olmalıdır; postanın damgası yeterli değildir. Bu tarihten sonra o yıla ait vergi iadesi hakkı kaybedilir.",
-      "fa": "کسانی که ملزم به ارائه اظهارنامه مالیاتی (Steuererklärung) نیستند، می‌توانند آن را به‌صورت داوطلبانه فقط برای سال 2022 تا تاریخ 31.12.2026 ارائه دهند. باید در این تاریخ به اداره مالیات برسد و مهر پست کافی نیست. پس از آن، امکان استرداد مالیات برای آن سال از بین می‌رود.",
-      "ru": "Лица, которые не обязаны подавать налоговую декларацию (Steuererklärung), могут подать ее добровольно за 2022 год только до 31.12.2026. Она должна поступить в налоговую инспекцию до этой даты, и почтового штемпеля недостаточно. После этой даты возможность возврата налога за этот год утрачивается.",
-      "date": "18.12.2026",
-      "visible": true
-    },
-    {
       "ar": "التقاعد لشهر يناير يُحوَّل يوم 29.01.2027 لمن بدأ تقاعده من أبريل 2004 فما بعد، ويوم 30.12.2026 لمن بدأ تقاعده قبل ذلك.",
       "de": "Die Rente für den Monat Januar wird am 29.01.2027 für diejenigen überwiesen, deren Rentenbezug ab April 2004 begonnen hat, und am 30.12.2026 für diejenigen, deren Rentenbezug davor begonnen hat.",
       "en": "The January pension will be transferred on January 29, 2027, for those who started their retirement from April 2004 onwards, and on December 30, 2026, for those who started their retirement before that.",
@@ -138,28 +127,6 @@
       "visible": true
     },
     {
-      "ar": "إذا عملت يوم 24 ديسمبر بعد الساعة 14 أو يومي 25 و26 ديسمبر، فالعلاوة التي يدفعها لك صاحب العمل معفاة من الضريبة حتى 150% من أجرك الأساسي، ويوم 31 ديسمبر بعد الساعة 14 حتى 125%.",
-      "de": "Wenn Sie am 24. Dezember nach 14 Uhr oder am 25. und 26. Dezember arbeiten, ist der Zuschlag, den Ihr Arbeitgeber Ihnen zahlt, bis zu 150 % Ihres Grundlohns steuerfrei, und am 31. Dezember nach 14 Uhr bis zu 125 %.",
-      "en": "If you work on December 24 after 2:00 p.m. or on December 25 and 26, the premium paid to you by your employer is tax-exempt up to 150% of your basic wage, and on December 31 after 2:00 p.m. up to 125%.",
-      "uk": "Якщо ви працюєте 24 грудня після 14:00 або 25 та 26 грудня, надбавка, яку вам сплачує роботодавець, не оподатковується до 150% від вашої базової заробітної плати, а 31 грудня після 14:00 – до 125%.",
-      "tr": "24 Aralık'ta saat 14.00'ten sonra veya 25 ve 26 Aralık'ta çalışırsanız, işvereninizin size ödediği ek ödeme (Zuschlag) temel ücretinizin %150'sine kadar vergiden muaftır; 31 Aralık'ta saat 14.00'ten sonra ise %125'e kadar.",
-      "fa": "اگر در روز 24 دسامبر بعد از ساعت 14 یا در روزهای 25 و 26 دسامبر کار کنید، حق‌الزحمه‌ای که کارفرمایتان به شما پرداخت می‌کند تا سقف 150 درصد حقوق پایه شما معاف از مالیات است و در روز 31 دسامبر بعد از ساعت 14 تا سقف 125 درصد معاف از مالیات است.",
-      "ru": "Если вы работаете 24 декабря после 14:00 или 25 и 26 декабря, надбавка, выплачиваемая вам работодателем, не облагается налогом в размере до 150% от вашего базового оклада, а 31 декабря после 14:00 — до 125%.",
-      "date": "15.12.2026",
-      "visible": true
-    },
-    {
-      "ar": "الإجازة السنوية (Urlaub) يجب أن تؤخذ قبل نهاية السنة، وتنتقل حتى 31.03.2027 فقط لسبب عمل أو سبب شخصي ملحّ. ولا تسقط الأيام المتبقية إلا إذا نبّهك صاحب العمل إليها كتابياً وفي الوقت المناسب.",
-      "de": "Der Jahresurlaub (Urlaub) muss vor Jahresende genommen werden und kann nur aus beruflichen oder zwingenden persönlichen Gründen bis zum 31.03.2027 übertragen werden. Die verbleibenden Urlaubstage verfallen nur, wenn der Arbeitgeber Sie schriftlich und rechtzeitig darauf hingewiesen hat.",
-      "en": "Annual leave (Urlaub) must be taken before the end of the year and can only be carried over until March 31, 2027, for work-related or compelling personal reasons. The remaining days are forfeited only if the employer notifies you of them in writing and in a timely manner.",
-      "uk": "Щорічну відпустку (Urlaub) необхідно використати до кінця року, і її можна перенести на період до 31.03.2027 р. лише з робочих або невідкладних особистих причин. Дні, що залишилися, не втрачаються, якщо тільки роботодавець не повідомить вас про це в письмовій формі та своєчасно.",
-      "tr": "Yıllık izin (Urlaub) yıl sonundan önce kullanılmalıdır ve yalnızca iş veya acil kişisel nedenlerle 31.03.2027 tarihine kadar devredilebilir. Kalan günler, yalnızca işveren sizi yazılı olarak ve zamanında bilgilendirirse kaybedilir.",
-      "fa": "مرخصی سالانه (Urlaub) باید قبل از پایان سال گرفته شود و فقط به دلیل کاری یا دلیل شخصی ضروری تا تاریخ 31.03.2027 قابل انتقال است. روزهای باقی‌مانده فقط در صورتی از بین می‌روند که کارفرما به موقع و به صورت کتبی شما را از آنها مطلع کند.",
-      "ru": "Ежегодный отпуск (Urlaub) должен быть использован до конца года и может быть перенесен на период до 31.03.2027 только по производственной или уважительной личной причине. Оставшиеся дни не аннулируются, если только работодатель не уведомит вас об этом в письменной форме и своевременно.",
-      "date": "15.12.2026",
-      "visible": true
-    },
-    {
       "ar": "لا يجوز قطع الكهرباء أو الغاز إلا إذا بلغ دينك ضعف القسط الشهري و100 يورو على الأقل، وبعد إنذار قبل 4 أسابيع ثم رسالة قبل 8 أيام عمل. ومن عنده المورّد الأساسي (Grundversorger) له حق اتفاق تقسيط لتجنّب القطع.",
       "de": "Strom oder Gas dürfen nur dann abgestellt werden, wenn Ihre Schuld das Doppelte der monatlichen Rate und mindestens 100 Euro beträgt, und zwar nach einer Ankündigung 4 Wochen im Voraus und anschließend einem Schreiben 8 Werktage im Voraus. Wer einen Grundversorger hat, hat das Recht, eine Ratenzahlungsvereinbarung zu treffen, um eine Unterbrechung der Versorgung zu vermeiden.",
       "en": "Electricity or gas may only be disconnected if your debt amounts to twice the monthly installment and at least 100 euros, and after a warning 4 weeks in advance, followed by a notice 8 working days in advance. Anyone who has a basic supplier (Grundversorger) has the right to enter into an installment agreement to avoid disconnection.",
@@ -167,17 +134,6 @@
       "tr": "Elektrik veya gaz kesintisi ancak borcunuz aylık taksitin iki katına ve en az 100 Euro'ya ulaşmışsa, 4 hafta önceden yapılan bir ihtar ve ardından 8 iş günü önceden gönderilen bir mektuptan sonra yapılabilir. Temel tedarikçisi (Grundversorger) olanlar, kesintiyi önlemek için taksitli ödeme anlaşması yapma hakkına sahiptir.",
       "fa": "قطع برق یا گاز تنها در صورتی مجاز است که بدهی شما دو برابر قسط ماهانه و حداقل 100 یورو باشد و پس از اخطار 4 هفته قبل و سپس نامه 8 روز کاری قبل انجام شود. هر کسی که تأمین‌کننده اصلی (Grundversorger) داشته باشد، حق دارد برای جلوگیری از قطع خدمات، توافق‌نامه پرداخت اقساطی منعقد کند.",
       "ru": "Электроснабжение или газоснабжение могут быть прекращены только в том случае, если ваша задолженность составляет не менее двойного размера ежемесячного платежа и 100 евро, а также после уведомления за 4 недели, а затем письма за 8 рабочих дней. Лицо, имеющее основного поставщика (Grundversorger), имеет право заключить соглашение о рассрочке, чтобы избежать отключения.",
-      "date": "13.12.2026",
-      "visible": true
-    },
-    {
-      "ar": "قسيمة الشراء (Gutschein) التي اشتُريت في 2023 دون تاريخ انتهاء تنتهي صلاحيتها في 31.12.2026، لأن مدتها 3 سنوات تبدأ من نهاية سنة الشراء. استعملها قبل نهاية الشهر.",
-      "de": "Ein im Jahr 2023 erworbener Gutschein ohne Ablaufdatum verfällt am 31.12.2026, da seine Gültigkeitsdauer von 3 Jahren ab dem Ende des Jahres des Kaufs beginnt. Nutzen Sie ihn vor Monatsende.",
-      "en": "A voucher (Gutschein) purchased in 2023 without an expiration date expires on December 31, 2026, because its validity period of 3 years starts from the end of the year of purchase. Use it before the end of the month.",
-      "uk": "Термін дії ваучера (Gutschein), придбаного в 2023 році без зазначення дати закінчення терміну дії, закінчується 31.12.2026 р., оскільки його термін дії становить 3 роки, починаючи з кінця року придбання. Скористайтеся ним до кінця місяця.",
-      "tr": "2023 yılında son kullanma tarihi olmadan satın alınan hediye çekinin (Gutschein) geçerlilik süresi, satın alma yılının sonundan itibaren başlayan 3 yıllık süre nedeniyle 31.12.2026 tarihinde sona erer. Ay sonundan önce kullanın.",
-      "fa": "بن خرید (Gutschein) که در سال 2023 بدون تاریخ انقضا خریداری شده است، در تاریخ 31.12.2026 منقضی می‌شود، زیرا مدت اعتبار آن 3 سال است که از پایان سال خرید شروع می‌شود. قبل از پایان ماه از آن استفاده کنید.",
-      "ru": "Подарочный сертификат (Gutschein), приобретенный в 2023 году без указания срока действия, действителен до 31.12.2026, поскольку его срок действия составляет 3 года, начиная с конца года покупки. Воспользуйтесь им до конца месяца.",
       "date": "13.12.2026",
       "visible": true
     },
@@ -211,17 +167,6 @@
       "tr": "22.10.2027 tarihinden itibaren Avrupa Birliği'nde yeni yolcu hakları uygulanacaktır: 14 yaşından küçük çocuklar, birlikte rezervasyon yapılmışsa koltuk rezervasyon ücreti ödemeden refakatçilerinin yanında oturur. Koltuğun altına konan küçük kişisel eşya ücretsizdir. 3 saat veya daha uzun gecikmelerde tazminat 250, 400 veya 600 Euro olarak kalır.",
       "fa": "از تاریخ 22 اکتبر 2027، حقوق جدید مسافران در اتحادیه اروپا اعمال می‌شود: کودک زیر 14 سال در صورت رزرو همزمان، بدون پرداخت هزینه رزرو صندلی در کنار همراه خود می‌نشیند، حمل یک کیف دستی کوچک زیر صندلی رایگان است و غرامت تأخیر 3 ساعت یا بیشتر همچنان 250، 400 یا 600 یورو باقی می‌ماند.",
       "ru": "С 22.10.2027 в Европейском Союзе применяются новые права пассажиров: ребенок в возрасте до 14 лет сидит рядом со своим сопровождающим без платы за бронирование места, если они забронированы вместе; небольшая личная вещь под сиденьем перевозится бесплатно; компенсация за задержку на 3 часа или более остается в размере 250, 400 или 600 евро.",
-      "date": "10.12.2026",
-      "visible": true
-    },
-    {
-      "ar": "تُباع الألعاب النارية لرأس السنة فقط من 29.12 إلى 31.12.2026، ويُسمح بإطلاقها فقط يوم 31.12 ويوم 1.1 لمن عمره 18 سنة فأكثر. وإطلاقها ممنوع قرب الكنائس والمستشفيات ودور الأطفال والمسنّين.",
-      "de": "Silvesterfeuerwerk wird nur vom 29.12. bis 31.12.2026 verkauft und darf nur am 31.12. und 01.01. von Personen ab 18 Jahren gezündet werden. Das Abbrennen von Feuerwerkskörpern ist in der Nähe von Kirchen, Krankenhäusern sowie Kinder- und Seniorenheimen verboten.",
-      "en": "New Year's fireworks are sold only from December 29 to December 31, 2026, and may only be set off on December 31 and January 1 by individuals aged 18 and over. Setting them off is prohibited near churches, hospitals, and homes for children and the elderly.",
-      "uk": "Феєрверки на Новий рік продаються лише з 29.12 по 31.12.2026 р., а запускати їх дозволяється лише 31.12 та 01.01 особам віком від 18 років. Забороняється запускати феєрверки поблизу церков, лікарень, дитячих закладів та будинків для людей похилого віку.",
-      "tr": "Yılbaşı havai fişekleri yalnızca 29.12-31.12.2026 tarihleri arasında satılır ve 18 yaş ve üzerindekiler tarafından yalnızca 31.12 ve 1.1 tarihlerinde atılmasına izin verilir. Havai fişeklerin kiliselerin, hastanelerin, çocuk yuvalarının ve huzurevlerinin yakınında atılması yasaktır.",
-      "fa": "فروش ترقه‌های سال نو فقط از تاریخ 29.12 تا 31.12.2026 مجاز است و تنها در روزهای 31.12 و 1.1 افراد 18 سال به بالا اجازه دارند آنها را شلیک کنند. ترکاندن آنها در نزدیکی کلیساها، بیمارستان‌ها، خانه‌های کودکان و سالمندان ممنوع است.",
-      "ru": "Фейерверки на Новый год продаются только с 29.12 по 31.12.2026, и их разрешено запускать только 31.12 и 01.01 лицам в возрасте от 18 лет и старше. Запрещается запускать фейерверки вблизи церквей, больниц, детских домов и домов престарелых.",
       "date": "10.12.2026",
       "visible": true
     },
@@ -292,17 +237,6 @@
       "visible": true
     },
     {
-      "ar": "من يبدأ تدريباً مهنياً Ausbildung في 2027 يستحق راتباً لا يقل عن 764 يورو شهرياً في السنة الأولى (كان 724)، و902 في الثانية، و1,031 في الثالثة.",
-      "de": "Wer 2027 eine Ausbildung beginnt, hat Anspruch auf eine Ausbildungsvergütung von mindestens 764 Euro im Monat im ersten Jahr (bisher 724 Euro), 902 Euro im zweiten und 1.031 Euro im dritten Jahr.",
-      "en": "Anyone who starts a vocational training program (Ausbildung) in 2027 is entitled to a salary of at least 764 euros per month in the first year (previously 724), 902 in the second year, and 1,031 in the third year.",
-      "uk": "Той, хто розпочне професійне навчання (Ausbildung) у 2027 році, матиме право на заробітну плату не менше 764 євро на місяць у перший рік (раніше було 724 євро), 902 євро — у другий рік і 1031 євро — у третій рік.",
-      "tr": "2027 yılında mesleki eğitime (Ausbildung) başlayan kişi, ilk yılında ayda en az 764 Euro (önceden 724 Euro), ikinci yılında 902 Euro ve üçüncü yılında 1.031 Euro eğitim ücreti almaya hak kazanır.",
-      "fa": "کسی که در سال 2027 دوره کارآموزی حرفه‌ای (Ausbildung) را آغاز می‌کند، در سال اول حداقل 764 یورو در ماه (قبلاً 724 یورو بود)، در سال دوم 902 یورو و در سال سوم 1031 یورو حقوق دریافت می‌کند.",
-      "ru": "Тот, кто начинает профессиональное обучение (Ausbildung) в 2027 году, имеет право на заработную плату не менее 764 евро в месяц в первый год (ранее было 724 евро), 902 евро во второй год и 1031 евро в третий год.",
-      "date": "04.12.2026",
-      "visible": false
-    },
-    {
       "ar": "إذا رفع صندوقك الصحي Zusatzbeitrag من 1.1.2027 يحق لك الانتقال لصندوق آخر حتى 31.01.2027. الصندوق لم يعد ملزماً بإبلاغك برسالة، فتحقّق بنفسك.",
       "de": "Wenn Ihre Krankenkasse den Zusatzbeitrag ab dem 01.01.2027 erhöht, haben Sie bis zum 31.01.2027 das Recht, zu einer anderen Krankenkasse zu wechseln. Die Krankenkasse ist nicht mehr verpflichtet, Sie per Schreiben zu informieren. Informieren Sie sich also selbst.",
       "en": "If your health insurance fund increases the Zusatzbeitrag from January 1, 2027, you have the right to switch to another fund until January 31, 2027. The fund is no longer obliged to notify you by letter, so check for yourself.",
@@ -347,39 +281,6 @@
       "visible": true
     },
     {
-      "ar": "لكي تصل رسائلك وطرودك قبل عيد الميلاد داخل ألمانيا أرسلها حتى 21.12.2026، والمسجّلة حتى 22.12. البريد لا يُغلق بعدها، لكن الوصول قبل العيد غير مضمون.",
-      "de": "Damit Ihre Briefe und Pakete innerhalb Deutschlands vor Weihnachten ankommen, versenden Sie sie bis zum 21.12.2026 und Einschreiben bis zum 22.12. Die Post schließt danach nicht, aber eine Zustellung vor Weihnachten ist nicht garantiert.",
-      "en": "To ensure your letters and parcels arrive before Christmas within Germany, send them by December 21, 2026, and registered mail by December 22. The post office does not close after that, but delivery before Christmas is not guaranteed.",
-      "uk": "Щоб ваші листи та посилки надійшли до Різдва в межах Німеччини, надсилайте їх до 21.12.2026 р., а рекомендовані — до 22.12. Після цього пошта не припиняє роботу, але доставка до Різдва не гарантується.",
-      "tr": "Mektuplarınızın ve paketlerinizin Almanya içinde Noel'den önce ulaşması için bunları 21.12.2026 tarihine kadar, taahhütlü gönderileri ise 22.12 tarihine kadar gönderin. Bundan sonra posta hizmeti durmaz, ancak Noel'den önce teslimat garantisi verilmez.",
-      "fa": "برای اینکه نامه‌ها و بسته‌های شما قبل از کریسمس به مقصد خود در داخل آلمان برسند، آنها را تا تاریخ 21 دسامبر 2026 و بسته‌های ثبت‌شده را تا تاریخ 22 دسامبر ارسال کنید. پس از آن، خدمات پستی متوقف نمی‌شود، اما رسیدن مرسولات قبل از کریسمس تضمین‌شده نیست.",
-      "ru": "Чтобы ваши письма и посылки дошли до получателей в Германии до Рождества, отправьте их до 21.12.2026, а заказные отправления — до 22.12. После этого почта не прекращает работу, но доставка до праздника не гарантируется.",
-      "date": "01.12.2026",
-      "visible": true
-    },
-    {
-      "ar": "عدّادات التدفئة القديمة يجب أن تُقرأ عن بُعد حتى 31.12.2026، وإن لم يركّبها المؤجّر يحق لك تخفيض حصتك من تكاليف التدفئة 3%.",
-      "de": "Alte Heizkostenverteiler müssen bis zum 31.12.2026 fernablesbar sein. Wenn der Vermieter sie nicht einbaut, haben Sie das Recht, Ihren Anteil an den Heizkosten um 3 % zu kürzen.",
-      "en": "Old heating meters must be remotely readable by 31.12.2026. If the landlord has not installed such meters, you have the right to reduce your share of heating costs by 3%.",
-      "uk": "Показання старих лічильників теплової енергії мають зчитуватися дистанційно до 31.12.2026 р. Якщо орендодавець їх не встановив, ви маєте право зменшити свою частку витрат на опалення на 3%.",
-      "tr": "Eski ısı sayaçları 31.12.2026 tarihine kadar uzaktan okunmalıdır. Kiraya veren bunları kurdurmamışsa, ısıtma maliyetlerinden size düşen payı %3 oranında azaltma hakkınız vardır.",
-      "fa": "کنتورهای گرمایش قدیمی باید تا تاریخ 31.12.2026 از راه دور قرائت شوند و اگر موجر آنها را نصب نکرده باشد، شما حق دارید سهم خود از هزینه‌های گرمایش را 3 درصد کاهش دهید.",
-      "ru": "Показания старых счетчиков тепла должны считываться дистанционно до 31.12.2026 г. Если арендодатель не установил их, вы имеете право уменьшить свою долю в расходах на отопление на 3%.",
-      "date": "30.11.2026",
-      "visible": true
-    },
-    {
-      "ar": "إذا لم تكن ملزَماً بالتصريح الضريبي Steuererklärung، فآخر موعد لتقديم تصريح 2022 طوعياً هو 31.12.2026، والمهلة لا تُمدَّد.",
-      "de": "Wenn Sie nicht zur Abgabe einer Steuererklärung verpflichtet sind, ist die Frist für die freiwillige Abgabe der Steuererklärung 2022 der 31.12.2026, und diese Frist wird nicht verlängert.",
-      "en": "If you are not required to file a tax return (Steuererklärung), the deadline for voluntarily filing your 2022 return is December 31, 2026, and this deadline will not be extended.",
-      "uk": "Якщо ви не зобов'язані подавати податкову декларацію (Steuererklärung), то кінцевий термін добровільного подання декларації за 2022 рік – 31.12.2026, і цей термін не продовжується.",
-      "tr": "Vergi beyannamesi (Steuererklärung) vermek zorunda değilseniz 2022 yılına ait beyannameyi gönüllü olarak sunmak için son tarih 31.12.2026'dır ve bu süre uzatılmaz.",
-      "fa": "اگر ملزم به ارائه اظهارنامه مالیاتی Steuererklärung نیستید، آخرین مهلت برای ارائه داوطلبانه اظهارنامه 2022، 31 دسامبر 2026 است و این مهلت تمدید نمی‌شود.",
-      "ru": "Если вы не обязаны подавать налоговую декларацию (Steuererklärung), крайний срок добровольной подачи декларации за 2022 год — 31.12.2026, и этот срок не продлевается.",
-      "date": "30.11.2026",
-      "visible": false
-    },
-    {
       "ar": "من 9.12.2026 تشمل مسؤولية المنتج البرامج والذكاء الاصطناعي، فالشركة المصنّعة تتحمّل أضرار البرنامج المعيب.",
       "de": "Ab dem 9.12.2026 umfasst die Produkthaftung auch Software und künstliche Intelligenz. Der Hersteller haftet für Schäden durch fehlerhafte Software.",
       "en": "From December 9, 2026, product liability will extend to software and artificial intelligence, with the manufacturer bearing responsibility for damages caused by defective software.",
@@ -387,17 +288,6 @@
       "tr": "9.12.2026 tarihinden itibaren ürün sorumluluğu yazılımı ve yapay zekâyı da kapsayacaktır. Üretici, kusurlu yazılımın neden olduğu zararlardan sorumlu olacaktır.",
       "fa": "از تاریخ 9 دسامبر 2026، مسئولیت محصول شامل نرم‌افزارها و هوش مصنوعی می‌شود. تولیدکننده مسئول خسارات ناشی از نرم‌افزار معیوب است.",
       "ru": "С 9.12.2026 г. ответственность за вред, причинённый продукцией, распространяется на программное обеспечение и искусственный интеллект: производитель отвечает за ущерб, причинённый дефектным программным обеспечением.",
-      "date": "29.11.2026",
-      "visible": true
-    },
-    {
-      "ar": "إذا كانت فترة حساب Nebenkostenabrechnung عندك سنة 2025، فيجب أن يصلك الحساب حتى 31.12.2026، وإن تأخّر بسبب المؤجّر فلا يطالبك بدفع إضافي.",
-      "de": "Wenn Ihr Abrechnungszeitraum für die Nebenkostenabrechnung das Jahr 2025 ist, muss die Abrechnung bis zum 31.12.2026 bei Ihnen eingehen. Verspätet sie sich durch Verschulden des Vermieters, darf er keine Nachzahlung von Ihnen verlangen.",
-      "en": "If your Nebenkostenabrechnung period is the year 2025, you must receive the statement by 31.12.2026. If it is late through the landlord's fault, the landlord cannot demand any additional payment from you.",
-      "uk": "Якщо період розрахунку Nebenkostenabrechnung у вас припадає на 2025 рік, то ви маєте отримати розрахунок до 31.12.2026 р. Якщо він затримається з вини орендодавця, то він не може вимагати від вас додаткової оплати.",
-      "tr": "Nebenkostenabrechnung (yan gider hesabı) döneminiz 2025 yılı ise, hesap en geç 31.12.2026 tarihine kadar size ulaşmalıdır. Ev sahibinin kusuru nedeniyle gecikirse, sizden ek ödeme talep edemez.",
-      "fa": "اگر دوره محاسبه Nebenkostenabrechnung شما سال 2025 باشد، صورت‌حساب باید تا تاریخ 31.12.2026 به دست شما برسد و اگر به دلیل قصور موجر تأخیر داشته باشد، موجر نمی‌تواند از شما درخواست پرداخت اضافی کند.",
-      "ru": "Если период расчета Nebenkostenabrechnung у вас приходится на 2025 год, то расчет должен поступить вам до 31.12.2026. Если он задерживается по вине арендодателя, то он не вправе требовать от вас дополнительной оплаты.",
       "date": "29.11.2026",
       "visible": true
     },
@@ -490,17 +380,6 @@
       "visible": true
     },
     {
-      "ar": "سعر Deutschlandticket يرتفع إلى 66,80 يورو شهرياً من 1 يناير 2027 بدل 63 يورو.",
-      "de": "Das Deutschlandticket kostet ab 1. Januar 2027 66,80 Euro im Monat statt 63 Euro.",
-      "en": "From 1 January 2027 the Deutschlandticket costs €66.80 a month instead of €63.",
-      "uk": "З 1 січня 2027 року Deutschlandticket коштуватиме 66,80 євро на місяць замість 63 євро.",
-      "tr": "Deutschlandticket 1 Ocak 2027'den itibaren aylık 63 yerine 66,80 Euro olacak.",
-      "fa": "قیمت Deutschlandticket از 1 ژانویه 2027 به جای 63 یورو، ماهانه 66,80 یورو می‌شود.",
-      "ru": "С 1 января 2027 года Deutschlandticket будет стоить 66,80 евро в месяц вместо 63 евро.",
-      "date": "15.11.2026",
-      "visible": false
-    },
-    {
       "ar": "الحد الأدنى للأجور يصبح 14,60 يورو للساعة من 1 يناير 2027، ويرتفع حد Minijob إلى 633 يورو شهرياً.",
       "de": "Ab 1. Januar 2027 steigt der Mindestlohn auf 14,60 Euro pro Stunde und die Minijob-Grenze auf 633 Euro im Monat.",
       "en": "From 1 January 2027 the minimum wage rises to €14.60 an hour and the Minijob limit to €633 a month.",
@@ -510,138 +389,6 @@
       "ru": "С 1 января 2027 года минимальная оплата труда вырастет до 14,60 евро в час, а предел Minijob – до 633 евро в месяц.",
       "date": "15.11.2026",
       "visible": true
-    },
-    {
-      "ar": "Deutsche Post: سعر طابع الرسالة العادية سيصبح 1,15 يورو بدل 95 سنتاً من 1 يناير 2027.",
-      "de": "Deutsche Post: Ab 1. Januar 2027 soll ein Standardbrief 1,15 Euro statt 95 Cent kosten.",
-      "en": "Deutsche Post: from 1 January 2027 a standard letter is set to cost €1.15 instead of 95 cents.",
-      "uk": "Deutsche Post: з 1 січня 2027 року стандартний лист має коштувати 1,15 євро замість 95 центів.",
-      "tr": "Deutsche Post: 1 Ocak 2027'den itibaren standart mektup 95 sent yerine 1,15 Euro olacak.",
-      "fa": "Deutsche Post: از 1 ژانویه 2027 هزینه پست نامه عادی به جای 95 سنت، 1,15 یورو می‌شود.",
-      "ru": "Deutsche Post: с 1 января 2027 года стандартное письмо должно стоить 1,15 евро вместо 95 центов.",
-      "date": "15.11.2026",
-      "visible": true
-    },
-    {
-      "ar": "من حصل على رخصة القيادة البلاستيكية بين 2002 و2004 يجب أن يبدّلها قبل 19 يناير 2027، وإلا قد يدفع غرامة 10 يورو.",
-      "de": "Wer seinen Kartenführerschein zwischen 2002 und 2004 bekommen hat, muss ihn bis 19. Januar 2027 umtauschen – sonst droht ein Verwarngeld von 10 Euro.",
-      "en": "Plastic driving licences issued between 2002 and 2004 must be exchanged by 19 January 2027 – otherwise a €10 fine may apply.",
-      "uk": "Пластикові посвідчення водія, видані у 2002–2004 роках, потрібно обміняти до 19 січня 2027 року – інакше можливий штраф 10 євро.",
-      "tr": "2002–2004 yılları arasında verilen kart ehliyetler 19 Ocak 2027'ye kadar değiştirilmeli – aksi halde 10 Euro ceza uygulanabilir.",
-      "fa": "گواهینامه‌های کارتی صادرشده بین 2002 تا 2004 باید تا 19 ژانویه 2027 تعویض شوند، وگرنه ممکن است 10 یورو جریمه شوید.",
-      "ru": "Пластиковые водительские права, выданные в 2002–2004 годах, нужно обменять до 19 января 2027 года – иначе возможен штраф 10 евро.",
-      "date": "15.11.2026",
-      "visible": false
-    },
-    {
-      "ar": "متوسط Zusatzbeitrag للتأمين الصحي يبقى 2,9% في 2027، لكن كل صندوق يحدد نسبته بنفسه، وإذا رفعها صندوقك يحق لك الانتقال إلى صندوق آخر.",
-      "de": "Der durchschnittliche Zusatzbeitrag der Krankenkassen bleibt 2027 bei 2,9 % – jede Kasse legt ihren Satz aber selbst fest. Erhöht deine Kasse, darfst du wechseln.",
-      "en": "The average health insurance Zusatzbeitrag stays at 2.9% in 2027, but each fund sets its own rate. If yours raises it, you may switch.",
-      "uk": "Середній Zusatzbeitrag медичних кас у 2027 році залишиться 2,9 %, але кожна каса встановлює свою ставку. Якщо ваша каса її підвищить, ви можете перейти в іншу.",
-      "tr": "Sağlık sigortası ortalama Zusatzbeitrag oranı 2027'de %2,9'da kalıyor, ama her kasa kendi oranını belirliyor. Kasanız oranı artırırsa değiştirebilirsiniz.",
-      "fa": "میانگین Zusatzbeitrag بیمه درمانی در 2027 همان 2,9 درصد می‌ماند، اما هر صندوق نرخ خودش را تعیین می‌کند و اگر صندوقت آن را بالا ببرد، می‌توانی صندوق را عوض کنی.",
-      "ru": "Средний Zusatzbeitrag больничных касс в 2027 году останется 2,9 %, но каждая касса устанавливает свою ставку. Если ваша касса её повысит, можно перейти в другую.",
-      "date": "15.11.2026",
-      "visible": true
-    },
-    {
-      "ar": "رحلات مباشرة من ألمانيا إلى العراق في جدول شتاء 2026/2027 لشركة Eurowings: إلى أربيل من 3 نوفمبر من ست مدن ألمانية، وإلى بغداد من 10 ديسمبر من برلين ودوسلدورف.",
-      "de": "Direktflüge von Deutschland in den Irak im Winterflugplan 2026/2027 von Eurowings: nach Erbil ab 3. November aus sechs deutschen Städten, nach Bagdad ab 10. Dezember aus Berlin und Düsseldorf.",
-      "en": "Direct flights from Germany to Iraq in the Eurowings winter 2026/2027 schedule: to Erbil from 3 November from six German cities, and to Baghdad from 10 December from Berlin and Düsseldorf.",
-      "uk": "Прямі рейси з Німеччини до Іраку в зимовому розкладі Eurowings 2026/2027: до Ербіля з 3 листопада з шести німецьких міст, до Багдада з 10 грудня з Берліна та Дюссельдорфа.",
-      "tr": "Eurowings’in 2026/2027 kış tarifesinde Almanya’dan Irak’a direkt uçuşlar: 3 Kasım’dan itibaren altı Alman şehrinden Erbil’e, 10 Aralık’tan itibaren Berlin ve Düsseldorf’tan Bağdat’a.",
-      "fa": "پروازهای مستقیم از آلمان به عراق در برنامه زمستانی 2026/2027 شرکت Eurowings: به اربیل از 3 نوامبر از شش شهر آلمان، و به بغداد از 10 دسامبر از برلین و دوسلدورف.",
-      "ru": "Прямые рейсы из Германии в Ирак в зимнем расписании Eurowings 2026/2027: в Эрбиль с 3 ноября из шести немецких городов, в Багдад с 10 декабря из Берлина и Дюссельдорфа.",
-      "date": "21.10.2026",
-      "visible": true
-    },
-    {
-      "ar": "تشديد جديد على امتحان B1 وصعوبة النجاح فيه",
-      "de": "Strengere Regeln für die B1-Prüfung – das Bestehen wird schwieriger",
-      "en": "Stricter rules for the B1 exam – passing is getting harder",
-      "uk": "Суворіші правила іспиту B1 – скласти його стає важче",
-      "tr": "B1 sınavında yeni sıkılaştırma – geçmek zorlaşıyor",
-      "fa": "سخت‌گیری تازه در آزمون B1 و دشوارتر شدن قبولی",
-      "ru": "Ужесточение экзамена B1 – сдать его становится сложнее",
-      "date": "21.10.2026",
-      "visible": true
-    },
-    {
-      "ar": "زيادة قريبة في مبلغ الدعم للعودة الطوعية",
-      "de": "Die Unterstützung für die freiwillige Rückkehr soll bald erhöht werden",
-      "en": "Support for voluntary return is set to increase soon",
-      "uk": "Найближчим часом збільшать підтримку для добровільного повернення",
-      "tr": "Gönüllü geri dönüş desteği yakında artırılacak",
-      "fa": "افزایش قریب‌الوقوع مبلغ حمایت برای بازگشت داوطلبانه",
-      "ru": "Поддержку для добровольного возвращения скоро увеличат",
-      "date": "09.09.2026",
-      "visible": true
-    },
-    {
-      "ar": "تغييرات جديدة في ضريبة الدخل، ودراسة تخفيضها لذوي الدخل المنخفض",
-      "de": "Neue Änderungen bei der Einkommensteuer – eine Senkung für Geringverdiener wird geprüft",
-      "en": "New income tax changes – a cut for low earners is being considered",
-      "uk": "Нові зміни податку на доходи – розглядають зниження для людей з низькими доходами",
-      "tr": "Gelir vergisinde yeni değişiklikler – düşük gelirliler için indirim inceleniyor",
-      "fa": "تغییرات جدید در مالیات بر درآمد؛ مطالعه‌ای برای کاهش آن برای افراد کم‌درآمد در حال انجام است.",
-      "ru": "Новые изменения подоходного налога – рассматривается снижение для людей с низкими доходами",
-      "date": "03.09.2026",
-      "visible": true
-    },
-    {
-      "ar": "من المتوقع تسجيل اعلى درجة حرارة في يونيو على الاطلاق",
-      "de": "Es wird erwartet, dass die Juni-Temperatur Allzeithochs erreichen wird",
-      "en": "June temperature is expected to hit all-time highs",
-      "uk": "Очікується, що температура червня досягне рекордно високого рівня",
-      "tr": "Haziran sıcaklığının tüm zamanların en yüksek seviyelerine ulaşması bekleniyor",
-      "fa": "انتظار می‌رود بالاترین دمای ثبت‌شده تاکنون در ماه ژوئن ثبت شود.",
-      "ru": "Ожидается, что температура июня достигнет рекордных максимумов",
-      "date": "26.06.2026",
-      "visible": false
-    },
-    {
-      "ar": "هيئة الرقابة الألمانيه تجري تحقيق على شركة Zalendo",
-      "de": "Die deutsche Aufsichtsbehörde führt eine Untersuchung gegen Zalendo durch",
-      "en": "The German Supervisory Authority is conducting an investigation into Zalendo",
-      "uk": "Німецький наглядовий орган проводить розслідування щодо Zalendo",
-      "tr": "Alman Denetim Otoritesi, Zalendo hakkında bir soruşturma yürütüyor",
-      "fa": "سازمان نظارتی آلمان در حال بررسی زالندو است.",
-      "ru": "Немецкий надзорный орган проводит расследование в отношении Zalendo",
-      "date": "13.06.2026",
-      "visible": false
-    },
-    {
-      "ar": "تحذيرات من الاستخدام المفرط لواقي الشمس",
-      "de": "Warnhinweise vor übermäßigem Gebrauch von Sonnencreme",
-      "en": "Warnings of excessive use of sunscreen",
-      "uk": "Попередження про надмірне використання сонцезахисного крему",
-      "tr": "Aşırı güneş kremi kullanımıyla ilgili uyarılar",
-      "fa": "هشدار در مورد استفاده بیش از حد از کرم ضد آفتاب",
-      "ru": "Предупреждения о чрезмерном использовании солнцезащитного крема",
-      "date": "26.06.2026",
-      "visible": false
-    },
-    {
-      "ar": "بعد الارتفاع الكبير بدأت تنخفض اسعار الديزل",
-      "de": "Nach dem großen Anstieg begannen die Dieselpreise zu sinken",
-      "en": "After the big rise, diesel prices began to fall",
-      "uk": "Після великого зростання ціни на дизельне паливо почали падати",
-      "tr": "Büyük yükselişin ardından motorin fiyatları düşmeye başladı",
-      "fa": "پس از افزایش قابل توجه، قیمت دیزل شروع به کاهش کرد.",
-      "ru": "После большого роста цены на дизельное топливо начали падать",
-      "date": "12.06.2026",
-      "visible": false
-    },
-    {
-      "ar": "قد تصل الخسائر في شركة فولكس فاكن الى 100 الف وظيفة",
-      "de": "Volkswagen könnte bis zu 100.000 Arbeitsplätze verlieren",
-      "en": "Volkswagen could lose up to 100,000 jobs",
-      "uk": "Volkswagen може втратити до 100 тисяч робочих місць",
-      "tr": "Volkswagen 100.000 kişiye kadar iş kaybedebilir",
-      "fa": "ضرر و زیان در فولکس واگن می‌تواند به ۱۰۰ هزار شغل برسد.",
-      "ru": "Volkswagen может потерять до 100 000 рабочих мест",
-      "date": "12.06.2026",
-      "visible": false
     }
   ],
   "promo": {
