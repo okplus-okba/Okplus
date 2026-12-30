@@ -7,15 +7,26 @@
       "tip",
       "youtube"
     ],
-    "last_updated": "28.12.2026 18:55"
+    "last_updated": "30.12.2026 19:35"
   },
   "gold": {
-    "k24": 108.03,
-    "k21": 94.53,
-    "k18": 81.02,
-    "updatedAt": "28.12.2026 18:55"
+    "k24": 106.85,
+    "k21": 93.5,
+    "k18": 80.14,
+    "updatedAt": "30.12.2026 19:35"
   },
   "news": [
+    {
+      "ar": "مساعدة الطفل (Kindergeld) تبقى في يناير 2027 بمبلغ 259 € لكل طفل. الزيادة إلى 267 € جزء من قانون إصلاح ضريبة الدخل الذي لم يُقرّه البرلمان بعد، والتصويت متوقع في يناير.",
+      "de": "Das Kindergeld bleibt im Januar 2027 bei 259 € pro Kind. Die Erhöhung auf 267 € ist Teil des Einkommensteuerreformgesetzes, das noch nicht vom Parlament verabschiedet wurde. Die Abstimmung ist für Januar vorgesehen.",
+      "en": "Child benefit (Kindergeld) will remain at €259 per child in January 2027. The increase to €267 is part of the Income Tax Reform Act, which has not yet been approved by Parliament, with a vote expected in January.",
+      "uk": "У січні 2027 року розмір допомоги на дитину (Kindergeld) залишатиметься на рівні 259 євро на кожну дитину. Підвищення до 267 євро передбачене законом про реформу податку на прибуток, який ще не схвалений парламентом. Голосування очікується в січні.",
+      "tr": "Çocuk parası (Kindergeld), Ocak 2027'de çocuk başına 259 € olarak kalacaktır. 267 €'ya yapılacak artış, henüz Parlamento tarafından onaylanmamış olan gelir vergisi reformu yasasının bir parçasıdır ve oylamanın Ocak ayında yapılması beklenmektedir.",
+      "fa": "کمک‌هزینه فرزند (Kindergeld) در ژانویه 2027 همچنان 259 یورو برای هر فرزند باقی می‌ماند. افزایش به 267 یورو بخشی از قانون اصلاح مالیات بر درآمد است که هنوز توسط پارلمان تصویب نشده است و رأی‌گیری در مورد آن در ماه ژانویه پیش‌بینی شده است.",
+      "ru": "Размер пособия на ребенка (Kindergeld) в январе 2027 года останется на уровне 259 евро на каждого ребенка. Повышение до 267 € предусмотрено законом о реформе подоходного налога, который еще не был одобрен парламентом. Голосование ожидается в январе.",
+      "date": "30.12.2026",
+      "visible": true
+    },
     {
       "ar": "من 1.1.2027 تنخفض ضريبة الكهرباء للبيوت من 2.05 سنت إلى 0.1 سنت لكل كيلوواط ساعي، أي توفير نحو 2 سنت في كل كيلوواط ساعي، حتى نهاية 2027. اقرأ عدّاد الكهرباء يوم 31.12 وأرسل الرقم لشركة الكهرباء.",
       "de": "Ab dem 1.1.2027 sinkt die Stromsteuer für Haushalte von 2,05 Cent auf 0,1 Cent pro Kilowattstunde, was bis Ende 2027 eine Ersparnis von rund 2 Cent pro Kilowattstunde bedeutet. Lesen Sie am 31.12. den Stromzähler ab und übermitteln Sie den Zählerstand an das Elektrizitätsunternehmen.",
@@ -665,13 +676,13 @@
     "alert": {
       "visible": true,
       "color": "green",
-      "ar": "نتمنى لكم يوماً جميلاً - هنا تجد شرح البطاقات 👆",
-      "de": "Wir wünschen dir einen schönen Tag – hier findest du die Erklärung der Karten 👆",
-      "en": "Have a nice day – here you'll find the card explanations 👆",
-      "uk": "Гарного вам дня – тут ви знайдете пояснення карток 👆",
-      "tr": "İyi günler dileriz – kartların açıklamasını burada bulabilirsiniz 👆",
-      "fa": "روز خوبی داشته باشید – توضیح کارت‌ها را اینجا پیدا می‌کنید 👆",
-      "ru": "Хорошего вам дня – здесь вы найдёте объяснение карточек 👆"
+      "ar": "صدر تحديث جديد للتطبيق (1.0.7). إذا لم تحدّثه بعد، حدّثه الآن من Google Play أو App Store.",
+      "de": "Es wurde ein neues Update für die App veröffentlicht (1.0.7). Wenn Sie sie noch nicht aktualisiert haben, aktualisieren Sie sie jetzt über Google Play oder den App Store.",
+      "en": "A new app update (1.0.7) has been released. If you haven't updated it yet, update it now from Google Play or the App Store.",
+      "uk": "Вийшло нове оновлення додатка (1.0.7). Якщо ви ще не оновили його, зробіть це зараз у Google Play або App Store.",
+      "tr": "Uygulama için yeni bir güncelleme (1.0.7) yayınlandı. Henüz güncellemediyseniz şimdi Google Play veya App Store'dan güncelleyin.",
+      "fa": "نسخه جدیدی از برنامه (1.0.7) منتشر شده است. اگر هنوز آن را به‌روزرسانی نکرده‌اید، اکنون آن را از Google Play یا App Store به‌روزرسانی کنید.",
+      "ru": "Вышло новое обновление приложения (1.0.7). Если вы еще не обновили его, обновите сейчас в Google Play или App Store."
     },
     "tips": [
       {
